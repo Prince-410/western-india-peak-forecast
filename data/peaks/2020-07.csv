@@ -1,0 +1,829 @@
+date,state,peak_mw,shortage_mw,energy_mu,file_id,known_at,source
+2020-07-01,AMNSIL,790,0,17.4,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Andhra Pradesh,7434,0,157,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Arunachal Pradesh,103,1,1.9,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Assam,1699,108,30.7,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Bihar,5796,0,112.4,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Chandigarh,348,0,6.8,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Chhattisgarh,3840,0,89.9,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,DD,231,0,5.1,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,DNH,556,0,12.8,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,DVC,2891,0,62.8,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Delhi,5954,0,120,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Goa,424,0,9.2,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Gujarat,14616,0,309.3,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Haryana,10282,0,230.8,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Himachal Pradesh,1432,0,29.3,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Jammu & Kashmir and Ladakh,2251,563,43.4,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Jharkhand,1398,99,27.8,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Karnataka,9176,0,175.3,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Kerala,3187,0,66.4,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Madhya Pradesh,8494,0,189.8,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Maharashtra,16307,0,370.1,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Manipur,179,2,2.7,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Meghalaya,317,0,5.6,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Mizoram,97,1,1.6,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Nagaland,127,1,2.2,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Odisha,4347,0,89.6,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Puducherry,354,0,7.3,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Punjab,12905,0,293.6,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Rajasthan,12095,0,256.7,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Sikkim,96,0,1.3,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Tamil Nadu,12427,0,283.4,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Telangana,8218,0,165.9,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Tripura,288,1,5.1,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Uttar Pradesh,21316,440,437.3,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,Uttarakhand,1843,0,41.8,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-01,West Bengal,8292,0,173,copy,2020-07-02T12:00+05:30,grid-sentinel copy
+2020-07-02,AMNSIL,767,0,16.8,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Andhra Pradesh,7342,0,155.8,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Arunachal Pradesh,114,1,1.9,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Assam,1640,10,29.4,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Bihar,5726,0,111,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Chandigarh,357,0,6.7,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Chhattisgarh,4097,0,95.6,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,DD,234,0,5.1,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,DNH,583,0,13.2,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,DVC,2937,0,62.8,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Delhi,6164,0,125.9,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Goa,413,0,8.9,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Gujarat,15237,0,315.8,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Haryana,10607,135,236.1,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Himachal Pradesh,1471,0,29.3,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Jammu & Kashmir and Ladakh,2188,547,44.1,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Jharkhand,1334,0,27.6,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Karnataka,9241,0,171.3,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Kerala,3072,0,64.1,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Madhya Pradesh,8574,0,191.2,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Maharashtra,16625,0,374.5,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Manipur,186,2,2.8,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Meghalaya,310,0,5.4,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Mizoram,93,2,1.6,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Nagaland,123,2,2.2,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Odisha,4629,0,92.7,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Puducherry,338,0,7.1,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Punjab,13087,0,301.8,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Rajasthan,12423,0,272,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Sikkim,93,0,1.1,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Tamil Nadu,12502,0,280.4,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Telangana,8156,0,168.7,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Tripura,295,3,5.1,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Uttar Pradesh,21904,610,454.9,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,Uttarakhand,1910,0,40.9,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-02,West Bengal,8457,0,175.8,copy,2020-07-03T12:00+05:30,grid-sentinel copy
+2020-07-03,AMNSIL,803,0,17.4,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Andhra Pradesh,7200,0,153.3,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Arunachal Pradesh,107,0,2,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Assam,1716,127,31.1,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Bihar,5552,0,107.3,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Chandigarh,374,0,7.2,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Chhattisgarh,4011,0,97.1,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,DD,253,0,5.4,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,DNH,582,0,13.3,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,DVC,2837,0,62.2,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Delhi,6291,0,128,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Goa,401,0,8.3,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Gujarat,15741,0,323,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Haryana,10877,0,240.7,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Himachal Pradesh,1467,0,29.7,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Jammu & Kashmir and Ladakh,2240,560,44.9,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Jharkhand,1421,0,26.6,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Karnataka,8660,0,161.2,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Kerala,2904,0,62.1,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Madhya Pradesh,8416,0,191.9,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Maharashtra,17009,0,372.9,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Manipur,187,1,2.6,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Meghalaya,312,0,5.2,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Mizoram,96,0,1.7,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Nagaland,116,1,2.4,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Odisha,4379,0,94.5,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Puducherry,358,0,7.3,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Punjab,13061,0,301.6,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Rajasthan,13034,0,273,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Sikkim,96,0,1.3,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Tamil Nadu,12163,0,270,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Telangana,8455,0,170.7,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Tripura,292,1,5,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Uttar Pradesh,21984,440,452.1,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,Uttarakhand,2030,0,42.5,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-03,West Bengal,8457,0,174.2,copy,2020-07-04T12:00+05:30,grid-sentinel copy
+2020-07-04,AMNSIL,781,0,17.5,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Andhra Pradesh,6675,0,151.8,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Arunachal Pradesh,114,0,2.1,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Assam,1713,117,31.9,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Bihar,5536,0,98.7,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Chandigarh,326,0,6.4,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Chhattisgarh,3853,0,87.1,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,DD,240,0,5.2,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,DNH,584,0,13.2,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,DVC,2875,0,62,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Delhi,5953,0,118.5,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Goa,386,0,8.1,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Gujarat,14849,0,312.8,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Haryana,10559,0,232.5,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Himachal Pradesh,1302,65,26.3,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Jammu & Kashmir and Ladakh,1813,453,38,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Jharkhand,1428,0,27.8,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Karnataka,8159,0,157.6,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Kerala,2947,0,61.5,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Madhya Pradesh,8812,0,193.4,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Maharashtra,16656,0,365.3,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Manipur,170,2,2.7,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Meghalaya,320,0,5.5,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Mizoram,92,0,1.7,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Nagaland,123,0,2.5,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Odisha,4188,0,88.7,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Puducherry,346,0,7.3,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Punjab,12825,0,271.9,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Rajasthan,12608,0,267.1,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Sikkim,92,0,1.2,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Tamil Nadu,11817,0,256.4,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Telangana,8024,0,161.8,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Tripura,271,3,4.9,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Uttar Pradesh,21734,0,434.8,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,Uttarakhand,1813,0,40.2,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-04,West Bengal,8143,0,171.3,copy,2020-07-05T12:00+05:30,grid-sentinel copy
+2020-07-06,AMNSIL,755,0,16.9,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Andhra Pradesh,6986,0,148.5,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Arunachal Pradesh,107,1,1.9,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Assam,1777,30,30.9,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Bihar,5363,0,102.9,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Chandigarh,306,0,6,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Chhattisgarh,3404,0,83.3,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,DD,224,0,4.7,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,DNH,861,0,12.6,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,DVC,2763,0,62.8,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Delhi,5079,0,104.7,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Goa,433,0,8.7,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Gujarat,12445,0,269,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Haryana,8599,0,183.3,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Himachal Pradesh,1312,0,27.1,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Jammu & Kashmir and Ladakh,2168,542,40.7,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Jharkhand,1344,0,24.3,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Karnataka,9095,0,166.9,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Kerala,3031,0,62.4,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Madhya Pradesh,8099,0,182.3,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Maharashtra,16182,0,353.3,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Manipur,193,2,2.4,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Meghalaya,313,0,5.6,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Mizoram,100,2,1.6,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Nagaland,128,2,2.2,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Odisha,3870,0,80.7,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Puducherry,363,0,7.6,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Punjab,11299,0,252.3,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Rajasthan,11236,0,234.2,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Sikkim,91,0,1.3,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Tamil Nadu,12561,0,268.8,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Telangana,7665,0,154.9,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Tripura,272,2,4.6,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Uttar Pradesh,20344,0,391.3,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,Uttarakhand,1880,0,40.8,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-06,West Bengal,7451,0,156.4,copy,2020-07-07T12:00+05:30,grid-sentinel copy
+2020-07-07,AMNSIL,782,0,17.1,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Andhra Pradesh,7812,0,161.4,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Arunachal Pradesh,112,2,2,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Assam,1782,34,32.3,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Bihar,5420,0,102.4,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Chandigarh,333,0,5.9,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Chhattisgarh,3875,0,89.4,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,DD,239,0,5,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,DNH,583,0,12.7,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,DVC,2811,0,61.5,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Delhi,4894,0,99.9,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Goa,437,0,8.9,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Gujarat,12136,0,261.2,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Haryana,8947,0,190.9,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Himachal Pradesh,1415,0,29,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Jammu & Kashmir and Ladakh,2190,547,44,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Jharkhand,1409,0,25.8,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Karnataka,9400,0,171.6,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Kerala,3041,0,62.2,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Madhya Pradesh,8450,0,189.3,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Maharashtra,16786,0,359.8,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Manipur,184,2,2.5,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Meghalaya,315,1,5.8,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Mizoram,95,1,1.6,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Nagaland,123,2,2.4,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Odisha,3974,0,82.8,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Puducherry,359,0,7.5,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Punjab,12087,0,270,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Rajasthan,11175,0,240.5,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Sikkim,91,0,1.3,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Tamil Nadu,13211,0,283.8,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Telangana,8334,0,167.8,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Tripura,278,3,4.9,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Uttar Pradesh,19070,0,360,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,Uttarakhand,1812,0,37.9,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-07,West Bengal,7651,0,163.5,copy,2020-07-08T12:00+05:30,grid-sentinel copy
+2020-07-09,AMNSIL,790,0,17.5,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Andhra Pradesh,7190,0,151.5,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Arunachal Pradesh,127,2,2.1,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Assam,1674,144,30.4,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Bihar,5383,0,100.2,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Chandigarh,309,0,5.9,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Chhattisgarh,4033,0,95.7,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,DD,237,0,5.2,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,DNH,609,0,13.8,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,DVC,3355,0,62.6,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Delhi,5647,0,107.4,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Goa,415,0,8.8,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Gujarat,12556,0,270.8,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Haryana,9302,0,194.3,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Himachal Pradesh,1385,0,28.1,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Jammu & Kashmir and Ladakh,2130,533,41.7,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Jharkhand,1332,0,26.3,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Karnataka,8203,0,157.7,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Kerala,3006,0,63.1,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Madhya Pradesh,9024,0,205,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Maharashtra,16572,0,366.3,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Manipur,184,1,3.1,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Meghalaya,277,0,5.4,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Mizoram,91,1,1.7,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Nagaland,139,1,2.7,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Odisha,3945,0,83.7,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Puducherry,342,0,7.3,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Punjab,11513,0,248.9,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Rajasthan,10930,0,239.6,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Sikkim,84,0,1.3,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Tamil Nadu,12881,0,285.4,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Telangana,8534,0,172.2,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Tripura,288,1,4.6,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Uttar Pradesh,21161,340,415.7,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,Uttarakhand,1935,0,42.3,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-09,West Bengal,7711,0,166.4,copy,2020-07-10T12:00+05:30,grid-sentinel copy
+2020-07-10,AMNSIL,765,0,17.5,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Andhra Pradesh,7178,0,150.7,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Arunachal Pradesh,119,1,2,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Assam,1613,214,28.6,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Bihar,5397,0,99.8,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Chandigarh,346,0,6.2,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Chhattisgarh,3840,0,93.8,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,DD,250,0,5.3,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,DNH,605,0,13.7,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,DVC,3237,0,61.3,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Delhi,5740,0,116.1,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Goa,423,0,9,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Gujarat,12753,0,276.2,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Haryana,9687,81,214,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Himachal Pradesh,1479,0,29.4,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Jammu & Kashmir and Ladakh,2231,558,43.6,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Jharkhand,1235,0,25,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Karnataka,8257,0,156.5,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Kerala,3077,0,62.9,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Madhya Pradesh,9183,0,202.6,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Maharashtra,16373,0,363.2,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Manipur,178,1,3.2,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Meghalaya,302,0,5,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Mizoram,93,1,1.6,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Nagaland,131,1,2.3,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Odisha,4131,0,85.2,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Puducherry,329,0,7.1,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Punjab,11811,0,258.5,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Rajasthan,11553,0,254.2,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Sikkim,84,0,1.2,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Tamil Nadu,12220,0,265.6,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Telangana,8490,0,167.5,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Tripura,283,2,4.5,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Uttar Pradesh,20988,0,413.6,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,Uttarakhand,1933,0,41.9,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-10,West Bengal,7627,0,163.1,copy,2020-07-11T12:00+05:30,grid-sentinel copy
+2020-07-11,AMNSIL,762,0,16.6,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Andhra Pradesh,7352,0,149,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Arunachal Pradesh,116,0,1.9,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Assam,1592,197,27.5,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Bihar,5438,0,98.8,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Chandigarh,272,0,5.3,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Chhattisgarh,3862,0,94.1,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,DD,242,0,5.3,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,DNH,614,0,13.8,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,DVC,2908,0,62.4,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Delhi,5507,0,104.7,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Goa,411,0,8.7,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Gujarat,12439,0,271.9,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Haryana,9087,0,178.4,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Himachal Pradesh,1376,0,28.6,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Jammu & Kashmir and Ladakh,2112,528,40.2,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Jharkhand,1319,0,24.7,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Karnataka,8130,0,158.9,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Kerala,3078,0,64,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Madhya Pradesh,9418,0,209.2,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Maharashtra,16398,0,370,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Manipur,176,2,2.5,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Meghalaya,300,0,4.9,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Mizoram,96,0,1.7,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Nagaland,127,1,2.3,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Odisha,3999,0,84.9,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Puducherry,326,0,7,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Punjab,11139,0,233.2,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Rajasthan,11921,0,263.4,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Sikkim,82,0,1.1,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Tamil Nadu,11838,0,261,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Telangana,8581,0,173.5,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Tripura,259,6,4.2,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Uttar Pradesh,21744,0,380.2,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,Uttarakhand,1825,0,40.6,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-11,West Bengal,7403,0,155.8,copy,2020-07-12T12:00+05:30,grid-sentinel copy
+2020-07-12,AMNSIL,797,0,16.7,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Andhra Pradesh,7090,0,149.7,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Arunachal Pradesh,115,0,2.1,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Assam,1528,177,26,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Bihar,5303,0,104.2,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Chandigarh,240,0,4.4,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Chhattisgarh,3833,0,91.3,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,DD,212,0,4.8,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,DNH,581,0,13.4,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,DVC,2830,0,62.4,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Delhi,5427,0,96.3,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Goa,367,0,7.5,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Gujarat,11095,0,254.1,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Haryana,8928,0,142.7,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Himachal Pradesh,1124,0,23.8,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Jammu & Kashmir and Ladakh,2043,511,38.6,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Jharkhand,1311,0,25.5,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Karnataka,7932,0,152.1,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Kerala,2953,0,59.2,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Madhya Pradesh,9291,0,205.5,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Maharashtra,16386,0,364.4,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Manipur,177,1,2.5,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Meghalaya,298,0,5.2,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Mizoram,95,0,1.7,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Nagaland,124,0,2.3,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Odisha,4165,0,87.7,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Puducherry,353,0,6.9,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Punjab,6726,0,125.6,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Rajasthan,11719,0,252,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Sikkim,68,0,0.8,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Tamil Nadu,10256,0,232.4,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Telangana,8909,0,174.6,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Tripura,253,2,4.2,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Uttar Pradesh,21342,0,393.9,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,Uttarakhand,1704,0,34.8,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-12,West Bengal,6992,0,149.2,copy,2020-07-13T12:00+05:30,grid-sentinel copy
+2020-07-13,AMNSIL,757,0,15.2,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Andhra Pradesh,7301,0,153,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Arunachal Pradesh,101,1,1.9,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Assam,1678,130,28.1,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Bihar,5547,0,98.8,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Chandigarh,279,0,5.4,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Chhattisgarh,3802,0,91.4,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,DD,241,0,5,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,DNH,611,0,13.4,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,DVC,2753,0,60.9,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Delhi,5414,0,97.8,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Goa,414,0,8.3,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Gujarat,12880,0,272.2,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Haryana,8514,50,169,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Himachal Pradesh,1357,0,28,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Jammu & Kashmir and Ladakh,2190,547,44.4,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Jharkhand,1290,0,25.9,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Karnataka,9006,0,169.2,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Kerala,3068,0,64,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Madhya Pradesh,9599,0,215.9,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Maharashtra,17281,0,375.9,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Manipur,181,2,2.5,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Meghalaya,309,0,5.4,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Mizoram,92,0,1.8,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Nagaland,126,2,2.3,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Odisha,4446,0,92.7,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Puducherry,360,0,7.8,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Punjab,9785,0,188.7,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Rajasthan,11377,0,242.2,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Sikkim,85,0,1.2,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Tamil Nadu,12304,0,261.3,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Telangana,9116,0,182.1,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Tripura,292,4,4.4,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Uttar Pradesh,21762,440,433.7,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,Uttarakhand,1865,0,40.7,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-13,West Bengal,7634,0,158.6,copy,2020-07-14T12:00+05:30,grid-sentinel copy
+2020-07-17,AMNSIL,841,0,18.6,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Andhra Pradesh,6792,0,145.8,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Arunachal Pradesh,96,1,1.9,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Assam,1735,135,32,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Bihar,5871,0,120,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Chandigarh,329,0,6.5,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Chhattisgarh,3968,0,94.9,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,DD,250,0,5.3,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,DNH,624,0,14.1,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,DVC,3047,0,66.3,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Delhi,5736,0,117.8,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Goa,387,0,8.1,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Gujarat,12844,0,277.4,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Haryana,9585,0,213.6,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Himachal Pradesh,1389,0,29.5,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Jammu & Kashmir and Ladakh,2114,373,41.9,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Jharkhand,1406,0,28.6,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Karnataka,7545,0,143.6,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Kerala,2907,0,58.3,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Madhya Pradesh,9742,0,222.5,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Maharashtra,16273,0,355.7,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Manipur,180,2,3,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Meghalaya,303,0,5.3,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Mizoram,95,1,1.5,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Nagaland,131,1,2.3,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Odisha,4134,0,87,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Puducherry,342,0,7.5,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Punjab,10893,0,237.6,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Rajasthan,12156,0,265.6,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Sikkim,90,0,1.3,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Tamil Nadu,12540,0,265.5,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Telangana,9570,0,186.8,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Tripura,286,2,5.1,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Uttar Pradesh,23419,0,463.1,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,Uttarakhand,1987,0,43.9,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-17,West Bengal,8374,0,170.1,copy,2020-07-18T12:00+05:30,grid-sentinel copy
+2020-07-18,AMNSIL,828,0,17.8,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Andhra Pradesh,7016,0,148,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Arunachal Pradesh,102,1,1.8,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Assam,1673,170,30.3,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Bihar,5793,0,119.1,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Chandigarh,310,0,6.4,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Chhattisgarh,4167,0,97.9,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,DD,242,0,5.3,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,DNH,612,0,14,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,DVC,3008,0,66.4,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Delhi,5611,0,113.7,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Goa,398,0,8,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Gujarat,12805,0,282.9,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Haryana,9439,0,206.5,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Himachal Pradesh,1413,0,30.5,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Jammu & Kashmir and Ladakh,2156,539,44.7,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Jharkhand,1379,0,29.1,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Karnataka,7636,0,146.7,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Kerala,2821,0,59.9,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Madhya Pradesh,10146,0,229.2,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Maharashtra,16705,0,366.6,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Manipur,189,1,2.2,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Meghalaya,342,0,5.6,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Mizoram,95,1,1.6,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Nagaland,129,1,2.1,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Odisha,4714,0,91.8,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Puducherry,348,0,7.5,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Punjab,11072,0,252.5,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Rajasthan,12408,0,268.5,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Sikkim,99,0,1.3,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Tamil Nadu,12785,0,267.6,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Telangana,9714,0,194.8,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Tripura,289,0,4.9,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Uttar Pradesh,22772,0,453.3,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,Uttarakhand,1846,0,41.6,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-18,West Bengal,8440,0,172.9,copy,2020-07-19T12:00+05:30,grid-sentinel copy
+2020-07-19,AMNSIL,779,0,17.6,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Andhra Pradesh,6934,0,147.8,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Arunachal Pradesh,103,0,1.9,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Assam,1574,121,28.4,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Bihar,5730,0,99.9,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Chandigarh,302,0,5.7,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Chhattisgarh,4082,0,99.1,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,DD,211,0,4.8,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,DNH,600,0,13.7,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,DVC,2928,0,63.9,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Delhi,5457,0,101.8,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Goa,367,0,7.4,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Gujarat,12525,0,281.3,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Haryana,8900,0,186.7,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Himachal Pradesh,1232,0,26.9,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Jammu & Kashmir and Ladakh,2100,525,39.7,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Jharkhand,1357,0,26.5,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Karnataka,7234,0,140.3,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Kerala,2920,0,57,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Madhya Pradesh,9877,0,223.8,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Maharashtra,16624,0,367.5,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Manipur,178,2,2.5,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Meghalaya,294,0,5.2,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Mizoram,96,0,1.6,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Nagaland,126,1,2.4,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Odisha,4563,0,96.7,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Puducherry,333,0,7,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Punjab,11006,0,239.2,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Rajasthan,11711,0,260.4,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Sikkim,77,0,1,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Tamil Nadu,10540,0,246.3,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Telangana,9967,0,193.2,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Tripura,258,1,4.5,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Uttar Pradesh,21788,0,417.7,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,Uttarakhand,1719,0,38.8,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-19,West Bengal,8297,0,159,copy,2020-07-20T12:00+05:30,grid-sentinel copy
+2020-07-20,AMNSIL,810,0,17.4,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Andhra Pradesh,7050,0,151.2,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Arunachal Pradesh,107,0,1.9,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Assam,1583,167,26.8,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Bihar,5240,0,91,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Chandigarh,292,0,6.1,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Chhattisgarh,4072,0,96.8,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,DD,238,0,5.1,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,DNH,623,0,14.1,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,DVC,2842,0,64,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Delhi,5030,0,99.7,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Goa,407,0,8.1,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Gujarat,13659,0,290.2,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Haryana,8587,0,172.5,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Himachal Pradesh,1393,11,28,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Jammu & Kashmir and Ladakh,2059,515,41,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Jharkhand,1306,0,27,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Karnataka,7692,0,144.6,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Kerala,2864,0,62.5,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Madhya Pradesh,9419,0,211,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Maharashtra,17515,0,382.3,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Manipur,184,2,2.6,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Meghalaya,293,0,5,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Mizoram,94,0,1.7,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Nagaland,130,1,2.5,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Odisha,4572,0,96.4,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Puducherry,353,0,7.2,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Punjab,9519,0,197.8,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Rajasthan,11539,0,248.6,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Sikkim,91,0,1.2,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Tamil Nadu,12551,0,264.1,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Telangana,9323,0,186.1,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Tripura,248,2,4,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Uttar Pradesh,20889,0,402,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,Uttarakhand,1818,0,40.1,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-20,West Bengal,7629,0,156.6,copy,2020-07-21T12:00+05:30,grid-sentinel copy
+2020-07-22,AMNSIL,791,0,17.5,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Andhra Pradesh,7454,0,159.6,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Arunachal Pradesh,94,1,1.7,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Assam,1713,110,30.4,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Bihar,5429,0,103,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Chandigarh,229,0,4.8,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Chhattisgarh,3873,0,93.4,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,DD,251,0,5.4,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,DNH,587,0,13.8,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,DVC,2915,0,63.2,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Delhi,3866,0,84.8,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Goa,411,0,8.7,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Gujarat,14231,0,313.5,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Haryana,6465,0,134.2,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Himachal Pradesh,1367,0,27.4,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Jammu & Kashmir and Ladakh,2042,510,42.1,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Jharkhand,1458,0,24.7,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Karnataka,8077,0,158.7,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Kerala,3185,0,66.7,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Madhya Pradesh,9544,0,217.9,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Maharashtra,17782,0,389.2,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Manipur,179,1,2.8,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Meghalaya,297,0,5.3,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Mizoram,96,2,1.7,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Nagaland,122,2,2.3,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Odisha,4104,0,91.9,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Puducherry,367,0,7.5,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Punjab,8720,0,188.3,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Rajasthan,10563,0,228.7,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Sikkim,85,0,1,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Tamil Nadu,13589,0,291.8,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Telangana,10205,0,200.7,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Tripura,260,2,4.1,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Uttar Pradesh,19371,0,362.2,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,Uttarakhand,1760,0,37.8,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-22,West Bengal,7654,0,148.6,copy,2020-07-23T12:00+05:30,grid-sentinel copy
+2020-07-23,AMNSIL,791,0,17.5,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Andhra Pradesh,7292,0,154.4,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Arunachal Pradesh,78,1,1.3,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Assam,1654,15,31.6,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Bihar,5221,0,98.8,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Chandigarh,271,0,5.2,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Chhattisgarh,3744,0,88.2,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,DD,245,0,5.4,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,DNH,643,0,14.4,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,DVC,2859,0,63.4,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Delhi,4453,0,88.2,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Goa,453,0,9.1,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Gujarat,14586,0,321.1,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Haryana,7569,0,155.3,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Himachal Pradesh,1374,0,28.5,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Jammu & Kashmir and Ladakh,2239,560,44,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Jharkhand,1393,0,24.9,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Karnataka,8470,0,162.1,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Kerala,3136,0,66.8,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Madhya Pradesh,9646,0,217.3,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Maharashtra,17773,0,381.7,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Manipur,179,1,2.5,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Meghalaya,312,2,5.4,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Mizoram,98,1,1.6,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Nagaland,137,1,2.2,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Odisha,4163,0,86.6,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Puducherry,374,0,7.9,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Punjab,9520,0,214.8,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Rajasthan,11384,0,244.1,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Sikkim,76,0,1,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Tamil Nadu,13473,0,296.8,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Telangana,8000,0,173,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Tripura,271,3,4.5,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Uttar Pradesh,21459,0,400.1,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,Uttarakhand,1763,0,39,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-23,West Bengal,7066,0,136.5,copy,2020-07-24T12:00+05:30,grid-sentinel copy
+2020-07-25,AMNSIL,815,0,17.3,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Andhra Pradesh,6992,0,151.5,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Arunachal Pradesh,96,1,1.4,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Assam,1726,118,32.3,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Bihar,5443,0,109.9,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Chandigarh,281,0,5.6,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Chhattisgarh,3915,0,92,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,DD,245,0,4.2,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,DNH,630,0,14.3,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,DVC,2927,0,63.9,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Delhi,4832,0,96.3,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Goa,420,0,8.7,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Gujarat,13962,0,305.4,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Haryana,8685,45,184.1,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Himachal Pradesh,1397,0,29,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Jammu & Kashmir and Ladakh,2033,508,42.4,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Jharkhand,1562,0,26.7,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Karnataka,7431,0,149.3,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Kerala,3051,0,63.2,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Madhya Pradesh,9763,0,218.7,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Maharashtra,16438,0,362.2,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Manipur,189,1,2.7,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Meghalaya,309,0,5.4,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Mizoram,92,1,1.5,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Nagaland,130,1,2.3,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Odisha,4171,0,84.4,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Puducherry,350,0,7.6,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Punjab,11118,0,250.2,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Rajasthan,10512,0,224.4,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Sikkim,83,0,1,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Tamil Nadu,12967,0,278.6,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Telangana,9220,0,181,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Tripura,291,5,4.7,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Uttar Pradesh,21827,0,424.8,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,Uttarakhand,1745,0,39,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-25,West Bengal,7671,0,151.3,copy,2020-07-26T12:00+05:30,grid-sentinel copy
+2020-07-26,AMNSIL,818,0,18.1,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Andhra Pradesh,6932,0,151.2,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Arunachal Pradesh,94,1,1.8,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Assam,1653,150,30.8,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Bihar,5683,0,116.4,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Chandigarh,290,0,5.4,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Chhattisgarh,4252,0,99,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,DD,215,0,4.8,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,DNH,610,0,14,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,DVC,2878,0,64.1,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Delhi,5278,0,99.2,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Goa,401,0,8.3,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Gujarat,13037,0,288.4,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Haryana,8546,0,185.7,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Himachal Pradesh,1106,0,23.8,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Jammu & Kashmir and Ladakh,2144,536,43,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Jharkhand,1555,0,27.3,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Karnataka,7085,0,139.3,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Kerala,2954,0,59.2,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Madhya Pradesh,9818,0,218.2,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Maharashtra,15900,0,357.6,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Manipur,184,1,2.8,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Meghalaya,293,0,5.3,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Mizoram,91,1,1.6,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Nagaland,117,1,2.1,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Odisha,4275,0,87.9,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Puducherry,331,0,6.9,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Punjab,11558,0,263.5,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Rajasthan,10565,0,230.2,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Sikkim,78,0,0.9,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Tamil Nadu,10257,0,231.3,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Telangana,9375,0,188.4,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Tripura,291,2,5,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Uttar Pradesh,22501,170,436.5,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,Uttarakhand,1724,0,37.5,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-26,West Bengal,8382,0,164.6,copy,2020-07-27T12:00+05:30,grid-sentinel copy
+2020-07-27,AMNSIL,834,0,17.5,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Andhra Pradesh,7498,0,160.6,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Arunachal Pradesh,105,0,1.9,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Assam,1674,137,30.4,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Bihar,5623,0,115.1,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Chandigarh,339,0,6.5,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Chhattisgarh,4439,0,104.6,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,DD,237,0,5,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,DNH,636,0,14.3,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,DVC,2807,0,62.8,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Delhi,5410,0,112.7,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Goa,426,0,8.6,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Gujarat,14249,0,308.3,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Haryana,9324,40,202.1,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Himachal Pradesh,1147,6,23.3,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Jammu & Kashmir and Ladakh,2017,504,44.2,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Jharkhand,1402,0,26.6,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Karnataka,8340,0,156.9,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Kerala,3199,0,65.4,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Madhya Pradesh,10109,0,231.4,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Maharashtra,17119,0,376.6,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Manipur,177,1,2.7,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Meghalaya,293,0,5.2,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Mizoram,98,0,1.5,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Nagaland,115,1,2.4,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Odisha,4191,0,88.4,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Puducherry,373,0,7.7,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Punjab,12360,0,278.4,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Rajasthan,11697,0,250.7,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Sikkim,85,0,1.1,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Tamil Nadu,12571,0,272.2,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Telangana,10677,0,209.4,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Tripura,269,1,4.8,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Uttar Pradesh,22853,100,469.1,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,Uttarakhand,1861,0,41.1,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-27,West Bengal,8199,0,174.1,copy,2020-07-28T12:00+05:30,grid-sentinel copy
+2020-07-28,AMNSIL,851,0,19.4,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Andhra Pradesh,8296,0,167.2,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Arunachal Pradesh,103,0,2.1,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Assam,1780,61,32.1,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Bihar,5563,0,99.4,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Chandigarh,360,0,6.6,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Chhattisgarh,4382,0,102.4,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,DD,252,0,5.4,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,DNH,640,0,14.3,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,DVC,2835,0,63,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Delhi,6101,0,117.5,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Goa,421,0,8.8,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Gujarat,14329,0,320.8,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Haryana,9855,0,216.7,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Himachal Pradesh,1330,0,25.3,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Jammu & Kashmir and Ladakh,2260,565,41.2,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Jharkhand,1361,0,27.1,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Karnataka,8565,0,165.1,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Kerala,3119,0,66,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Madhya Pradesh,10169,0,231.9,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Maharashtra,17653,0,385.9,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Manipur,197,2,2.6,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Meghalaya,290,0,5.2,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Mizoram,94,0,1.7,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Nagaland,124,0,2.4,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Odisha,4214,0,87.6,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Puducherry,349,0,7.6,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Punjab,12782,0,292.2,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Rajasthan,12255,0,266.5,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Sikkim,82,0,0.9,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Tamil Nadu,12598,0,279.2,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Telangana,11177,0,211.9,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Tripura,268,1,4.6,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Uttar Pradesh,22039,0,443.9,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,Uttarakhand,1826,0,39.8,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-28,West Bengal,7912,0,167.1,copy,2020-07-29T12:00+05:30,grid-sentinel copy
+2020-07-29,AMNSIL,852,0,17.3,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Andhra Pradesh,7954,0,163.5,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Arunachal Pradesh,98,1,3,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Assam,1779,30,31.9,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Bihar,5504,0,105.4,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Chandigarh,327,0,6.2,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Chhattisgarh,4404,0,101.9,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,DD,254,0,5.4,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,DNH,645,0,14.6,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,DVC,2852,0,61.6,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Delhi,5938,0,111.9,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Goa,437,0,8.9,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Gujarat,14785,0,323.9,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Haryana,9751,0,211.4,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Himachal Pradesh,1323,0,28.8,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Jammu & Kashmir and Ladakh,2130,533,40.5,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Jharkhand,1420,0,27.7,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Karnataka,8672,0,163.9,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Kerala,2631,0,60.3,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Madhya Pradesh,9535,0,215.5,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Maharashtra,17792,0,384.8,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Manipur,197,1,2.6,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Meghalaya,289,0,5.2,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Mizoram,95,2,1.7,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Nagaland,115,2,2.4,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Odisha,4408,0,88.3,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Puducherry,348,0,7.2,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Punjab,12991,0,291.2,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Rajasthan,12648,0,273.8,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Sikkim,81,0,1,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Tamil Nadu,12037,0,268.2,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Telangana,10098,0,197.2,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Tripura,268,1,4.5,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Uttar Pradesh,20284,0,388.7,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,Uttarakhand,1731,0,37.8,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-29,West Bengal,7992,0,152.5,copy,2020-07-30T12:00+05:30,grid-sentinel copy
+2020-07-31,AMNSIL,780,0,17.6,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Andhra Pradesh,8074,0,170.5,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Arunachal Pradesh,97,1,1.5,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Assam,1738,8,31.9,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Bihar,5555,0,105.6,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Chandigarh,289,0,5.7,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Chhattisgarh,4565,0,109.7,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,DD,259,0,5.5,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,DNH,645,0,14.4,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,DVC,3008,0,63.1,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Delhi,5128,0,105.7,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Goa,413,0,8.4,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Gujarat,14670,0,316.8,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Haryana,8801,0,182.8,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Himachal Pradesh,1359,0,30.7,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Jammu & Kashmir and Ladakh,2217,554,43.6,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Jharkhand,1460,0,27.3,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Karnataka,8746,0,164.8,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Kerala,2787,0,58.7,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Madhya Pradesh,9961,0,226.8,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Maharashtra,17499,0,383.9,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Manipur,190,1,2.6,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Meghalaya,345,0,5.2,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Mizoram,95,1,1.6,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Nagaland,125,0,2.2,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Odisha,4633,0,91,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Puducherry,352,0,7.7,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Punjab,11279,0,244.8,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Rajasthan,11486,0,244.7,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Sikkim,85,0,1,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Tamil Nadu,12957,0,274.3,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Telangana,11034,0,215.3,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Tripura,265,3,4.8,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Uttar Pradesh,21334,0,403.8,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,Uttarakhand,1765,0,38.7,copy,2020-08-01T12:00+05:30,grid-sentinel copy
+2020-07-31,West Bengal,8568,0,172.3,copy,2020-08-01T12:00+05:30,grid-sentinel copy

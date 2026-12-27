@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peakcast"
+version = "0.1.0"
+description = "Day-ahead daily peak power demand forecasts for five western Indian states, published every evening and graded against Grid-India's official reports."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "requests>=2.32",
+    "xlrd>=2.0.1",
+    "lightgbm>=4.5",
+    "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+timesfm = ["timesfm[torch]==3.0.2"]
+holidays = ["holidays>=0.111"]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11", "holidays>=0.111", "types-requests", "pandas-stubs"]
+
+[project.scripts]
+peakcast = "peakcast.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+peakcast = ["*.sql", "templates/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+check_untyped_defs = true

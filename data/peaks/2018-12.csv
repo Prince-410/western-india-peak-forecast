@@ -1,0 +1,37 @@
+date,state,peak_mw,shortage_mw,energy_mu,file_id,known_at,source
+2018-12-31,Andhra Pradesh,8005,0,163,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Arunachal Pradesh,123,2,2.4,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Assam,1361,31,23.4,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Bihar,4362,0,76.8,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Chandigarh,234,0,3.7,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Chhattisgarh,3473,0,76.6,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,DD,302,0,6.6,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,DNH,729,0,16.9,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,DVC,3123,0,65.3,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Delhi,4292,0,69,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Essar steel,578,0,11.4,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Goa,462,0,9.4,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Gujarat,15141,0,316.8,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Haryana,6445,138,125,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Himachal Pradesh,1657,0,30.1,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Jammu & Kashmir and Ladakh,2400,600,50.2,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Jharkhand,1199,0,26.1,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Karnataka,10846,0,203.1,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Kerala,3632,0,69.1,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Madhya Pradesh,13860,0,258.3,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Maharashtra,19980,0,386.6,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Manipur,203,3,2.8,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Meghalaya,338,0,6.6,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Mizoram,93,1,1.8,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Nagaland,121,2,2.2,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Odisha,3852,0,71.5,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Puducherry,357,0,6.7,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Punjab,5657,0,110.9,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Rajasthan,12676,0,236.6,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Sikkim,95,0,1.4,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Tamil Nadu,13631,0,279.7,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Telangana,8886,0,179,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Tripura,228,1,3.6,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Uttar Pradesh,14125,0,291.2,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,Uttarakhand,2096,0,38.1,copy,2019-01-01T12:00+05:30,grid-sentinel copy
+2018-12-31,West Bengal,6363,0,110.1,copy,2019-01-01T12:00+05:30,grid-sentinel copy

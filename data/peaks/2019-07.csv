@@ -1,0 +1,1117 @@
+date,state,peak_mw,shortage_mw,energy_mu,file_id,known_at,source
+2019-07-01,Andhra Pradesh,7940,0,169.9,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Arunachal Pradesh,124,2,2.3,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Assam,1764,136,33,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Bihar,5392,0,104.7,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Chandigarh,376,0,7.2,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Chhattisgarh,3442,0,80.8,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,DD,298,0,6.6,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,DNH,744,0,17.4,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,DVC,3111,0,64.6,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Delhi,7135,0,145.2,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Essar steel,249,0,4.7,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Goa,541,0,10,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Gujarat,15189,0,330.7,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Haryana,10699,0,228.1,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Himachal Pradesh,1444,12,29.6,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Jammu & Kashmir and Ladakh,2150,538,44.4,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Jharkhand,1070,0,23.4,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Karnataka,9322,0,184.6,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Kerala,3831,0,76.4,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Madhya Pradesh,7987,0,172.7,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Maharashtra,16937,0,376.7,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Manipur,172,2,2.5,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Meghalaya,310,0,5.6,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Mizoram,93,3,1.9,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Nagaland,126,1,2.3,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Odisha,3434,0,76.5,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Puducherry,418,0,8.4,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Punjab,13027,0,290.1,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Rajasthan,11399,0,247.9,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Sikkim,89,0,1.1,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Tamil Nadu,15477,0,334.9,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Telangana,6910,0,144.8,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Tripura,275,2,5.3,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Uttar Pradesh,21165,410,454.3,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,Uttarakhand,2158,0,46.5,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-01,West Bengal,8493,0,167.6,copy,2019-07-02T12:00+05:30,grid-sentinel copy
+2019-07-02,Andhra Pradesh,8089,0,171.9,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Arunachal Pradesh,130,1,2.2,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Assam,1762,109,31.7,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Bihar,4903,0,92.6,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Chandigarh,380,0,7.2,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Chhattisgarh,3191,0,73.1,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,DD,320,0,7.1,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,DNH,760,0,17.8,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,DVC,3001,0,63.2,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Delhi,7254,0,147.1,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Essar steel,274,0,5.1,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Goa,541,0,10,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Gujarat,15436,0,339,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Haryana,10675,0,223.9,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Himachal Pradesh,1450,0,30.6,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Jammu & Kashmir and Ladakh,2019,505,45.6,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Jharkhand,1000,0,20.2,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Karnataka,9829,0,192.6,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Kerala,3802,0,77.1,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Madhya Pradesh,7471,0,167.2,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Maharashtra,17130,0,380.3,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Manipur,174,3,2.6,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Meghalaya,339,0,6,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Mizoram,90,1,1.7,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Nagaland,126,3,2.2,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Odisha,3800,0,74.6,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Puducherry,395,0,8.7,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Punjab,13008,0,282.1,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Rajasthan,10985,0,237.5,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Sikkim,93,0,1.2,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Tamil Nadu,15354,0,339.7,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Telangana,6824,0,145.5,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Tripura,262,4,4.8,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Uttar Pradesh,20589,0,441.3,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,Uttarakhand,2111,0,45.4,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-02,West Bengal,8098,0,164.7,copy,2019-07-03T12:00+05:30,grid-sentinel copy
+2019-07-03,Andhra Pradesh,8164,0,171.4,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Arunachal Pradesh,128,1,2.2,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Assam,1789,82,30.9,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Bihar,5286,0,99.3,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Chandigarh,367,0,7.4,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Chhattisgarh,3313,0,73.8,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,DD,335,0,7.5,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,DNH,800,0,18.5,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,DVC,3029,0,65.3,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Delhi,6977,0,145.3,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Essar steel,284,0,4.7,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Goa,541,0,10,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Gujarat,15030,0,331.1,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Haryana,10850,125,237.2,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Himachal Pradesh,1499,0,31.8,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Jammu & Kashmir and Ladakh,2006,354,45.9,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Jharkhand,1022,0,21.9,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Karnataka,9905,0,195.9,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Kerala,3696,0,75.2,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Madhya Pradesh,7428,0,156.6,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Maharashtra,17477,0,387,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Manipur,167,2,2.4,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Meghalaya,330,0,6.2,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Mizoram,97,1,1.7,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Nagaland,132,2,2.6,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Odisha,3926,0,80.4,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Puducherry,436,0,8.9,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Punjab,13041,0,300,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Rajasthan,11017,0,242.7,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Sikkim,93,0,1.2,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Tamil Nadu,15719,0,342.8,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Telangana,7085,0,146.3,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Tripura,278,1,5,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Uttar Pradesh,20648,340,433.9,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,Uttarakhand,2128,0,47,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-03,West Bengal,8285,0,164.8,copy,2019-07-04T12:00+05:30,grid-sentinel copy
+2019-07-04,Andhra Pradesh,8564,0,179.4,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Arunachal Pradesh,139,0,2.4,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Assam,1797,81,35,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Bihar,5542,0,106.2,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Chandigarh,313,0,6.1,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Chhattisgarh,3544,0,79.8,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,DD,336,0,7.5,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,DNH,810,0,18.8,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,DVC,3157,0,66.3,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Delhi,6877,0,139.2,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Essar steel,292,0,5.3,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Goa,541,0,10,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Gujarat,13988,0,318.1,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Haryana,10748,0,208.2,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Himachal Pradesh,1403,0,30,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Jammu & Kashmir and Ladakh,2177,544,41.6,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Jharkhand,1000,0,22.7,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Karnataka,10006,0,195.4,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Kerala,3659,0,73.4,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Madhya Pradesh,7484,0,161.1,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Maharashtra,17761,7,392.8,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Manipur,154,2,2.5,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Meghalaya,332,0,5.9,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Mizoram,94,1,1.7,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Nagaland,137,2,2.5,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Odisha,3864,0,81.6,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Puducherry,457,0,9.4,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Punjab,12900,0,289.9,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Rajasthan,11049,0,237.3,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Sikkim,94,0,1.2,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Tamil Nadu,15850,0,346.7,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Telangana,7240,0,152.5,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Tripura,287,2,5.1,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Uttar Pradesh,20770,0,441.2,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,Uttarakhand,2051,0,45.2,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-04,West Bengal,8796,0,176.1,copy,2019-07-05T12:00+05:30,grid-sentinel copy
+2019-07-05,Andhra Pradesh,8343,0,169.3,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Arunachal Pradesh,128,4,2.2,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Assam,1801,58,34,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Bihar,5540,0,107.8,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Chandigarh,325,0,6.5,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Chhattisgarh,3453,0,81.1,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,DD,341,0,7.6,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,DNH,794,0,18.6,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,DVC,3083,0,65.5,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Delhi,6118,0,126.4,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Essar steel,283,0,5.1,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Goa,541,0,10,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Gujarat,14361,0,322.7,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Haryana,9393,0,205.8,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Himachal Pradesh,1424,0,29.9,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Jammu & Kashmir and Ladakh,2170,543,41.9,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Jharkhand,1035,0,23.4,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Karnataka,10065,0,191.5,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Kerala,3594,0,72.8,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Madhya Pradesh,6961,0,157.7,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Maharashtra,18021,0,386.3,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Manipur,158,4,2.6,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Meghalaya,341,7,5.8,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Mizoram,91,6,2,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Nagaland,144,3,2.2,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Odisha,4018,0,81,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Puducherry,450,0,9.5,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Punjab,12955,0,284.4,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Rajasthan,9928,0,220.9,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Sikkim,97,0,1.2,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Tamil Nadu,15727,0,347.2,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Telangana,7388,0,152.5,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Tripura,311,12,5.6,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Uttar Pradesh,19745,0,403,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,Uttarakhand,2046,0,45.1,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-05,West Bengal,8596,0,177.9,copy,2019-07-06T12:00+05:30,grid-sentinel copy
+2019-07-06,Andhra Pradesh,8288,0,179.4,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Arunachal Pradesh,124,2,2.1,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Assam,1457,20,30.9,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Bihar,5339,0,101.6,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Chandigarh,312,0,6,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Chhattisgarh,3373,0,77.9,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,DD,327,0,7.5,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,DNH,800,0,18.6,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,DVC,3046,0,64,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Delhi,5908,0,122.3,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Essar steel,326,0,5.5,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Goa,541,0,10,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Gujarat,14561,0,321.8,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Haryana,9633,0,210.4,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Himachal Pradesh,1427,0,29.9,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Jammu & Kashmir and Ladakh,2029,507,41,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Jharkhand,1020,0,22.6,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Karnataka,9235,0,183.5,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Kerala,3554,0,72.7,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Madhya Pradesh,7030,0,154.9,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Maharashtra,17150,0,382.6,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Manipur,168,1,2.3,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Meghalaya,312,0,5.6,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Mizoram,88,2,1.7,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Nagaland,143,2,2,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Odisha,3986,0,79.7,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Puducherry,444,0,9.5,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Punjab,12418,0,271.4,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Rajasthan,9814,0,218.1,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Sikkim,89,0,1,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Tamil Nadu,15402,0,336.3,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Telangana,7073,0,150.4,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Tripura,245,5,5.2,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Uttar Pradesh,19040,0,364.9,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,Uttarakhand,2021,0,44.2,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-06,West Bengal,8253,0,161.8,copy,2019-07-07T12:00+05:30,grid-sentinel copy
+2019-07-07,Andhra Pradesh,8103,0,175.1,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Arunachal Pradesh,125,2,2.2,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Assam,1523,194,26.8,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Bihar,4914,0,83.7,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Chandigarh,298,0,5.6,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Chhattisgarh,3494,0,79,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,DD,326,0,6.7,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,DNH,771,0,17.3,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,DVC,3058,0,65.3,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Delhi,6192,0,119.6,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Essar steel,374,0,6.7,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Goa,541,0,10.5,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Gujarat,13331,0,305.1,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Haryana,9206,0,199.5,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Himachal Pradesh,1176,0,25,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Jammu & Kashmir and Ladakh,2144,536,43,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Jharkhand,1016,0,21.5,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Karnataka,8902,0,172.9,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Kerala,3379,0,65.4,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Madhya Pradesh,7209,0,157.1,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Maharashtra,16561,0,367.1,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Manipur,157,3,2.4,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Meghalaya,317,0,5.9,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Mizoram,76,2,1.4,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Nagaland,118,2,2.1,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Odisha,3877,0,80.6,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Puducherry,423,0,8.7,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Punjab,12166,0,270,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Rajasthan,9097,0,201.3,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Sikkim,72,0,0.8,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Tamil Nadu,13642,0,317.2,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Telangana,6863,0,147.3,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Tripura,253,0,4.3,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Uttar Pradesh,18607,0,377.9,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,Uttarakhand,1893,0,42.2,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-07,West Bengal,7648,0,144.9,copy,2019-07-08T12:00+05:30,grid-sentinel copy
+2019-07-08,Andhra Pradesh,8588,0,182.5,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Arunachal Pradesh,128,1,2.5,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Assam,1575,150,27.6,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Bihar,4341,0,78.9,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Chandigarh,346,0,6.5,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Chhattisgarh,3482,0,82.5,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,DD,324,0,7.2,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,DNH,790,0,18.2,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,DVC,2915,0,65.3,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Delhi,6305,0,130.2,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Essar steel,341,0,6.1,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Goa,541,0,11.6,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Gujarat,15005,0,331.7,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Haryana,9782,0,214.9,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Himachal Pradesh,1360,0,28.1,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Jammu & Kashmir and Ladakh,2286,571,44.1,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Jharkhand,1131,0,23.5,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Karnataka,9895,0,188.5,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Kerala,3512,0,69.2,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Madhya Pradesh,7558,0,160.3,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Maharashtra,17706,0,392.3,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Manipur,156,2,2.3,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Meghalaya,317,0,5.6,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Mizoram,89,2,1.7,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Nagaland,130,2,2.3,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Odisha,4007,0,84,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Puducherry,432,0,8.9,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Punjab,12602,0,291.7,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Rajasthan,9958,0,218.1,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Sikkim,83,0,1,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Tamil Nadu,15645,0,336.8,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Telangana,7228,0,155.9,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Tripura,255,3,4.5,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Uttar Pradesh,18605,0,368.4,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,Uttarakhand,2034,0,43.9,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-08,West Bengal,8007,0,164.1,copy,2019-07-09T12:00+05:30,grid-sentinel copy
+2019-07-09,Andhra Pradesh,9063,0,188.4,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Arunachal Pradesh,121,2,2.3,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Assam,1663,134,28.7,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Bihar,4348,0,69.9,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Chandigarh,284,0,6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Chhattisgarh,3755,0,83.4,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,DD,335,0,7.6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,DNH,788,0,18.6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,DVC,2986,0,65.5,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Delhi,6172,0,113.4,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Essar steel,359,0,5.6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Goa,541,0,11.6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Gujarat,15026,0,340.4,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Haryana,9675,0,207.9,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Himachal Pradesh,1289,0,28.2,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Jammu & Kashmir and Ladakh,2033,508,40.8,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Jharkhand,1097,0,23.2,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Karnataka,10380,0,195.2,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Kerala,3326,0,68.6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Madhya Pradesh,7822,0,165.3,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Maharashtra,18266,0,402.8,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Manipur,163,3,2.5,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Meghalaya,321,0,6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Mizoram,92,2,1.8,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Nagaland,128,1,2.3,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Odisha,3974,0,85.1,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Puducherry,403,0,8.3,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Punjab,12446,0,268.9,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Rajasthan,10437,0,225.8,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Sikkim,92,0,1.3,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Tamil Nadu,15018,0,338.4,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Telangana,7522,0,164.2,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Tripura,246,1,4.6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Uttar Pradesh,16908,0,325.6,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,Uttarakhand,1933,0,41.9,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-09,West Bengal,8036,0,170.8,copy,2019-07-10T12:00+05:30,grid-sentinel copy
+2019-07-10,Andhra Pradesh,8785,0,185.9,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Arunachal Pradesh,124,2,2.2,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Assam,1634,122,27.1,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Bihar,4110,0,76.5,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Chandigarh,286,0,5.9,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Chhattisgarh,3845,0,87.3,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,DD,336,0,7.6,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,DNH,798,0,18.7,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,DVC,3005,0,65,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Delhi,6570,0,127.8,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Essar steel,464,0,9.1,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Goa,541,0,11.6,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Gujarat,15302,0,344.5,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Haryana,9739,0,210.1,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Himachal Pradesh,1389,0,29.8,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Jammu & Kashmir and Ladakh,2116,529,42,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Jharkhand,1000,0,22.8,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Karnataka,10147,0,188.8,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Kerala,3339,0,66.1,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Madhya Pradesh,8168,0,174.2,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Maharashtra,18118,0,403.7,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Manipur,163,4,2.6,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Meghalaya,324,0,6.4,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Mizoram,87,1,1.7,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Nagaland,126,3,2.2,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Odisha,4403,0,89.5,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Puducherry,382,0,8.2,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Punjab,11929,0,262.6,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Rajasthan,10815,0,239.7,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Sikkim,93,0,1.1,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Tamil Nadu,14840,0,327.8,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Telangana,7846,0,166.6,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Tripura,259,2,4.6,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Uttar Pradesh,15858,890,318.3,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,Uttarakhand,1985,0,43.9,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-10,West Bengal,8021,0,168.6,copy,2019-07-11T12:00+05:30,grid-sentinel copy
+2019-07-11,Andhra Pradesh,8798,0,187.1,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Arunachal Pradesh,131,2,2.3,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Assam,1575,192,27.2,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Bihar,3809,0,59.2,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Chandigarh,267,0,5.5,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Chhattisgarh,3981,0,91.8,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,DD,337,0,7.6,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,DNH,797,0,18.7,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,DVC,2927,0,64.7,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Delhi,6826,0,135.5,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Essar steel,452,0,7.2,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Goa,541,0,11.6,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Gujarat,16025,0,354.4,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Haryana,9779,0,214.6,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Himachal Pradesh,1375,10,29,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Jammu & Kashmir and Ladakh,1867,467,42.4,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Jharkhand,999,0,22.6,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Karnataka,10056,0,190,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Kerala,3386,0,67.2,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Madhya Pradesh,8408,0,180.9,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Maharashtra,18013,0,403.8,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Manipur,152,1,2.4,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Meghalaya,310,0,5.3,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Mizoram,82,2,1.7,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Nagaland,135,3,2.2,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Odisha,4318,0,88.3,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Puducherry,388,0,8.1,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Punjab,10953,0,244.6,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Rajasthan,11238,0,242.6,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Sikkim,87,0,1.2,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Tamil Nadu,14696,0,327.2,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Telangana,7733,0,163.8,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Tripura,241,2,4.5,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Uttar Pradesh,16410,870,313.4,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,Uttarakhand,1863,0,40.3,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-11,West Bengal,7870,0,164.9,copy,2019-07-12T12:00+05:30,grid-sentinel copy
+2019-07-12,Andhra Pradesh,9238,0,189,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Arunachal Pradesh,124,0,2.2,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Assam,1446,260,26.5,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Bihar,4442,0,69.9,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Chandigarh,260,0,5.4,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Chhattisgarh,4138,0,96,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,DD,344,0,7.7,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,DNH,788,0,18.6,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,DVC,3117,0,66.6,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Delhi,6744,0,137.8,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Essar steel,316,0,5.6,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Goa,541,0,11.6,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Gujarat,16255,0,362.9,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Haryana,9765,0,212.3,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Himachal Pradesh,1449,0,29.8,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Jammu & Kashmir and Ladakh,2038,509,43.5,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Jharkhand,1006,0,23.9,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Karnataka,10403,0,196.5,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Kerala,3575,25,70.1,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Madhya Pradesh,8572,0,189.1,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Maharashtra,18428,0,407.6,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Manipur,158,2,2.3,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Meghalaya,316,0,6.3,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Mizoram,86,1,1.4,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Nagaland,133,3,2.3,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Odisha,4362,0,89.7,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Puducherry,396,0,8.2,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Punjab,10632,0,234.5,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Rajasthan,11451,0,249.6,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Sikkim,89,0,1.1,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Tamil Nadu,14962,68,334.7,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Telangana,7900,0,169.9,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Tripura,280,2,3.6,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Uttar Pradesh,17039,2635,339.7,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,Uttarakhand,1944,0,41.1,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-12,West Bengal,8675,0,152.9,copy,2019-07-13T12:00+05:30,grid-sentinel copy
+2019-07-13,Andhra Pradesh,8831,0,184.1,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Arunachal Pradesh,113,4,2.1,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Assam,1674,54,28.1,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Bihar,4315,0,70.2,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Chandigarh,222,0,4.7,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Chhattisgarh,4319,0,99.2,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,DD,336,0,7.7,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,DNH,792,0,18.6,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,DVC,3037,0,66.8,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Delhi,6643,0,132.5,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Essar steel,254,0,5.2,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Goa,541,0,11.6,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Gujarat,16282,0,364.6,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Haryana,9616,0,207.1,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Himachal Pradesh,1255,0,27,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Jammu & Kashmir and Ladakh,1891,473,40.1,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Jharkhand,1164,0,25.2,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Karnataka,9984,0,196.1,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Kerala,3487,0,72.2,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Madhya Pradesh,8772,0,194.2,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Maharashtra,18383,0,415,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Manipur,154,7,2.4,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Meghalaya,325,6,5.7,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Mizoram,95,4,1.8,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Nagaland,118,7,2.2,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Odisha,4131,0,90.6,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Puducherry,361,0,7.6,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Punjab,9820,0,215,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Rajasthan,11695,0,252.4,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Sikkim,85,0,1,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Tamil Nadu,14358,0,322.9,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Telangana,7733,0,166.9,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Tripura,221,14,4.1,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Uttar Pradesh,17631,160,363.5,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,Uttarakhand,1831,0,38,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-13,West Bengal,8311,0,169.5,copy,2019-07-14T12:00+05:30,grid-sentinel copy
+2019-07-14,Andhra Pradesh,7970,0,171.8,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Arunachal Pradesh,109,8,2,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Assam,1403,43,25.9,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Bihar,4533,0,71.2,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Chandigarh,193,0,3.7,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Chhattisgarh,4421,0,102.8,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,DD,312,0,7.1,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,DNH,776,0,18.4,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,DVC,3032,0,66.6,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Delhi,6486,0,125.5,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Essar steel,340,0,6.2,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Goa,541,0,11.6,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Gujarat,15223,0,346.8,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Haryana,9636,0,192.3,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Himachal Pradesh,1213,0,25.3,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Jammu & Kashmir and Ladakh,1957,489,40.7,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Jharkhand,1183,0,25.2,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Karnataka,9278,0,182.3,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Kerala,3296,0,65.6,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Madhya Pradesh,8826,0,193.3,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Maharashtra,17698,0,404.8,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Manipur,141,7,2.4,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Meghalaya,293,10,5.3,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Mizoram,86,4,1.6,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Nagaland,113,9,2.1,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Odisha,4879,0,92.4,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Puducherry,336,0,6.9,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Punjab,9341,0,174.4,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Rajasthan,11514,0,247.6,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Sikkim,70,0,0.8,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Tamil Nadu,12825,0,294.6,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Telangana,7950,0,170.2,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Tripura,220,19,4.1,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Uttar Pradesh,19087,0,370.5,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,Uttarakhand,1608,0,34.4,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-14,West Bengal,8602,0,169.2,copy,2019-07-15T12:00+05:30,grid-sentinel copy
+2019-07-15,Andhra Pradesh,8348,0,172.3,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Arunachal Pradesh,129,3,2.4,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Assam,1423,250,24.5,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Bihar,4894,0,89.3,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Chandigarh,222,0,4.4,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Chhattisgarh,4441,0,104.7,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,DD,332,0,7.4,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,DNH,796,0,18.7,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,DVC,3106,0,67.7,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Delhi,5965,0,118.5,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Essar steel,343,0,5.8,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Goa,541,0,11.3,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Gujarat,16090,0,362.2,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Haryana,8149,0,175.3,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Himachal Pradesh,1384,0,28.3,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Jammu & Kashmir and Ladakh,2084,521,39.9,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Jharkhand,1216,0,26.4,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Karnataka,10179,0,194.8,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Kerala,3667,0,70,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Madhya Pradesh,9267,0,202,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Maharashtra,19267,0,432,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Manipur,164,2,2.5,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Meghalaya,305,0,5.1,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Mizoram,95,1,1.7,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Nagaland,134,1,2.1,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Odisha,4971,0,107.6,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Puducherry,365,0,7.6,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Punjab,7593,0,166,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Rajasthan,11917,0,256.5,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Sikkim,59,0,0.7,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Tamil Nadu,14156,0,303.6,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Telangana,8105,0,174.7,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Tripura,218,5,3.9,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Uttar Pradesh,18136,0,353.6,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,Uttarakhand,1827,0,37.8,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-15,West Bengal,9116,0,181.7,copy,2019-07-16T12:00+05:30,grid-sentinel copy
+2019-07-16,Andhra Pradesh,8408,0,178.1,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Arunachal Pradesh,118,2,2.4,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Assam,1616,100,27.3,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Bihar,5065,0,95.7,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Chandigarh,205,0,4.3,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Chhattisgarh,4632,0,105.6,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,DD,340,0,7.7,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,DNH,809,0,18.9,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,DVC,2960,0,66.4,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Delhi,5001,0,108,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Essar steel,352,0,6.2,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Goa,541,0,11.4,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Gujarat,16427,0,368.8,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Haryana,7610,0,157.5,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Himachal Pradesh,1372,0,28.3,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Jammu & Kashmir and Ladakh,2044,511,41.3,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Jharkhand,1322,0,26.5,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Karnataka,10402,0,201.1,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Kerala,3562,0,70,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Madhya Pradesh,9353,0,209.7,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Maharashtra,19703,0,444.6,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Manipur,160,2,2.4,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Meghalaya,310,0,5.3,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Mizoram,90,1,1.7,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Nagaland,141,2,2.3,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Odisha,4575,0,103,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Puducherry,406,0,8.2,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Punjab,6250,0,133.7,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Rajasthan,11904,0,264.3,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Sikkim,101,0,0.5,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Tamil Nadu,14245,0,312.7,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Telangana,8392,0,182.5,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Tripura,267,4,4.2,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Uttar Pradesh,17652,180,331.6,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,Uttarakhand,1701,0,36.5,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-16,West Bengal,8732,0,180.8,copy,2019-07-17T12:00+05:30,grid-sentinel copy
+2019-07-17,Andhra Pradesh,8716,0,181.9,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Arunachal Pradesh,116,2,2.4,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Assam,1652,148,28.4,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Bihar,5233,0,97.7,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Chandigarh,235,0,4.7,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Chhattisgarh,4551,0,105.8,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,DD,342,0,7.7,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,DNH,797,0,18.8,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,DVC,3031,0,65.9,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Delhi,4826,0,91.6,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Essar steel,306,0,5.3,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Goa,541,0,11.4,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Gujarat,16458,0,372.6,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Haryana,7532,0,147.1,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Himachal Pradesh,1413,0,29.1,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Jammu & Kashmir and Ladakh,2172,543,43,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Jharkhand,1222,0,25.6,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Karnataka,10496,0,202.6,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Kerala,3459,0,69.2,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Madhya Pradesh,9634,0,216.6,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Maharashtra,20417,0,457.9,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Manipur,168,3,2.5,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Meghalaya,315,0,5.7,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Mizoram,91,2,1.8,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Nagaland,127,3,2.3,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Odisha,4019,0,91.6,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Puducherry,413,0,8.4,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Punjab,7308,0,147.9,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Rajasthan,11632,0,261.6,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Sikkim,82,0,1,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Tamil Nadu,14178,0,324.5,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Telangana,8739,0,185.7,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Tripura,285,9,5.3,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Uttar Pradesh,18149,1060,363.8,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,Uttarakhand,1811,0,39.1,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-17,West Bengal,9112,0,183.8,copy,2019-07-18T12:00+05:30,grid-sentinel copy
+2019-07-18,Andhra Pradesh,8671,0,179.2,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Arunachal Pradesh,123,1,2,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Assam,1684,185,32,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Bihar,5445,0,104.5,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Chandigarh,247,0,5,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Chhattisgarh,4414,0,102.1,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,DD,337,0,7.7,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,DNH,800,0,18.9,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,DVC,2979,0,67.9,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Delhi,4656,0,100.6,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Essar steel,259,0,5.2,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Goa,541,0,11.4,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Gujarat,16742,0,379.3,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Haryana,7739,0,148.6,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Himachal Pradesh,1408,0,29.3,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Jammu & Kashmir and Ladakh,2003,501,42.7,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Jharkhand,1227,0,25.8,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Karnataka,10195,0,199.3,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Kerala,3105,0,66.6,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Madhya Pradesh,9733,0,218.7,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Maharashtra,20583,0,460,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Manipur,151,3,2.5,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Meghalaya,317,0,5.3,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Mizoram,82,1,1.7,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Nagaland,120,2,2.1,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Odisha,4789,0,101.1,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Puducherry,383,0,8.3,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Punjab,8339,0,177.2,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Rajasthan,11084,0,245.1,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Sikkim,95,0,1.2,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Tamil Nadu,14346,0,318.3,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Telangana,8736,0,183.3,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Tripura,254,10,5,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Uttar Pradesh,18388,1480,390.3,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,Uttarakhand,1914,0,41.2,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-18,West Bengal,9309,0,194.7,copy,2019-07-19T12:00+05:30,grid-sentinel copy
+2019-07-19,Andhra Pradesh,7647,0,169,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Arunachal Pradesh,126,2,2.1,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Assam,1760,154,33.6,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Bihar,5304,0,106.1,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Chandigarh,260,0,5.3,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Chhattisgarh,4158,0,98.7,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,DD,350,0,7.8,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,DNH,799,0,18.8,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,DVC,3018,0,67.1,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Delhi,5699,0,108.6,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Essar steel,320,0,5.6,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Goa,541,0,11.4,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Gujarat,17558,0,390.7,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Haryana,8309,270,171.8,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Himachal Pradesh,1399,0,29.5,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Jammu & Kashmir and Ladakh,1974,494,41.5,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Jharkhand,1287,0,26.1,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Karnataka,10244,0,195.4,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Kerala,2948,0,61.3,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Madhya Pradesh,10097,0,218.6,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Maharashtra,19948,0,449.2,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Manipur,191,1,2.6,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Meghalaya,317,0,5.6,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Mizoram,89,3,1.6,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Nagaland,125,2,2.5,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Odisha,4576,0,96,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Puducherry,372,0,7.8,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Punjab,8816,0,192.9,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Rajasthan,10966,0,240,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Sikkim,100,0,1.5,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Tamil Nadu,13750,0,308.9,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Telangana,8487,0,182,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Tripura,267,6,4.7,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Uttar Pradesh,18989,410,407.1,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,Uttarakhand,1958,0,42.4,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-19,West Bengal,9188,0,188.9,copy,2019-07-20T12:00+05:30,grid-sentinel copy
+2019-07-20,Andhra Pradesh,7396,0,165.5,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Arunachal Pradesh,140,1,2.2,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Assam,1748,156,33,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Bihar,5391,0,105.8,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Chandigarh,263,0,5.5,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Chhattisgarh,4596,0,101.8,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,DD,341,0,7.7,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,DNH,810,0,18.9,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,DVC,2980,0,67.6,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Delhi,5508,0,111.1,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Essar steel,289,0,5.4,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Goa,541,0,11.4,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Gujarat,17577,0,387.4,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Haryana,8248,0,177.1,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Himachal Pradesh,1460,0,30.3,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Jammu & Kashmir and Ladakh,2144,536,43.1,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Jharkhand,1183,0,26.9,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Karnataka,9561,0,186.6,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Kerala,3004,0,60.5,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Madhya Pradesh,9629,0,213.6,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Maharashtra,19185,0,430.9,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Manipur,180,2,2.5,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Meghalaya,326,0,5.7,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Mizoram,93,1,1.5,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Nagaland,128,2,2.3,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Odisha,4613,0,95.5,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Puducherry,373,0,7.9,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Punjab,9931,0,206,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Rajasthan,11053,0,244.3,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Sikkim,78,0,1.2,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Tamil Nadu,13907,0,291.4,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Telangana,7904,0,165.9,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Tripura,297,11,5,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Uttar Pradesh,19005,1420,415,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,Uttarakhand,2081,0,44.6,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-20,West Bengal,9450,0,190,copy,2019-07-21T12:00+05:30,grid-sentinel copy
+2019-07-21,Andhra Pradesh,7506,0,164.9,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Arunachal Pradesh,122,3,2.2,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Assam,1622,88,30.4,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Bihar,5503,0,109.9,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Chandigarh,273,0,5.2,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Chhattisgarh,4736,0,108.5,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,DD,313,0,7.2,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,DNH,777,0,19.1,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,DVC,3121,0,64.5,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Delhi,5184,0,105.6,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Essar steel,315,0,5.5,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Goa,541,0,11.4,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Gujarat,15305,0,339.6,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Haryana,7912,0,171.5,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Himachal Pradesh,1299,0,28,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Jammu & Kashmir and Ladakh,2062,515,40.5,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Jharkhand,1188,0,27.4,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Karnataka,8657,0,168,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Kerala,2768,0,56,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Madhya Pradesh,9478,0,209.9,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Maharashtra,18282,0,405.6,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Manipur,152,7,2.5,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Meghalaya,312,9,5.6,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Mizoram,89,1,1.8,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Nagaland,129,4,2.3,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Odisha,4333,0,95.3,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Puducherry,352,0,6.5,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Punjab,9689,0,211.6,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Rajasthan,10723,0,240.5,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Sikkim,68,0,1,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Tamil Nadu,12558,0,282.4,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Telangana,8086,0,170.3,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Tripura,297,17,6.2,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Uttar Pradesh,20414,170,418.2,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,Uttarakhand,1900,0,41.2,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-21,West Bengal,9130,0,182.7,copy,2019-07-22T12:00+05:30,grid-sentinel copy
+2019-07-22,Andhra Pradesh,7650,0,165.3,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Arunachal Pradesh,126,2,2.2,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Assam,1645,146,29.5,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Bihar,5500,0,104.2,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Chandigarh,324,0,6.3,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Chhattisgarh,4660,0,110.2,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,DD,338,0,7.5,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,DNH,820,0,18.9,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,DVC,3101,0,66.6,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Delhi,5767,0,116.6,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Essar steel,299,0,5.8,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Goa,541,0,11.4,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Gujarat,16213,0,342.2,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Haryana,9349,0,194.3,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Himachal Pradesh,1500,0,30.7,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Jammu & Kashmir and Ladakh,2135,534,42.4,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Jharkhand,1204,0,27.1,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Karnataka,8751,0,171.9,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Kerala,2992,0,60,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Madhya Pradesh,9928,0,219,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Maharashtra,19663,0,441.2,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Manipur,158,3,2.6,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Meghalaya,319,0,5.8,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Mizoram,92,2,1.9,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Nagaland,132,4,2.2,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Odisha,4808,0,98.7,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Puducherry,357,0,7.7,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Punjab,11231,0,245.9,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Rajasthan,11013,0,242.2,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Sikkim,97,0,1.3,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Tamil Nadu,14099,0,297.9,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Telangana,8493,0,184.1,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Tripura,281,9,5.6,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Uttar Pradesh,19865,0,422.1,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,Uttarakhand,1935,0,42.9,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-22,West Bengal,9306,0,194.3,copy,2019-07-23T12:00+05:30,grid-sentinel copy
+2019-07-23,Andhra Pradesh,7470,0,168.2,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Arunachal Pradesh,118,2,2.3,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Assam,1583,130,27.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Bihar,5207,0,97.4,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Chandigarh,363,0,6.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Chhattisgarh,4686,0,111.6,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,DD,349,0,7.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,DNH,822,0,19.2,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,DVC,3017,0,63.7,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Delhi,6444,0,129,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Essar steel,282,0,4.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Goa,541,0,11,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Gujarat,16280,0,355.4,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Haryana,9842,0,211.3,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Himachal Pradesh,1480,0,30.4,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Jammu & Kashmir and Ladakh,2194,549,42.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Jharkhand,1070,0,24.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Karnataka,9044,0,164.5,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Kerala,3170,0,60.7,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Madhya Pradesh,9929,0,229.2,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Maharashtra,19775,0,451.4,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Manipur,156,3,2.5,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Meghalaya,295,0,5.4,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Mizoram,96,2,1.9,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Nagaland,135,1,2,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Odisha,4917,0,102.5,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Puducherry,374,0,7.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Punjab,11271,0,253.7,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Rajasthan,11344,0,251.4,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Sikkim,95,0,1.2,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Tamil Nadu,14039,0,299,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Telangana,8918,0,191.1,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Tripura,288,4,4.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Uttar Pradesh,20999,1600,428.8,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,Uttarakhand,1996,110,43.3,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-23,West Bengal,9205,0,192.2,copy,2019-07-24T12:00+05:30,grid-sentinel copy
+2019-07-24,Andhra Pradesh,7873,0,175.2,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Arunachal Pradesh,126,2,2.4,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Assam,1600,100,29.2,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Bihar,4870,0,88.2,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Chandigarh,370,0,6.4,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Chhattisgarh,4587,0,106.5,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,DD,344,0,7.4,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,DNH,826,0,19.1,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,DVC,2909,0,61.1,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Delhi,6535,0,130.4,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Essar steel,292,0,5.3,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Goa,541,0,11.3,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Gujarat,16136,0,354.3,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Haryana,9767,0,208.1,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Himachal Pradesh,1527,0,32,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Jammu & Kashmir and Ladakh,2353,588,42.9,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Jharkhand,999,0,22.5,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Karnataka,8303,0,172.9,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Kerala,3259,0,62.7,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Madhya Pradesh,9988,0,220.4,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Maharashtra,19778,0,446,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Manipur,158,2,2.5,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Meghalaya,315,0,5.4,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Mizoram,98,2,2.1,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Nagaland,127,2,2.2,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Odisha,4626,0,97.4,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Puducherry,408,0,8.5,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Punjab,11767,0,264.8,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Rajasthan,12285,0,256.8,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Sikkim,96,0,1.2,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Tamil Nadu,14650,0,312.3,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Telangana,9208,0,198.7,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Tripura,292,3,4.9,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Uttar Pradesh,20151,890,406.8,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,Uttarakhand,2031,0,45.4,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-24,West Bengal,8572,0,180.5,copy,2019-07-25T12:00+05:30,grid-sentinel copy
+2019-07-25,Andhra Pradesh,7673,0,174.1,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Arunachal Pradesh,128,2,2.3,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Assam,1710,126,31.7,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Bihar,5072,0,90.6,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Chandigarh,297,0,6,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Chhattisgarh,4358,0,100.1,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,DD,336,0,7.1,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,DNH,816,0,19,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,DVC,2808,0,63.7,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Delhi,5632,0,115.2,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Essar steel,324,0,5.7,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Goa,541,0,11.3,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Gujarat,15500,0,346.8,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Haryana,8536,0,183.2,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Himachal Pradesh,1450,0,29.5,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Jammu & Kashmir and Ladakh,2124,531,37,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Jharkhand,1124,0,22.7,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Karnataka,8625,0,163.7,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Kerala,3395,0,65.7,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Madhya Pradesh,8725,0,197.9,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Maharashtra,18822,0,423.8,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Manipur,174,1,2.6,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Meghalaya,320,0,5.6,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Mizoram,84,2,1.9,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Nagaland,122,3,2.3,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Odisha,4029,0,86.9,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Puducherry,402,0,8.5,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Punjab,11106,0,229.6,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Rajasthan,10105,0,219.3,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Sikkim,82,0,0.9,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Tamil Nadu,14226,0,312.5,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Telangana,9468,0,199,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Tripura,252,23,4.7,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Uttar Pradesh,18325,0,372.2,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,Uttarakhand,1847,0,40.7,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-25,West Bengal,8356,0,174.5,copy,2019-07-26T12:00+05:30,grid-sentinel copy
+2019-07-26,Andhra Pradesh,7058,-6,158.7,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Arunachal Pradesh,126,2,2.3,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Assam,1778,82,31.4,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Bihar,4960,0,97.1,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Chandigarh,282,0,5.5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Chhattisgarh,4031,0,96.7,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,DD,344,0,7.5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,DNH,814,0,19,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,DVC,2857,0,63.4,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Delhi,5100,0,109.3,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Essar steel,293,0,5.7,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Goa,541,0,11.3,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Gujarat,15332,0,338.8,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Haryana,8343,0,177.2,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Himachal Pradesh,1469,5,29.5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Jammu & Kashmir and Ladakh,2124,531,42.5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Jharkhand,1099,0,23.2,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Karnataka,9612,-11,174.8,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Kerala,3344,0,65.6,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Madhya Pradesh,8413,0,185.2,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Maharashtra,18133,0,400.5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Manipur,164,2,2.6,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Meghalaya,328,0,5.6,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Mizoram,86,1,1.7,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Nagaland,124,2,2.2,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Odisha,4312,0,86.2,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Puducherry,395,0,8.4,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Punjab,10148,0,220.4,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Rajasthan,9679,0,218.3,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Sikkim,80,0,0.9,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Tamil Nadu,13998,0,300.7,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Telangana,8284,0,174.1,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Tripura,276,2,5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Uttar Pradesh,18071,0,357.5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,Uttarakhand,1842,0,39.5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-26,West Bengal,8235,0,172.5,copy,2019-07-27T12:00+05:30,grid-sentinel copy
+2019-07-27,Andhra Pradesh,6823,0,154.9,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Arunachal Pradesh,122,0,2.3,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Assam,1720,143,30.5,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Bihar,5109,0,91.9,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Chandigarh,233,0,4.9,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Chhattisgarh,3913,0,91.7,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,DD,315,0,7.2,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,DNH,800,0,18.7,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,DVC,3038,0,63.5,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Delhi,4666,0,100.7,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Essar steel,288,0,5.9,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Goa,541,0,11.3,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Gujarat,15098,0,334.6,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Haryana,7148,0,157.8,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Himachal Pradesh,1425,0,28.9,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Jammu & Kashmir and Ladakh,2018,505,40.5,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Jharkhand,998,0,22.2,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Karnataka,8944,0,165.4,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Kerala,3351,0,66.3,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Madhya Pradesh,8185,0,183.2,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Maharashtra,16716,0,374,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Manipur,174,2,2.4,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Meghalaya,310,0,5.7,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Mizoram,92,1,1.6,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Nagaland,129,2,2.3,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Odisha,4438,0,87.9,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Puducherry,373,0,8,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Punjab,10165,0,206.3,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Rajasthan,9024,0,198.7,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Sikkim,76,0,0.8,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Tamil Nadu,13588,0,305.3,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Telangana,7788,0,167.8,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Tripura,283,3,4.6,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Uttar Pradesh,18181,0,359.1,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,Uttarakhand,1762,0,38.3,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-27,West Bengal,8080,0,166,copy,2019-07-28T12:00+05:30,grid-sentinel copy
+2019-07-28,Andhra Pradesh,6897,0,151,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Arunachal Pradesh,131,2,2.3,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Assam,1631,168,30.9,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Bihar,5367,0,91.4,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Chandigarh,261,0,4.9,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Chhattisgarh,3923,0,93.7,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,DD,301,0,7,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,DNH,792,0,18.7,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,DVC,2839,0,60.8,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Delhi,5048,0,98.9,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Essar steel,373,0,7,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Goa,541,0,11.3,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Gujarat,14107,0,314.9,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Haryana,7297,0,153.9,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Himachal Pradesh,1265,0,26.3,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Jammu & Kashmir and Ladakh,1961,490,37.3,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Jharkhand,1000,0,21.8,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Karnataka,8439,0,160.8,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Kerala,3178,4,62.2,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Madhya Pradesh,7907,0,175.8,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Maharashtra,16420,0,364.8,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Manipur,176,1,2.6,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Meghalaya,310,0,5.5,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Mizoram,89,1,1.6,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Nagaland,128,2,2.3,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Odisha,4283,0,89,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Puducherry,345,-1,7.4,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Punjab,9891,0,210.9,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Rajasthan,7463,0,159.3,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Sikkim,57,0,0.5,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Tamil Nadu,12738,0,284.4,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Telangana,7551,0,161.1,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Tripura,269,2,4.8,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Uttar Pradesh,19412,0,364.1,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,Uttarakhand,1762,0,37.4,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-28,West Bengal,7790,0,151.3,copy,2019-07-29T12:00+05:30,grid-sentinel copy
+2019-07-29,Andhra Pradesh,6903,0,155.2,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Arunachal Pradesh,121,8,2.2,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Assam,1759,49,31.3,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Bihar,5164,0,93.5,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Chandigarh,315,0,6,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Chhattisgarh,3818,0,89.2,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,DD,312,0,7,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,DNH,807,0,18.9,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,DVC,2853,0,60.4,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Delhi,5548,0,111.8,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Essar steel,325,0,6,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Goa,541,0,11.3,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Gujarat,13644,0,299.5,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Haryana,8860,0,180.5,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Himachal Pradesh,1417,0,29.4,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Jammu & Kashmir and Ladakh,2094,523,41.8,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Jharkhand,1063,0,22.1,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Karnataka,9819,0,175.2,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Kerala,3477,0,68.5,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Madhya Pradesh,8304,0,185.1,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Maharashtra,17533,0,377.1,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Manipur,158,9,2.3,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Meghalaya,317,7,5.6,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Mizoram,90,5,1.8,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Nagaland,117,7,2.2,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Odisha,4154,0,82.6,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Puducherry,348,0,7.6,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Punjab,10940,0,231.9,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Rajasthan,8660,0,175.3,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Sikkim,72,0,0.7,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Tamil Nadu,14190,0,301.4,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Telangana,7622,0,161.3,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Tripura,293,18,5.8,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Uttar Pradesh,19783,360,399,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,Uttarakhand,1870,0,41,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-29,West Bengal,7886,0,152.9,copy,2019-07-30T12:00+05:30,grid-sentinel copy
+2019-07-30,Andhra Pradesh,7256,0,161.8,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Arunachal Pradesh,118,6,2.2,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Assam,1729,59,33.1,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Bihar,5419,0,98.9,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Chandigarh,286,0,5.6,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Chhattisgarh,3655,0,83.5,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,DD,321,0,7.2,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,DNH,787,0,18.4,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,DVC,2944,0,63.3,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Delhi,5644,0,115.6,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Essar steel,359,0,6.1,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Goa,541,0,11.3,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Gujarat,12723,0,282,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Haryana,8924,0,196.4,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Himachal Pradesh,1450,0,29.8,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Jammu & Kashmir and Ladakh,2116,529,42.3,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Jharkhand,1055,100,22.3,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Karnataka,8291,0,167.1,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Kerala,3537,0,70.3,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Madhya Pradesh,8290,0,183.7,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Maharashtra,17151,0,368.4,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Manipur,152,7,2.5,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Meghalaya,302,8,5.5,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Mizoram,84,6,1.8,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Nagaland,128,4,2.2,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Odisha,4333,0,85.9,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Puducherry,382,0,7.7,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Punjab,11576,0,253.8,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Rajasthan,9451,0,197.2,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Sikkim,78,0,0.8,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Tamil Nadu,14272,0,313.9,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Telangana,7633,0,156.5,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Tripura,276,14,4.2,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Uttar Pradesh,20863,0,412.5,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,Uttarakhand,1855,0,41.7,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-30,West Bengal,8580,0,167.7,copy,2019-07-31T12:00+05:30,grid-sentinel copy
+2019-07-31,Andhra Pradesh,7699,0,169.9,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Arunachal Pradesh,121,2,2.5,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Assam,1695,50,32.5,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Bihar,5383,0,106.1,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Chandigarh,241,0,5,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Chhattisgarh,3646,0,82.2,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,DD,325,0,7.3,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,DNH,777,0,18.3,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,DVC,3046,0,64.6,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Delhi,5748,0,117.9,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Essar steel,298,0,5.6,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Goa,541,0,11.3,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Gujarat,12274,0,269.1,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Haryana,8933,0,193.9,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Himachal Pradesh,1357,0,27.9,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Jammu & Kashmir and Ladakh,2018,504,36.7,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Jharkhand,1190,0,24.1,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Karnataka,9541,0,182.5,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Kerala,3507,0,71.6,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Madhya Pradesh,8302,0,183.4,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Maharashtra,16858,0,360.8,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Manipur,145,2,2.5,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Meghalaya,325,0,5.8,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Mizoram,90,1,1.6,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Nagaland,149,2,2.3,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Odisha,4545,0,89.1,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Puducherry,402,0,8.2,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Punjab,10510,0,236.4,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Rajasthan,9641,0,209.8,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Sikkim,77,0,0.8,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Tamil Nadu,14833,0,321.5,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Telangana,8148,0,169.4,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Tripura,269,5,4.3,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Uttar Pradesh,21254,0,426,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,Uttarakhand,1869,0,40.3,copy,2019-08-01T12:00+05:30,grid-sentinel copy
+2019-07-31,West Bengal,8679,0,175.9,copy,2019-08-01T12:00+05:30,grid-sentinel copy

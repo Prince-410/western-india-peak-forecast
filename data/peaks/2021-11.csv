@@ -1,0 +1,1081 @@
+date,state,peak_mw,shortage_mw,energy_mu,file_id,known_at,source
+2021-11-01,AMNSIL,807,0,17.5,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Andhra Pradesh,7717,0,167.1,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Arunachal Pradesh,130,0,2.1,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Assam,1576,0,26.6,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Bihar,4342,0,76.9,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Chandigarh,169,0,3.1,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Chhattisgarh,3802,0,81.3,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,DD,330,0,7.4,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,DNH,840,0,19.2,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,DVC,3098,0,65.3,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Delhi,3407,0,65.4,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Goa,605,0,13.8,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Gujarat,16516,0,355.9,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Haryana,6054,0,119.5,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Himachal Pradesh,1689,0,31.5,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Jammu & Kashmir and Ladakh,2546,250,49.9,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Jharkhand,1489,0,25.4,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Karnataka,8437,0,164.5,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Kerala,3471,0,71.3,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Madhya Pradesh,11044,0,221,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Maharashtra,23633,0,496.8,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Manipur,192,0,2.5,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Meghalaya,394,0,6.6,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Mizoram,116,0,1.5,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Nagaland,136,0,2.3,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Odisha,5526,0,113,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Puducherry,364,0,7.4,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Punjab,5751,0,114.8,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Rajasthan,12324,0,230.2,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Sikkim,101,0,1.6,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Tamil Nadu,13385,0,270.7,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Telangana,8353,0,167.9,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Tripura,244,0,4.2,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Uttar Pradesh,14388,0,259.5,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,Uttarakhand,1780,0,34.3,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-01,West Bengal,7274,0,126.7,copy,2021-11-02T12:00+05:30,grid-sentinel copy
+2021-11-02,AMNSIL,820,0,17.1,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Andhra Pradesh,7765,0,163.6,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Arunachal Pradesh,131,0,2.3,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Assam,1603,0,28.2,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Bihar,4476,0,76,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Chandigarh,172,0,3.1,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Chhattisgarh,3666,0,81.6,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,DD,337,0,7.5,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,DNH,836,0,19.3,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,DVC,3095,0,65.3,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Delhi,3424,0,65.3,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Goa,619,0,13.9,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Gujarat,15996,0,347.7,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Haryana,6108,0,121.3,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Himachal Pradesh,1596,0,31.4,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Jammu & Kashmir and Ladakh,2507,200,47.3,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Jharkhand,1458,0,25.7,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Karnataka,9066,0,174.7,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Kerala,3462,0,71.5,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Madhya Pradesh,11317,0,229.5,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Maharashtra,24107,0,507,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Manipur,193,0,2.6,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Meghalaya,364,0,6.6,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Mizoram,119,0,1.6,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Nagaland,137,0,2.3,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Odisha,5423,0,110.5,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Puducherry,375,0,7.3,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Punjab,5878,500,115.8,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Rajasthan,12280,0,231.9,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Sikkim,96,0,1.5,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Tamil Nadu,12927,0,266.9,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Telangana,8312,0,167.2,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Tripura,239,0,3.8,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Uttar Pradesh,14306,0,274.5,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,Uttarakhand,1795,0,35,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-02,West Bengal,7187,0,131.1,copy,2021-11-03T12:00+05:30,grid-sentinel copy
+2021-11-03,AMNSIL,867,0,19.1,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Andhra Pradesh,7641,0,160.9,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Arunachal Pradesh,123,0,2.3,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Assam,1632,0,27.8,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Bihar,4533,0,78.2,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Chandigarh,169,0,3.1,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Chhattisgarh,3709,0,81.3,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,DD,312,0,7,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,DNH,807,0,18.8,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,DVC,3239,0,66.9,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Delhi,3389,0,63,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Goa,620,0,13.8,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Gujarat,14835,0,321.3,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Haryana,5934,0,115.5,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Himachal Pradesh,1621,0,30.4,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Jammu & Kashmir and Ladakh,2398,250,46.7,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Jharkhand,1433,0,26.7,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Karnataka,9354,0,178.5,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Kerala,3460,0,71.9,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Madhya Pradesh,11359,0,231.8,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Maharashtra,23573,0,492.2,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Manipur,197,0,2.6,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Meghalaya,372,0,6.6,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Mizoram,114,0,1.6,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Nagaland,135,0,2.5,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Odisha,5681,0,113.2,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Puducherry,351,0,7.2,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Punjab,5843,0,117.6,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Rajasthan,12382,0,229.8,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Sikkim,90,0,1.5,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Tamil Nadu,11843,0,243.9,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Telangana,8017,0,164.1,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Tripura,237,0,3.9,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Uttar Pradesh,13919,0,276.5,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,Uttarakhand,1671,0,32.3,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-03,West Bengal,7301,0,132.4,copy,2021-11-04T12:00+05:30,grid-sentinel copy
+2021-11-04,AMNSIL,825,0,18.1,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Andhra Pradesh,7235,0,150.1,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Arunachal Pradesh,119,0,2.3,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Assam,1538,0,26,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Bihar,4475,0,80.6,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Chandigarh,142,0,2.6,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Chhattisgarh,3325,0,75.3,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,DD,270,0,4,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,DNH,765,0,13.6,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,DVC,3052,0,66.7,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Delhi,2710,0,55.7,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Goa,457,0,10.6,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Gujarat,12639,0,266.5,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Haryana,4321,0,91.2,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Himachal Pradesh,1338,0,23.5,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Jammu & Kashmir and Ladakh,2620,250,48.3,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Jharkhand,1500,0,28.8,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Karnataka,9225,0,173.4,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Kerala,3389,0,67.5,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Madhya Pradesh,11398,0,229.1,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Maharashtra,20128,0,440.5,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Manipur,189,0,2.7,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Meghalaya,368,0,5.9,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Mizoram,115,0,1.7,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Nagaland,139,0,2.5,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Odisha,5559,0,117,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Puducherry,284,0,5.1,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Punjab,4921,0,92.6,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Rajasthan,12141,0,212.1,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Sikkim,78,0,1.1,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Tamil Nadu,9436,0,185.2,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Telangana,7587,0,151.3,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Tripura,239,0,3.9,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Uttar Pradesh,12994,0,267,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,Uttarakhand,1530,0,26.7,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-04,West Bengal,6650,0,121.6,copy,2021-11-05T12:00+05:30,grid-sentinel copy
+2021-11-05,AMNSIL,822,0,18.1,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Andhra Pradesh,7563,0,155.7,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Arunachal Pradesh,122,0,2.3,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Assam,1490,0,24.8,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Bihar,4550,0,79.1,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Chandigarh,147,0,2.5,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Chhattisgarh,3106,0,69.5,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,DD,193,0,3.4,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,DNH,604,0,12.9,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,DVC,3160,0,65.2,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Delhi,2660,0,51.8,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Goa,539,0,10.8,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Gujarat,11164,0,235,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Haryana,4310,0,84.5,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Himachal Pradesh,1217,0,21.2,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Jammu & Kashmir and Ladakh,2633,0,51.9,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Jharkhand,1426,0,27.6,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Karnataka,8413,0,160.1,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Kerala,3632,0,71.2,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Madhya Pradesh,10946,0,218.7,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Maharashtra,20095,0,426.8,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Manipur,195,0,2.6,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Meghalaya,376,0,6.1,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Mizoram,112,0,1.7,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Nagaland,143,0,2.3,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Odisha,5757,0,115.3,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Puducherry,343,0,6.1,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Punjab,4156,0,79.2,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Rajasthan,11524,0,198.9,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Sikkim,73,0,1.1,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Tamil Nadu,10288,0,195.9,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Telangana,7710,0,156.6,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Tripura,237,0,3.9,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Uttar Pradesh,13530,0,241.2,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,Uttarakhand,1389,0,25.2,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-05,West Bengal,6566,0,117.7,copy,2021-11-06T12:00+05:30,grid-sentinel copy
+2021-11-06,AMNSIL,814,0,17.6,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Andhra Pradesh,7626,0,162.7,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Arunachal Pradesh,117,0,2.3,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Assam,1520,0,25.1,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Bihar,4406,0,78.7,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Chandigarh,163,0,2.8,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Chhattisgarh,3348,0,72.3,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,DD,222,0,4.6,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,DNH,719,0,15.7,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,DVC,2992,115,65,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Delhi,2869,0,52,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Goa,593,0,11.6,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Gujarat,11947,0,254.1,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Haryana,5037,0,95.8,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Himachal Pradesh,1437,0,25.5,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Jammu & Kashmir and Ladakh,2655,200,51.1,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Jharkhand,1433,0,26.4,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Karnataka,8228,0,165.6,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Kerala,3619,0,73.3,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Madhya Pradesh,11449,0,224.9,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Maharashtra,20371,0,433,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Manipur,181,0,2.5,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Meghalaya,363,0,6.3,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Mizoram,113,0,1.7,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Nagaland,144,0,2.4,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Odisha,5872,0,106.8,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Puducherry,356,0,7.1,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Punjab,5547,0,101.6,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Rajasthan,11767,0,211.6,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Sikkim,76,0,1.1,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Tamil Nadu,11412,0,222.5,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Telangana,7642,0,161.4,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Tripura,230,0,3.8,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Uttar Pradesh,13609,0,241.5,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,Uttarakhand,1484,0,27.3,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-06,West Bengal,6108,0,112.9,copy,2021-11-07T12:00+05:30,grid-sentinel copy
+2021-11-07,AMNSIL,856,0,18.5,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Andhra Pradesh,7245,0,160,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Arunachal Pradesh,122,0,2.2,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Assam,1436,0,24.4,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Bihar,4504,480,75.4,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Chandigarh,149,0,2.6,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Chhattisgarh,3424,0,73,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,DD,280,0,5.9,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,DNH,767,0,17.4,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,DVC,3053,62,64.4,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Delhi,2914,0,54.8,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Goa,554,0,11.6,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Gujarat,12496,0,269,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Haryana,5134,0,99.5,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Himachal Pradesh,1452,0,27.4,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Jammu & Kashmir and Ladakh,2404,200,47.1,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Jharkhand,1534,0,26.3,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Karnataka,8183,0,160.1,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Kerala,3312,0,67.7,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Madhya Pradesh,11513,0,231.6,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Maharashtra,20720,0,443.1,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Manipur,192,0,2.5,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Meghalaya,346,0,6.2,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Mizoram,93,0,1.7,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Nagaland,136,0,2.2,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Odisha,5398,0,102.2,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Puducherry,318,0,6.7,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Punjab,5328,0,105.2,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Rajasthan,12305,0,223.5,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Sikkim,74,0,1.2,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Tamil Nadu,10792,0,219.7,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Telangana,7497,0,155.3,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Tripura,220,0,3.6,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Uttar Pradesh,13820,0,242.4,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,Uttarakhand,1563,0,29.1,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-07,West Bengal,5946,0,107.7,copy,2021-11-08T12:00+05:30,grid-sentinel copy
+2021-11-08,AMNSIL,824,0,17.3,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Andhra Pradesh,7554,0,162.9,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Arunachal Pradesh,112,0,2.2,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Assam,1495,0,24.9,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Bihar,4357,0,78.5,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Chandigarh,167,0,3,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Chhattisgarh,3483,0,73.2,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,DD,317,0,6.9,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,DNH,817,0,18.5,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,DVC,3221,0,65.4,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Delhi,3261,0,60,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Goa,618,0,12.1,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Gujarat,13640,0,292.6,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Haryana,5763,0,111.3,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Himachal Pradesh,1644,0,30.3,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Jammu & Kashmir and Ladakh,2519,200,48.6,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Jharkhand,1435,0,26.2,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Karnataka,8926,0,172.4,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Kerala,3479,0,71.5,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Madhya Pradesh,11731,0,242.5,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Maharashtra,22961,0,474.5,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Manipur,195,18,2.4,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Meghalaya,387,0,6.4,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Mizoram,111,0,1.7,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Nagaland,138,0,2.2,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Odisha,5201,0,101.1,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Puducherry,333,0,6.6,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Punjab,5640,400,110.5,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Rajasthan,12846,233,230.7,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Sikkim,97,0,1.5,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Tamil Nadu,11898,0,234.6,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Telangana,7870,0,159.4,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Tripura,236,0,4,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Uttar Pradesh,14605,0,256.8,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,Uttarakhand,1701,0,32.1,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-08,West Bengal,6430,0,116.2,copy,2021-11-09T12:00+05:30,grid-sentinel copy
+2021-11-09,AMNSIL,764,0,17.3,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Andhra Pradesh,7865,0,166.3,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Arunachal Pradesh,127,0,2.2,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Assam,1577,0,26.8,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Bihar,4240,0,78.5,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Chandigarh,174,0,3.1,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Chhattisgarh,3541,0,75.4,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,DD,339,0,7.4,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,DNH,834,0,19,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,DVC,3306,0,67,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Delhi,3290,0,62.7,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Goa,609,0,12.7,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Gujarat,14892,0,315.6,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Haryana,5830,0,116.1,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Himachal Pradesh,1671,25,30.8,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Jammu & Kashmir and Ladakh,2658,200,53,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Jharkhand,1426,0,26.8,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Karnataka,9089,0,174.1,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Kerala,3523,0,70.8,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Madhya Pradesh,12166,0,252.7,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Maharashtra,23568,0,485.1,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Manipur,201,0,2.5,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Meghalaya,363,0,6.6,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Mizoram,111,0,1.6,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Nagaland,141,0,2.5,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Odisha,5232,0,100.4,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Puducherry,350,0,6.8,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Punjab,5896,0,113.7,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Rajasthan,12982,434,242.7,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Sikkim,100,0,1.5,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Tamil Nadu,12182,0,245.2,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Telangana,8015,0,158.9,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Tripura,244,0,4.1,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Uttar Pradesh,14865,0,266.1,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,Uttarakhand,1783,0,34.4,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-09,West Bengal,6649,0,120.7,copy,2021-11-10T12:00+05:30,grid-sentinel copy
+2021-11-10,AMNSIL,791,0,17.5,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Andhra Pradesh,7865,0,168,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Arunachal Pradesh,131,0,2.3,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Assam,1587,0,27.2,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Bihar,4091,0,74.7,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Chandigarh,175,0,3.1,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Chhattisgarh,3521,0,75.2,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,DD,328,0,7.4,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,DNH,827,0,19.1,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,DVC,3256,0,66,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Delhi,3425,0,60.8,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Goa,595,0,12,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Gujarat,15303,0,325.5,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Haryana,5815,0,116,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Himachal Pradesh,1766,0,31.9,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Jammu & Kashmir and Ladakh,2734,200,53.3,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Jharkhand,1570,0,27.2,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Karnataka,9322,0,178.6,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Kerala,3594,0,72,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Madhya Pradesh,12423,0,259.9,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Maharashtra,23535,0,489.2,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Manipur,200,0,2.6,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Meghalaya,372,0,6.3,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Mizoram,113,0,1.6,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Nagaland,137,0,2.2,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Odisha,5350,0,101.1,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Puducherry,310,0,6.2,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Punjab,5728,100,113.5,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Rajasthan,13672,0,249.3,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Sikkim,98,0,1.5,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Tamil Nadu,933,0,243.5,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Telangana,8121,0,159.2,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Tripura,248,0,4,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Uttar Pradesh,14892,0,267.8,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,Uttarakhand,1845,0,35.3,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-10,West Bengal,6604,0,121.2,copy,2021-11-11T12:00+05:30,grid-sentinel copy
+2021-11-11,AMNSIL,836,0,17.6,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Andhra Pradesh,7146,0,153.5,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Arunachal Pradesh,124,0,2.2,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Assam,1613,0,27.4,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Bihar,4108,0,70.3,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Chandigarh,170,0,3,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Chhattisgarh,3517,0,75.5,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,DD,326,0,7.2,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,DNH,830,0,19.1,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,DVC,3139,0,65.1,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Delhi,3267,0,61.4,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Goa,604,0,12.4,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Gujarat,15513,0,334,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Haryana,5747,0,116.4,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Himachal Pradesh,1759,0,32.7,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Jammu & Kashmir and Ladakh,3003,200,45.6,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Jharkhand,1444,0,28.1,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Karnataka,9356,0,172.1,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Kerala,3697,0,73.6,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Madhya Pradesh,12704,0,263.8,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Maharashtra,23703,0,489.2,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Manipur,197,0,2.5,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Meghalaya,394,0,6.4,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Mizoram,113,0,1.6,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Nagaland,141,0,2.4,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Odisha,5279,0,101,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Puducherry,321,0,6.2,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Punjab,5892,0,114,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Rajasthan,13765,0,252.4,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Sikkim,98,0,1.6,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Tamil Nadu,10698,0,215.5,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Telangana,8129,0,156.8,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Tripura,251,0,4.1,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Uttar Pradesh,15115,0,268.1,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,Uttarakhand,1809,0,34.5,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-11,West Bengal,6740,0,122.3,copy,2021-11-12T12:00+05:30,grid-sentinel copy
+2021-11-12,AMNSIL,859,0,19.1,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Andhra Pradesh,7323,0,150.9,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Arunachal Pradesh,128,0,2.3,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Assam,1570,0,26.2,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Bihar,4240,0,74.4,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Chandigarh,177,0,3.1,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Chhattisgarh,3475,0,76.3,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,DD,339,0,7.5,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,DNH,822,0,18.9,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,DVC,3173,0,63.5,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Delhi,3502,0,62.7,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Goa,604,0,12.8,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Gujarat,15791,0,340.1,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Haryana,5884,0,117,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Himachal Pradesh,1694,0,30.3,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Jammu & Kashmir and Ladakh,2849,0,54.3,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Jharkhand,1519,0,28.3,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Karnataka,9085,0,169.4,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Kerala,3566,0,72.5,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Madhya Pradesh,12971,0,268.3,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Maharashtra,23719,0,490.7,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Manipur,181,23,2.7,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Meghalaya,392,0,6.6,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Mizoram,114,0,1.7,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Nagaland,140,0,2.5,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Odisha,5355,0,104.4,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Puducherry,334,0,6.5,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Punjab,5986,0,116.5,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Rajasthan,13897,0,254.5,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Sikkim,99,0,1.5,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Tamil Nadu,12325,0,233.8,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Telangana,7862,0,155,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Tripura,248,0,4.2,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Uttar Pradesh,15046,0,270.4,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,Uttarakhand,1865,0,35.4,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-12,West Bengal,6930,0,123,copy,2021-11-13T12:00+05:30,grid-sentinel copy
+2021-11-13,AMNSIL,823,0,18.4,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Andhra Pradesh,7794,0,151.7,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Arunachal Pradesh,125,0,2.2,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Assam,1513,0,26,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Bihar,4272,0,72.8,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Chandigarh,173,0,3,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Chhattisgarh,3219,0,73.9,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,DD,340,0,7.5,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,DNH,826,0,18.8,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,DVC,3148,0,62.8,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Delhi,3244,0,58.8,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Goa,626,0,13.1,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Gujarat,15939,0,344,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Haryana,5770,0,116,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Himachal Pradesh,1623,15,30.1,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Jammu & Kashmir and Ladakh,2694,250,48.6,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Jharkhand,1406,0,26.1,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Karnataka,8915,0,169.3,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Kerala,3424,0,70.3,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Madhya Pradesh,12975,0,271.5,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Maharashtra,24192,0,503,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Manipur,191,0,2.5,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Meghalaya,382,0,6.4,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Mizoram,112,0,1.7,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Nagaland,142,0,2.3,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Odisha,5582,0,105.5,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Puducherry,352,0,6.8,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Punjab,5916,0,115.4,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Rajasthan,13792,0,252.9,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Sikkim,102,0,1.5,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Tamil Nadu,12488,0,249.9,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Telangana,7360,0,150.9,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Tripura,213,0,3.9,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Uttar Pradesh,15479,0,265.6,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,Uttarakhand,1839,0,35.6,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-13,West Bengal,6817,0,120,copy,2021-11-14T12:00+05:30,grid-sentinel copy
+2021-11-14,AMNSIL,757,0,17.3,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Andhra Pradesh,7341,0,151.9,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Arunachal Pradesh,125,0,2.2,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Assam,1427,0,24.7,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Bihar,4255,0,73.1,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Chandigarh,154,0,2.7,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Chhattisgarh,3450,0,75.9,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,DD,311,0,7.1,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,DNH,817,0,18.9,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,DVC,3048,0,62.4,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Delhi,3260,0,57.7,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Goa,527,0,12.6,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Gujarat,15861,0,336.7,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Haryana,5258,0,104.9,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Himachal Pradesh,1536,0,28.2,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Jammu & Kashmir and Ladakh,2482,250,47.9,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Jharkhand,1400,0,25.2,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Karnataka,8115,0,155.4,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Kerala,3125,0,63.3,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Madhya Pradesh,13340,0,274.7,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Maharashtra,23469,0,499.9,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Manipur,192,0,2.5,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Meghalaya,358,0,6.4,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Mizoram,105,0,1.7,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Nagaland,133,0,2.3,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Odisha,5429,0,109.1,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Puducherry,317,0,6.5,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Punjab,5651,0,109.4,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Rajasthan,13691,0,248,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Sikkim,88,0,1.3,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Tamil Nadu,10875,0,231.1,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Telangana,6988,0,147,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Tripura,212,0,3.5,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Uttar Pradesh,15031,0,272.4,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,Uttarakhand,1783,0,32.9,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-14,West Bengal,5722,0,107.9,copy,2021-11-15T12:00+05:30,grid-sentinel copy
+2021-11-15,AMNSIL,760,0,17.4,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Andhra Pradesh,7723,0,156.8,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Arunachal Pradesh,139,0,2.3,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Assam,1494,0,24.7,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Bihar,4228,0,72.9,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Chandigarh,179,0,3,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Chhattisgarh,3423,0,76.8,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,DD,332,0,7.2,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,DNH,846,0,19.4,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,DVC,3132,40,63.2,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Delhi,3416,0,60.9,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Goa,622,0,12.7,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Gujarat,16797,77,347.7,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Haryana,5803,0,113.2,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Himachal Pradesh,1673,0,30.2,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Jammu & Kashmir and Ladakh,2816,0,53.8,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Jharkhand,1476,0,25.8,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Karnataka,8415,0,164.3,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Kerala,3457,0,68.7,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Madhya Pradesh,13770,0,279.1,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Maharashtra,25215,0,520.8,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Manipur,203,0,2.6,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Meghalaya,375,0,6.5,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Mizoram,112,0,1.7,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Nagaland,148,0,2.3,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Odisha,5250,0,104.4,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Puducherry,351,0,6.7,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Punjab,5631,0,109.7,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Rajasthan,13724,0,253.4,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Sikkim,102,0,1.6,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Tamil Nadu,12673,0,253,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Telangana,7470,0,152.9,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Tripura,214,0,3.4,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Uttar Pradesh,15531,0,266,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,Uttarakhand,1816,0,34.7,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-15,West Bengal,6267,0,112.8,copy,2021-11-16T12:00+05:30,grid-sentinel copy
+2021-11-16,AMNSIL,868,0,18.6,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Andhra Pradesh,7699,0,156.8,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Arunachal Pradesh,123,0,2.2,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Assam,1541,0,26,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Bihar,4249,0,74.5,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Chandigarh,180,0,3.1,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Chhattisgarh,3443,0,75.9,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,DD,343,0,7.5,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,DNH,846,0,19.5,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,DVC,3075,0,62.7,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Delhi,3396,0,60.6,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Goa,593,0,12.8,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Gujarat,16508,0,351.4,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Haryana,5786,0,116.7,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Himachal Pradesh,1691,0,30.9,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Jammu & Kashmir and Ladakh,2938,200,54.8,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Jharkhand,1469,0,26.2,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Karnataka,8457,0,161.7,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Kerala,3475,0,70.2,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Madhya Pradesh,13508,0,276.2,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Maharashtra,25014,0,521.4,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Manipur,209,0,2.7,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Meghalaya,373,0,6.5,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Mizoram,119,0,1.7,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Nagaland,124,0,2.1,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Odisha,5188,0,102,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Puducherry,367,0,7,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Punjab,5924,0,113.7,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Rajasthan,13827,0,251.6,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Sikkim,104,0,1.6,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Tamil Nadu,13157,0,262.6,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Telangana,7353,0,151,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Tripura,231,0,3.8,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Uttar Pradesh,15440,0,280,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,Uttarakhand,1873,0,35.1,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-16,West Bengal,6405,0,116.2,copy,2021-11-17T12:00+05:30,grid-sentinel copy
+2021-11-17,AMNSIL,821,0,18.3,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Andhra Pradesh,7574,0,155,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Arunachal Pradesh,143,0,2.1,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Assam,1522,0,26.6,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Bihar,4273,0,73.8,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Chandigarh,181,0,3.1,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Chhattisgarh,3525,0,77,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,DD,369,0,7.7,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,DNH,848,0,19.6,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,DVC,3233,0,64.1,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Delhi,3531,0,63.5,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Goa,624,0,12.7,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Gujarat,16294,0,352.5,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Haryana,5784,0,117.3,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Himachal Pradesh,1695,0,30.9,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Jammu & Kashmir and Ladakh,2693,250,53.2,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Jharkhand,1482,0,26.6,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Karnataka,7937,0,158.1,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Kerala,3621,0,72,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Madhya Pradesh,13868,0,283.6,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Maharashtra,24075,0,504.7,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Manipur,196,0,2.6,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Meghalaya,375,0,6.5,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Mizoram,118,0,1.6,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Nagaland,142,0,2.3,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Odisha,5048,0,99,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Puducherry,364,0,7.3,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Punjab,5960,0,114.1,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Rajasthan,14213,0,253.3,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Sikkim,103,0,1.6,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Tamil Nadu,12654,0,265,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Telangana,7226,0,150.1,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Tripura,225,0,3.5,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Uttar Pradesh,15489,0,277.8,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,Uttarakhand,1876,0,35.5,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-17,West Bengal,6389,0,115.2,copy,2021-11-18T12:00+05:30,grid-sentinel copy
+2021-11-18,AMNSIL,866,0,19.1,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Andhra Pradesh,7183,0,148.8,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Arunachal Pradesh,126,0,2.3,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Assam,1526,0,25.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Bihar,4182,0,71,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Chandigarh,180,0,3.1,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Chhattisgarh,3582,0,77.7,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,DD,342,0,7.5,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,DNH,840,0,19.3,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,DVC,3053,0,64.1,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Delhi,3477,0,62.2,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Goa,615,0,12.8,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Gujarat,16390,671,343.8,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Haryana,5870,38,117.9,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Himachal Pradesh,1728,0,30.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Jammu & Kashmir and Ladakh,2792,250,54.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Jharkhand,1450,0,27.3,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Karnataka,7746,0,155.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Kerala,3555,0,72.3,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Madhya Pradesh,13588,0,275.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Maharashtra,24243,0,508.9,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Manipur,201,0,2.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Meghalaya,361,0,6.5,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Mizoram,116,0,1.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Nagaland,144,0,2.4,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Odisha,5054,0,98.3,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Puducherry,364,0,6.8,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Punjab,5839,0,113.5,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Rajasthan,13913,0,241.9,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Sikkim,99,0,1.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Tamil Nadu,12330,0,252.7,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Telangana,7375,0,150.5,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Tripura,223,0,3.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Uttar Pradesh,15580,0,276.6,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,Uttarakhand,1833,0,35.5,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-18,West Bengal,6355,0,116.2,copy,2021-11-19T12:00+05:30,grid-sentinel copy
+2021-11-19,AMNSIL,892,0,19.5,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Andhra Pradesh,7108,0,141.1,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Arunachal Pradesh,130,0,2.2,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Assam,1494,0,25.8,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Bihar,4153,0,73.1,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Chandigarh,172,0,3,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Chhattisgarh,3626,0,79,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,DD,345,0,7.7,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,DNH,829,0,19.4,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,DVC,3180,120,64.2,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Delhi,3584,0,61.8,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Goa,622,0,13.1,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Gujarat,14977,0,323.8,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Haryana,5951,0,118.3,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Himachal Pradesh,1769,0,31.5,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Jammu & Kashmir and Ladakh,2636,250,54.8,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Jharkhand,1446,65,27.3,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Karnataka,7722,0,146.6,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Kerala,3461,0,71.9,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Madhya Pradesh,13140,0,261.4,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Maharashtra,22734,0,489.5,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Manipur,203,0,2.6,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Meghalaya,359,0,6.5,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Mizoram,113,0,1.6,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Nagaland,146,0,2.4,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Odisha,5145,0,99.4,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Puducherry,341,0,6.7,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Punjab,5772,0,110.5,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Rajasthan,12158,0,229.5,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Sikkim,103,0,1.6,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Tamil Nadu,12827,0,254.8,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Telangana,7084,0,147.3,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Tripura,223,0,3.6,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Uttar Pradesh,14953,0,276.4,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,Uttarakhand,1851,0,35.5,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-19,West Bengal,6407,0,114.9,copy,2021-11-20T12:00+05:30,grid-sentinel copy
+2021-11-20,AMNSIL,841,0,17.9,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Andhra Pradesh,7218,0,141.8,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Arunachal Pradesh,135,0,2.3,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Assam,1514,0,25.5,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Bihar,3917,0,72,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Chandigarh,171,0,3,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Chhattisgarh,3625,0,79.2,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,DD,347,0,7.7,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,DNH,833,0,19.5,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,DVC,3159,0,64.1,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Delhi,3359,0,58.1,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Goa,604,0,12.6,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Gujarat,15168,0,325.8,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Haryana,6031,0,140.8,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Himachal Pradesh,1754,0,31.2,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Jammu & Kashmir and Ladakh,2694,250,52.9,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Jharkhand,1475,0,27.6,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Karnataka,7351,0,143.4,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Kerala,3473,0,71.5,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Madhya Pradesh,13075,0,267.4,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Maharashtra,22979,0,494.8,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Manipur,215,0,2.7,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Meghalaya,367,0,6.6,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Mizoram,114,0,1.7,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Nagaland,140,0,2.4,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Odisha,4817,0,96.5,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Puducherry,337,0,6.8,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Punjab,5939,0,113.3,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Rajasthan,12151,0,229.4,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Sikkim,99,0,1.6,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Tamil Nadu,12670,0,253.2,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Telangana,7012,0,141.5,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Tripura,220,0,3.7,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Uttar Pradesh,14727,0,270.2,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,Uttarakhand,1867,0,35.6,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-20,West Bengal,6493,0,116.4,copy,2021-11-21T12:00+05:30,grid-sentinel copy
+2021-11-21,AMNSIL,829,0,18.1,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Andhra Pradesh,7036,0,139.7,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Arunachal Pradesh,129,0,2.3,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Assam,1423,0,23.8,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Bihar,3999,0,73.4,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Chandigarh,161,0,2.7,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Chhattisgarh,3508,0,79.1,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,DD,308,0,7.1,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,DNH,818,0,19.1,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,DVC,3033,0,64.2,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Delhi,3371,0,59,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Goa,527,0,11.1,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Gujarat,14532,0,318.9,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Haryana,5257,0,107.3,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Himachal Pradesh,1559,0,28.4,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Jammu & Kashmir and Ladakh,2727,200,53.8,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Jharkhand,1464,0,27.8,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Karnataka,6491,0,130.5,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Kerala,3182,0,64.9,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Madhya Pradesh,13231,0,266.2,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Maharashtra,21638,0,471.7,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Manipur,205,0,2.9,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Meghalaya,345,0,6.7,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Mizoram,109,0,1.7,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Nagaland,138,0,2.2,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Odisha,4720,0,94.5,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Puducherry,328,0,6.5,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Punjab,5586,0,105.6,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Rajasthan,12517,0,230.6,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Sikkim,91,0,1.4,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Tamil Nadu,11450,0,238.6,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Telangana,6390,0,135.5,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Tripura,218,0,3.5,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Uttar Pradesh,14643,0,266.7,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,Uttarakhand,1755,0,32.5,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-21,West Bengal,5948,0,109.5,copy,2021-11-22T12:00+05:30,grid-sentinel copy
+2021-11-22,AMNSIL,836,0,18,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Andhra Pradesh,7526,0,147.7,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Arunachal Pradesh,132,0,2.2,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Assam,1424,0,24.1,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Bihar,4123,0,71.6,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Chandigarh,181,0,3,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Chhattisgarh,3519,0,75.1,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,DD,347,0,7.5,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,DNH,847,0,19.5,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,DVC,3167,130,65.8,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Delhi,3463,0,60.9,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Goa,616,0,12.5,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Gujarat,16268,0,346.3,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Haryana,6019,0,115,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Himachal Pradesh,1684,0,30.1,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Jammu & Kashmir and Ladakh,2888,250,54.7,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Jharkhand,1542,0,27,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Karnataka,7637,0,147.9,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Kerala,3502,0,71.7,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Madhya Pradesh,13009,0,269.7,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Maharashtra,22447,0,481,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Manipur,210,0,2.9,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Meghalaya,366,0,6.9,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Mizoram,109,0,1.7,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Nagaland,139,0,2.2,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Odisha,4853,0,94.9,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Puducherry,378,0,7.3,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Punjab,5860,0,112.5,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Rajasthan,12760,0,235.6,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Sikkim,117,0,1.8,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Tamil Nadu,13466,0,264.5,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Telangana,6936,0,142.4,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Tripura,228,0,3.6,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Uttar Pradesh,15457,0,274.1,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,Uttarakhand,1872,0,34.4,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-22,West Bengal,6811,0,119.2,copy,2021-11-23T12:00+05:30,grid-sentinel copy
+2021-11-23,AMNSIL,873,0,19.3,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Andhra Pradesh,7642,0,154.2,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Arunachal Pradesh,129,0,2.4,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Assam,1489,0,24.9,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Bihar,4137,388,73.5,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Chandigarh,184,0,3.1,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Chhattisgarh,3545,0,78,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,DD,344,0,7.8,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,DNH,855,0,19.8,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,DVC,3275,81,65.5,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Delhi,3518,0,61.9,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Goa,629,0,12.7,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Gujarat,16220,0,354.4,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Haryana,6226,0,121,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Himachal Pradesh,1713,0,31.4,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Jammu & Kashmir and Ladakh,2929,250,55.9,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Jharkhand,1527,0,26.3,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Karnataka,7756,0,150.1,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Kerala,3579,0,72.8,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Madhya Pradesh,13134,0,276.3,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Maharashtra,22664,0,496.7,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Manipur,230,0,2.8,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Meghalaya,381,0,6.9,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Mizoram,128,0,1.7,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Nagaland,147,0,2.3,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Odisha,4669,0,94.5,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Puducherry,369,0,7.4,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Punjab,6037,0,116.2,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Rajasthan,13032,0,231.9,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Sikkim,118,0,1.8,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Tamil Nadu,13267,0,271.7,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Telangana,7210,0,147.7,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Tripura,226,0,3.7,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Uttar Pradesh,15836,0,281.6,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,Uttarakhand,1889,0,35.3,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-23,West Bengal,6893,0,120.7,copy,2021-11-24T12:00+05:30,grid-sentinel copy
+2021-11-24,AMNSIL,905,0,20.2,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Andhra Pradesh,7584,0,154.9,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Arunachal Pradesh,140,0,2.1,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Assam,1466,0,26.4,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Bihar,4170,0,72.3,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Chandigarh,188,0,3.1,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Chhattisgarh,3553,0,77.6,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,DD,349,0,7.8,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,DNH,860,0,19.9,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,DVC,3096,0,62.8,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Delhi,3554,0,62.2,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Goa,622,0,12.8,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Gujarat,15663,0,347.8,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Haryana,6402,0,123.7,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Himachal Pradesh,1769,0,31.5,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Jammu & Kashmir and Ladakh,2649,100,55.7,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Jharkhand,1472,0,27.1,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Karnataka,7615,0,147.3,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Kerala,3639,0,72.8,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Madhya Pradesh,13513,0,280.7,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Maharashtra,23147,0,504.8,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Manipur,223,0,3,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Meghalaya,380,0,7.1,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Mizoram,113,0,1.6,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Nagaland,138,0,2.1,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Odisha,4655,0,94.4,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Puducherry,371,0,7.5,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Punjab,6078,0,118.6,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Rajasthan,13403,0,245.1,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Sikkim,121,0,1.9,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Tamil Nadu,13480,0,275.6,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Telangana,7376,0,151.2,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Tripura,225,0,3.9,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Uttar Pradesh,15935,0,282.8,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,Uttarakhand,1910,0,36.3,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-24,West Bengal,6615,0,120,copy,2021-11-25T12:00+05:30,grid-sentinel copy
+2021-11-25,AMNSIL,806,0,18.2,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Andhra Pradesh,7547,0,155.6,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Arunachal Pradesh,129,0,2.4,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Assam,1489,0,24.9,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Bihar,4186,0,72.5,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Chandigarh,189,0,3.1,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Chhattisgarh,3596,0,78.1,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,DD,344,0,7.7,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,DNH,860,0,19.7,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,DVC,3228,0,65.6,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Delhi,3524,0,62.3,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Goa,604,0,12.7,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Gujarat,16201,0,352.8,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Haryana,6334,0,123.5,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Himachal Pradesh,1755,0,31.8,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Jammu & Kashmir and Ladakh,2753,100,56.7,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Jharkhand,1435,0,25.8,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Karnataka,7554,0,147.1,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Kerala,3559,0,72,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Madhya Pradesh,13625,0,283.8,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Maharashtra,22914,0,501.5,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Manipur,218,0,2.9,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Meghalaya,369,0,7,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Mizoram,118,0,1.7,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Nagaland,140,0,2.6,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Odisha,4998,0,102.9,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Puducherry,345,0,7.1,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Punjab,6022,0,118.4,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Rajasthan,13502,0,243.6,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Sikkim,117,0,1.9,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Tamil Nadu,12678,0,268.9,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Telangana,7439,0,151.4,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Tripura,222,0,3.7,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Uttar Pradesh,16119,0,287.3,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,Uttarakhand,1890,0,36.5,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-25,West Bengal,6704,0,119.4,copy,2021-11-26T12:00+05:30,grid-sentinel copy
+2021-11-26,AMNSIL,822,0,18.1,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Andhra Pradesh,7598,0,155.9,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Arunachal Pradesh,129,0,2.4,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Assam,1515,0,25,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Bihar,4181,0,71.7,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Chandigarh,193,0,3.2,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Chhattisgarh,3592,0,77.7,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,DD,338,0,7.6,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,DNH,837,0,19.5,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,DVC,3143,0,65.6,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Delhi,3756,0,64,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Goa,620,0,12.7,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Gujarat,16544,0,355.9,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Haryana,6674,0,126.1,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Himachal Pradesh,1819,15,32.4,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Jammu & Kashmir and Ladakh,2688,200,57.7,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Jharkhand,1458,114,26.8,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Karnataka,8109,0,151,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Kerala,3614,0,71.3,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Madhya Pradesh,14109,0,286.5,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Maharashtra,22741,0,498.5,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Manipur,219,0,3,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Meghalaya,376,0,7,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Mizoram,119,0,1.6,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Nagaland,135,0,2.6,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Odisha,5155,0,105.4,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Puducherry,351,0,6.9,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Punjab,6131,550,119.5,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Rajasthan,13782,0,249.8,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Sikkim,119,0,1.9,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Tamil Nadu,12757,0,259.1,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Telangana,7702,0,153.7,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Tripura,219,0,3.6,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Uttar Pradesh,15835,0,287.4,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,Uttarakhand,1967,0,37.1,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-26,West Bengal,6538,0,118.3,copy,2021-11-27T12:00+05:30,grid-sentinel copy
+2021-11-27,AMNSIL,891,0,18.4,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Andhra Pradesh,7457,0,153.1,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Arunachal Pradesh,132,0,2.3,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Assam,1456,0,24.7,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Bihar,4156,0,71.4,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Chandigarh,181,0,3.1,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Chhattisgarh,3282,0,72.9,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,DD,347,0,7.7,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,DNH,847,0,19.5,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,DVC,3160,0,64.9,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Delhi,3400,0,60.4,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Goa,599,0,12.4,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Gujarat,16970,0,362.3,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Haryana,6520,0,125.7,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Himachal Pradesh,1743,0,31.3,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Jammu & Kashmir and Ladakh,2679,200,56.7,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Jharkhand,1418,0,26.7,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Karnataka,7564,0,148.9,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Kerala,3537,0,71.5,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Madhya Pradesh,14147,0,286.3,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Maharashtra,22788,0,493.3,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Manipur,215,0,3,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Meghalaya,346,0,6.9,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Mizoram,109,0,1.6,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Nagaland,138,0,2.1,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Odisha,5185,0,104.6,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Puducherry,346,0,6.9,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Punjab,6245,0,119.8,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Rajasthan,13783,0,251.7,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Sikkim,118,0,1.8,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Tamil Nadu,12625,0,252.6,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Telangana,7705,0,151.6,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Tripura,216,0,3.6,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Uttar Pradesh,15760,0,285.9,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,Uttarakhand,1946,0,36.7,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-27,West Bengal,6321,0,116.1,copy,2021-11-28T12:00+05:30,grid-sentinel copy
+2021-11-28,AMNSIL,872,0,18.1,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Andhra Pradesh,6837,0,143.3,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Arunachal Pradesh,130,0,2.4,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Assam,1389,0,23.2,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Bihar,4166,0,72.4,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Chandigarh,171,0,2.9,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Chhattisgarh,3356,0,73.9,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,DD,311,0,7,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,DNH,812,0,18.9,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,DVC,3193,0,65.1,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Delhi,3450,0,58.8,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Goa,545,0,10.9,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Gujarat,16908,0,347,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Haryana,5902,0,114.7,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Himachal Pradesh,1572,0,27.6,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Jammu & Kashmir and Ladakh,2662,250,54.6,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Jharkhand,1445,0,27.7,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Karnataka,6863,0,132.9,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Kerala,3174,0,65.4,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Madhya Pradesh,14370,0,287.7,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Maharashtra,22017,0,473,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Manipur,209,0,2.7,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Meghalaya,352,0,6.5,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Mizoram,109,0,1.7,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Nagaland,123,0,2.1,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Odisha,5004,0,98.1,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Puducherry,308,0,6.3,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Punjab,6004,0,117.5,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Rajasthan,13670,0,250.3,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Sikkim,96,0,1.5,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Tamil Nadu,10678,0,229.4,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Telangana,7143,0,144.5,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Tripura,210,0,3.4,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Uttar Pradesh,14642,0,277,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,Uttarakhand,1866,0,34.2,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-28,West Bengal,5794,0,107.3,copy,2021-11-29T12:00+05:30,grid-sentinel copy
+2021-11-29,AMNSIL,890,0,19.9,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Andhra Pradesh,7054,0,142.3,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Arunachal Pradesh,129,0,2.3,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Assam,1436,0,23.8,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Bihar,4127,0,73.5,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Chandigarh,187,0,3.1,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Chhattisgarh,3520,0,74.3,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,DD,334,0,7.2,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,DNH,836,0,19,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,DVC,3144,0,64.1,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Delhi,3567,0,61.7,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Goa,574,0,12,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Gujarat,17076,0,355.5,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Haryana,6653,0,123.5,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Himachal Pradesh,1702,0,30.9,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Jammu & Kashmir and Ladakh,2685,200,56,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Jharkhand,1474,0,27.9,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Karnataka,7989,0,142.9,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Kerala,3646,0,70.7,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Madhya Pradesh,14357,0,286.7,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Maharashtra,23105,0,480.1,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Manipur,204,0,2.9,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Meghalaya,376,0,6.7,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Mizoram,114,0,1.8,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Nagaland,135,0,2.1,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Odisha,4559,0,89.8,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Puducherry,326,0,6.3,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Punjab,6141,0,120.7,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Rajasthan,13765,0,251.9,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Sikkim,117,0,1.8,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Tamil Nadu,12708,0,244.5,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Telangana,7653,0,148.1,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Tripura,223,0,3.6,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Uttar Pradesh,15628,0,280,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,Uttarakhand,1962,0,36.1,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-29,West Bengal,6374,0,117.1,copy,2021-11-30T12:00+05:30,grid-sentinel copy
+2021-11-30,AMNSIL,900,0,20,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Andhra Pradesh,7248,0,143.2,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Arunachal Pradesh,136,0,2.4,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Assam,1425,0,24,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Bihar,4230,0,75.5,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Chandigarh,194,0,3.2,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Chhattisgarh,3518,0,75,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,DD,340,0,7.5,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,DNH,831,0,18.6,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,DVC,3107,0,63.2,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Delhi,3538,0,62.5,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Goa,599,0,12.8,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Gujarat,16364,146,352.5,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Haryana,6740,0,126.1,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Himachal Pradesh,1734,0,31.4,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Jammu & Kashmir and Ladakh,2735,200,58,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Jharkhand,1455,0,26.7,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Karnataka,7989,0,141.1,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Kerala,3556,0,71.8,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Madhya Pradesh,14481,0,287.1,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Maharashtra,23404,0,481.3,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Manipur,204,0,2.9,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Meghalaya,373,0,6.7,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Mizoram,117,0,1.8,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Nagaland,136,0,2,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Odisha,4615,0,89.7,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Puducherry,343,0,6.6,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Punjab,6351,0,123.6,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Rajasthan,13808,0,254.1,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Sikkim,120,0,1.8,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Tamil Nadu,12883,0,255.9,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Telangana,7646,0,149.6,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Tripura,224,0,3.6,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Uttar Pradesh,15686,0,282.6,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,Uttarakhand,1966,0,36.6,copy,2021-12-01T12:00+05:30,grid-sentinel copy
+2021-11-30,West Bengal,6485,0,117.3,copy,2021-12-01T12:00+05:30,grid-sentinel copy

@@ -1,0 +1,1178 @@
+date,state,peak_mw,shortage_mw,energy_mu,file_id,known_at,source
+2023-05-01,AMNSIL,758,0,16.4,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Andhra Pradesh,8435,0,176.08,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Arunachal Pradesh,158,0,2.62,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Assam,1531,0,27.79,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,BALCO,513,0,12.3,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Bihar,4983,0,95.6,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Chandigarh,194,0,3.97,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Chhattisgarh,4059,0,84.6,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,DNHDDPDCL,1152,0,25,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,DVC,3306,0,70.76,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Delhi,3607,0,76.62,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Goa,650,0,13.7,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Gujarat,17386,0,386.8,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Haryana,6199,0,129.63,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Himachal Pradesh,1551,0,27.88,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Jammu & Kashmir and Ladakh,2791,0,56.44,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Jharkhand,1625,0,31.29,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Karnataka,11346,0,223.7,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Kerala,4073,0,82.02,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Madhya Pradesh,8418,0,176,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Maharashtra,20766,0,483.4,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Manipur,192,0,2.7,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Meghalaya,310,53,5.35,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Mizoram,120,0,1.88,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Nagaland,148,0,2.4,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Odisha,5563,0,109.04,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Puducherry,369,0,7.94,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Punjab,6610,0,142.23,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Railways_ER ISTS,14,0,0.65,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Railways_NR ISTS,179,0,3.78,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Rajasthan,10758,0,211.01,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Sikkim,73,0,1.02,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Tamil Nadu,13897,0,298.25,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Telangana,6566,0,137.87,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Tripura,321,0,5.79,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Uttar Pradesh,13967,0,293.13,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,Uttarakhand,1720,0,34.28,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-01,West Bengal,6487,0,144.71,copy,2023-05-02T12:00+05:30,grid-sentinel copy
+2023-05-02,AMNSIL,772,0,16.6,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Andhra Pradesh,8546,0,183.14,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Arunachal Pradesh,144,0,2.38,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Assam,1495,0,28.98,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,BALCO,514,0,12.3,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Bihar,5343,231,97.73,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Chandigarh,186,0,3.72,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Chhattisgarh,4074,0,87.2,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,DNHDDPDCL,1205,0,26.8,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,DVC,3458,0,72.52,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Delhi,3682,0,74.51,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Goa,709,0,14.8,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Gujarat,17915,0,391.1,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Haryana,6214,0,130.4,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Himachal Pradesh,1582,0,29.22,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Jammu & Kashmir and Ladakh,2725,0,56.13,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Jharkhand,1572,0,31.09,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Karnataka,12117,0,230.33,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Kerala,4187,0,85.35,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Madhya Pradesh,8418,0,176.1,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Maharashtra,23867,0,510.8,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Manipur,193,0,2.65,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Meghalaya,322,66,5.48,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Mizoram,117,0,1.78,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Nagaland,145,0,2.43,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Odisha,5431,0,108.61,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Puducherry,402,0,8.46,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Punjab,6350,0,139.13,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Railways_ER ISTS,14,0,0.06,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Railways_NR ISTS,179,0,3.78,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Rajasthan,11374,0,217.45,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Sikkim,104,0,1.52,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Tamil Nadu,14632,0,298.97,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Telangana,7172,0,152.75,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Tripura,321,0,5.82,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Uttar Pradesh,17285,220,300.16,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,Uttarakhand,1768,0,36.66,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-02,West Bengal,7897,0,160.21,copy,2023-05-03T12:00+05:30,grid-sentinel copy
+2023-05-03,AMNSIL,769,0,17,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Andhra Pradesh,8654,0,188.59,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Arunachal Pradesh,152,0,2.47,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Assam,1635,0,30.62,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,BALCO,516,0,12.3,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Bihar,5486,0,110.45,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Chandigarh,189,0,3.67,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Chhattisgarh,3963,0,87.9,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,DNHDDPDCL,1261,0,28.9,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,DVC,3436,0,73.72,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Delhi,3944,0,74.7,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Goa,713,0,15.6,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Gujarat,18334,0,388.3,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Haryana,6245,0,129.53,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Himachal Pradesh,1555,0,28.4,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Jammu & Kashmir and Ladakh,2747,0,55.88,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Jharkhand,1464,0,29.32,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Karnataka,12086,0,242.41,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Kerala,4269,0,87.02,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Madhya Pradesh,8630,0,184.1,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Maharashtra,24329,0,512.2,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Manipur,191,0,2.65,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Meghalaya,332,92,5.28,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Mizoram,123,0,1.83,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Nagaland,140,0,2.38,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Odisha,5353,0,105.94,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Puducherry,387,0,8.76,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Punjab,6666,0,140.06,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Railways_ER ISTS,2,0,0.06,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Railways_NR ISTS,185,0,3.98,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Rajasthan,11199,0,222.23,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Sikkim,97,0,1.55,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Tamil Nadu,14730,0,313.58,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Telangana,7379,0,160.42,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Tripura,281,0,5.55,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Uttar Pradesh,15127,0,308.1,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,Uttarakhand,1850,0,37.15,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-03,West Bengal,7980,0,181.15,copy,2023-05-04T12:00+05:30,grid-sentinel copy
+2023-05-04,AMNSIL,771,0,15.8,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Andhra Pradesh,8999,0,193.01,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Arunachal Pradesh,149,0,2.32,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Assam,1748,0,30.42,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,BALCO,518,0,12.3,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Bihar,5525,100,103.25,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Chandigarh,197,0,3.76,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Chhattisgarh,4349,0,94,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,DNHDDPDCL,1265,0,29.2,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,DVC,3451,0,74.12,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Delhi,3670,0,74.09,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Goa,702,0,15,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Gujarat,18241,0,399,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Haryana,6575,0,132.73,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Himachal Pradesh,1583,0,28.54,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Jammu & Kashmir and Ladakh,2815,0,55.29,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Jharkhand,1523,0,29.42,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Karnataka,13177,0,251.16,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Kerala,4475,0,89.98,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Madhya Pradesh,8860,0,189.6,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Maharashtra,24416,0,512.1,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Manipur,150,0,2.25,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Meghalaya,321,43,5.16,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Mizoram,113,0,1.78,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Nagaland,139,0,2.02,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Odisha,5175,0,107.95,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Puducherry,397,0,8.82,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Punjab,6953,0,143.08,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Railways_ER ISTS,1,0,0.63,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Railways_NR ISTS,184,0,4.01,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Rajasthan,11690,0,235.87,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Sikkim,97,0,1.6,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Tamil Nadu,14614,0,314.22,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Telangana,7988,0,167.11,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Tripura,263,0,5.19,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Uttar Pradesh,17786,0,303.93,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,Uttarakhand,1840,0,37.96,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-04,West Bengal,8059,0,174.63,copy,2023-05-05T12:00+05:30,grid-sentinel copy
+2023-05-05,AMNSIL,781,0,17.7,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Andhra Pradesh,8846,0,193.2,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Arunachal Pradesh,154,0,2.51,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Assam,1790,0,32.01,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,BALCO,520,0,12.4,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Bihar,5966,0,111.85,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Chandigarh,197,0,3.76,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Chhattisgarh,4499,0,99.3,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,DNHDDPDCL,1245,0,29.3,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,DVC,3596,0,78.03,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Delhi,3940,0,79.04,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Goa,704,0,15.2,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Gujarat,19013,0,409.5,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Haryana,6852,0,146.13,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Himachal Pradesh,1602,2,29.66,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Jammu & Kashmir and Ladakh,2728,0,56.52,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Jharkhand,1520,138,31.51,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Karnataka,13178,0,253.1,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Kerala,4351,0,90.69,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Madhya Pradesh,9382,0,202,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Maharashtra,23971,0,507.1,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Manipur,166,0,2.22,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Meghalaya,321,49,5.08,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Mizoram,112,0,1.86,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Nagaland,148,0,2.36,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Odisha,5682,0,111.84,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Puducherry,394,0,9.07,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Punjab,7142,0,148.74,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Railways_ER ISTS,1.2,0,0.07,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Railways_NR ISTS,183,0,3.9,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Rajasthan,12915,0,252.13,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Sikkim,104,0,1.64,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Tamil Nadu,14562,0,314.89,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Telangana,8271,0,171.51,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Tripura,305,0,5.21,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Uttar Pradesh,19254,220,352.76,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,Uttarakhand,1909,0,40.57,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-05,West Bengal,8633,0,178.79,copy,2023-05-06T12:00+05:30,grid-sentinel copy
+2023-05-06,AMNSIL,777,0,17.6,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Andhra Pradesh,8925,0,194.79,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Arunachal Pradesh,141,0,2.04,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Assam,1799,0,32.83,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,BALCO,518,0,12.3,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Bihar,6126,75,116.84,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Chandigarh,206,0,3.95,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Chhattisgarh,4544,0,102.4,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,DNHDDPDCL,1254,0,29.2,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,DVC,3559,0,76.51,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Delhi,3826,0,81.28,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Goa,699,0,15.2,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Gujarat,19025,0,412.1,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Haryana,6946,0,149.98,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Himachal Pradesh,1555,0,29.88,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Jammu & Kashmir and Ladakh,2647,100,52.31,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Jharkhand,1530,0,31.97,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Karnataka,12928,0,249.76,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Kerala,4231,0,89.68,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Madhya Pradesh,9809,0,214.7,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Maharashtra,24614,0,541.7,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Manipur,167,0,2.19,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Meghalaya,335,32,5.61,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Mizoram,116,0,1.9,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Nagaland,149,0,2.45,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Odisha,5629,0,113.32,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Puducherry,402,0,9.29,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Punjab,7488,0,158.01,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Railways_ER ISTS,10,0,0.06,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Railways_NR ISTS,182,0,3.89,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Rajasthan,13531,0,263.9,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Sikkim,88,0,1.39,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Tamil Nadu,14421,0,307.02,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Telangana,8141,0,169.47,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Tripura,322,0,5.78,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Uttar Pradesh,20032,0,371.71,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,Uttarakhand,1966,0,41.15,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-06,West Bengal,9344,0,195.04,copy,2023-05-07T12:00+05:30,grid-sentinel copy
+2023-05-07,AMNSIL,832,0,17.9,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Andhra Pradesh,8949,0,190.27,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Arunachal Pradesh,155,0,2.33,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Assam,1836,0,33.26,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,BALCO,516,0,12.4,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Bihar,6088,0,123.06,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Chandigarh,218,0,4.2,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Chhattisgarh,4516,0,102.6,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,DNHDDPDCL,1229,0,28.1,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,DVC,3265,0,77.68,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Delhi,3816,0,82.06,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Goa,664,0,13.7,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Gujarat,17943,0,403.3,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Haryana,6740,0,138.57,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Himachal Pradesh,1312,0,25.46,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Jammu & Kashmir and Ladakh,2698,0,51.92,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Jharkhand,1594,0,33.42,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Karnataka,11171,0,222.8,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Kerala,4156,0,81.59,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Madhya Pradesh,9955,0,221,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Maharashtra,23745,0,526.2,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Manipur,170,0,2.2,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Meghalaya,313,14,5.54,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Mizoram,103,0,1.82,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Nagaland,145,0,2.4,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Odisha,5242,0,118.87,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Puducherry,365,0,8.7,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Punjab,7100,0,136.3,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Railways_ER ISTS,8,0,0.07,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Railways_NR ISTS,175,0,3.63,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Rajasthan,13235,0,262.15,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Sikkim,71,0,1.06,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Tamil Nadu,12621,0,279.49,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Telangana,7337,0,162.57,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Tripura,321,0,5.62,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Uttar Pradesh,19621,0,381.46,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,Uttarakhand,1855,0,38.87,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-07,West Bengal,9798,0,195.04,copy,2023-05-08T12:00+05:30,grid-sentinel copy
+2023-05-08,AMNSIL,842,0,18.8,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Andhra Pradesh,9666,0,200.71,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Arunachal Pradesh,144,0,2.46,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Assam,1849,0,31.6,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,BALCO,518,0,12.3,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Bihar,5972,0,124.73,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Chandigarh,222,0,4.49,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Chhattisgarh,4752,0,107.4,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,DNHDDPDCL,1248,0,28.7,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,DVC,3397,0,76.98,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Delhi,4460,0,91.74,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Goa,714,0,15.2,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Gujarat,20100,0,430.4,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Haryana,7544,288,159.82,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Himachal Pradesh,1566,0,29.1,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Jammu & Kashmir and Ladakh,2663,130,50.15,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Jharkhand,1632,0,34.32,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Karnataka,12128,0,229.27,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Kerala,4556,0,91.3,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Madhya Pradesh,10487,0,231,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Maharashtra,25809,0,553,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Manipur,185,0,2.38,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Meghalaya,302,22,5.26,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Mizoram,118,0,1.91,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Nagaland,150,0,2.46,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Odisha,5531,0,123.18,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Puducherry,424,0,9.32,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Punjab,7527,0,158.94,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Railways_ER ISTS,6,0,0.08,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Railways_NR ISTS,174,0,3.75,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Rajasthan,13976,0,272.89,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Sikkim,93,0,1.39,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Tamil Nadu,14524,0,305.42,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Telangana,8475,0,176.01,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Tripura,331,0,5.8,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Uttar Pradesh,21059,0,389.63,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,Uttarakhand,2009,0,41.87,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-08,West Bengal,10462,0,211.75,copy,2023-05-09T12:00+05:30,grid-sentinel copy
+2023-05-09,AMNSIL,757,0,16.95382,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Andhra Pradesh,9754,0,208.96,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Arunachal Pradesh,149,0,2.4,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Assam,1983,0,36.39,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,BALCO,519,0,12.386216,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Bihar,6421,408,128.4,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Chandigarh,225,0,4.6,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Chhattisgarh,4723,0,108.23,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,DNHDDPDCL,1258,0,29.10108,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,DVC,3554,0,77.63,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Delhi,4518,0,93.86,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Goa,734,0,15.6372008,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Gujarat,20321,0,440.516,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Haryana,8061,0,169.06,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Himachal Pradesh,1564,0,29.82,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Jammu & Kashmir and Ladakh,2790,150,56.43,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Jharkhand,1642,0,34.45,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Karnataka,11679,0,216.94,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Kerala,4372,0,92.53,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Madhya Pradesh,10987,0,240.66,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Maharashtra,25524,0,559.444,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Manipur,181,0,2.46,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Meghalaya,328,71,4.76,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Mizoram,115,0,1.99,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Nagaland,151,0,2.49,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Odisha,6131,0,123.79,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Puducherry,447,0,9.82,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Punjab,8392,0,166.72,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Railways_ER ISTS,8,0,0.08,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Railways_NR ISTS,174,0,3.81,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Rajasthan,14344,0,289.28,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Sikkim,100,0,1.53,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Tamil Nadu,15176,0,320.06,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Telangana,8784,0,181.29,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Tripura,346,0,6.57,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Uttar Pradesh,20990,1010,419.51,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,Uttarakhand,1959,0,42.36,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-09,West Bengal,10834,0,225.3,copy,2023-05-10T12:00+05:30,grid-sentinel copy
+2023-05-10,AMNSIL,768,0,17.2,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Andhra Pradesh,10171,208,218.34,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Arunachal Pradesh,135,0,2.16,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Assam,1757,0,35.76,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,BALCO,521,0,12.4,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Bihar,6346,0,125.85,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Chandigarh,229,0,4.64,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Chhattisgarh,4752,0,107.3,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,DNHDDPDCL,1248,0,29.1,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,DVC,3556,0,76.99,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Delhi,4595,0,95.18,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Goa,734,0,15.4,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Gujarat,20235,0,437.1,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Haryana,8099,100,171.71,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Himachal Pradesh,1702,0,31.12,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Jammu & Kashmir and Ladakh,2671,0,56.72,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Jharkhand,1729,107,35.47,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Karnataka,9308,0,197.93,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Kerala,4574,0,93.77,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Madhya Pradesh,10910,0,244,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Maharashtra,26046,0,573.4,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Manipur,181,0,2.43,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Meghalaya,320,27,4.99,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Mizoram,116,0,1.99,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Nagaland,151,0,2.39,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Odisha,6196,0,121.23,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Puducherry,457,0,10.26,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Punjab,8558,0,172.25,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Railways_ER ISTS,8,0,0.06,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Railways_NR ISTS,174,0,3.84,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Rajasthan,14560,0,271.15,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Sikkim,96,0,1.49,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Tamil Nadu,16205,0,337.88,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Telangana,8939,0,184.76,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Tripura,295,0,6.41,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Uttar Pradesh,22027,0,430.79,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,Uttarakhand,2099,0,43.21,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-10,West Bengal,11105,0,229.15,copy,2023-05-11T12:00+05:30,grid-sentinel copy
+2023-05-11,AMNSIL,785,0,16.8,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Andhra Pradesh,10496,0,219.6,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Arunachal Pradesh,142,0,2.45,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Assam,1992,0,36.19,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,BALCO,518,0,12.4,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Bihar,6416,123,129.3,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Chandigarh,239,0,4.85,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Chhattisgarh,4722,0,106.6,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,DNHDDPDCL,1229,0,28.8,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,DVC,3608,0,77.93,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Delhi,4808,0,99.77,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Goa,745,0,15.9,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Gujarat,20512,0,447,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Haryana,8612,0,178.31,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Himachal Pradesh,1584,0,30.23,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Jammu & Kashmir and Ladakh,2769,0,55.9,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Jharkhand,1697,0,35.56,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Karnataka,11374,0,218.36,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Kerala,4253,0,92.67,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Madhya Pradesh,11438,0,250.7,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Maharashtra,26948,0,587.2,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Manipur,182,0,2.46,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Meghalaya,297,25,4.84,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Mizoram,116,0,1.92,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Nagaland,146,0,2.48,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Odisha,6123,0,123.17,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Puducherry,470,0,10.1,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Punjab,8856,0,179.21,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Railways_ER ISTS,7,0,0.16,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Railways_NR ISTS,174,0,3.84,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Rajasthan,14784,0,294.65,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Sikkim,95,0,1.48,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Tamil Nadu,16154,0,344.03,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Telangana,8974,0,186.71,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Tripura,333,0,6.19,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Uttar Pradesh,22163,0,431.1,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,Uttarakhand,2094,0,44.23,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-11,West Bengal,10963,0,225.34,copy,2023-05-12T12:00+05:30,grid-sentinel copy
+2023-05-12,AMNSIL,745,0,16,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Andhra Pradesh,10722,0,224.5,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Arunachal Pradesh,150,0,2.27,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Assam,1988,0,36.41,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,BALCO,517,0,12.4,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Bihar,6622,172,132.67,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Chandigarh,252,0,5.1,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Chhattisgarh,4692,0,106.5,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,DNHDDPDCL,1244,0,29,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,DVC,3723,0,78.19,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Delhi,5145,0,103.93,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Goa,749,0,16.1,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Gujarat,20524,0,440.3,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Haryana,8827,0,184.48,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Himachal Pradesh,1561,0,30.49,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Jammu & Kashmir and Ladakh,2815,0,57.78,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Jharkhand,1771,0,36.24,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Karnataka,11289,0,220.33,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Kerala,4568,0,92.99,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Madhya Pradesh,11588,0,258.4,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Maharashtra,26495,0,588,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Manipur,181,0,2.51,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Meghalaya,322,27,4.9,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Mizoram,108,0,1.79,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Nagaland,143,0,2.51,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Odisha,6305,0,122.55,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Puducherry,460,0,10.31,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Punjab,9151,0,186.25,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Railways_ER ISTS,9,0,0.19,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Railways_NR ISTS,172,0,3.77,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Rajasthan,14969,0,301.19,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Sikkim,95,0,1.52,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Tamil Nadu,16310,0,351.32,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Telangana,8850,0,185.94,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Tripura,330,0,6.25,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Uttar Pradesh,23348,0,459.18,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,Uttarakhand,2155,0,45.79,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-12,West Bengal,10618,0,222.69,copy,2023-05-13T12:00+05:30,grid-sentinel copy
+2023-05-13,AMNSIL,737,0,16.7,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Andhra Pradesh,11081,0,224.03,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Arunachal Pradesh,166,0,2.49,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Assam,2019,0,37.73,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,BALCO,521,0,12.4,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Bihar,6592,0,137.54,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Chandigarh,248,0,5.09,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Chhattisgarh,4705,0,105.7,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,DNHDDPDCL,1246,0,28.8,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,DVC,3699,0,80.05,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Delhi,5197,0,104.42,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Goa,734,0,15.9,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Gujarat,20739,0,441.6,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Haryana,8905,0,187.54,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Himachal Pradesh,1540,0,29,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Jammu & Kashmir and Ladakh,2801,0,56.84,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Jharkhand,1764,0,37.67,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Karnataka,11280,0,219.37,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Kerala,4539,0,93.26,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Madhya Pradesh,11871,0,263.7,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Maharashtra,26270,0,585.7,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Manipur,168,0,2.38,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Meghalaya,333,28,5.17,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Mizoram,116,0,1.78,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Nagaland,152,0,2.57,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Odisha,6494,0,121.03,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Puducherry,472,0,10.71,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Punjab,9438,0,191.26,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Railways_NR ISTS,178,0,3.77,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Rajasthan,15062,0,298.95,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Sikkim,94,0,1.4,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Tamil Nadu,16704,0,361.1,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Telangana,8834,0,184.41,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Tripura,322,0,5.9,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Uttar Pradesh,23808,0,479.61,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,Uttarakhand,2188,0,46.82,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-13,West Bengal,10370,0,216.36,copy,2023-05-14T12:00+05:30,grid-sentinel copy
+2023-05-14,AMNSIL,757,0,16.7,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Andhra Pradesh,10653,0,226.33,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Arunachal Pradesh,154,0,2.39,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Assam,1723,0,31.33,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,BALCO,520,0,12.4,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Bihar,6423,0,132.85,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Chandigarh,248,0,5.09,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Chhattisgarh,4737,0,104.2,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,DNHDDPDCL,1205,0,27.6,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,DVC,3550,0,77.77,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Delhi,5188,0,106.9,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Goa,696,0,15.3,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Gujarat,19323,0,424.9,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Haryana,8631,0,168.75,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Himachal Pradesh,1284,0,26.42,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Jammu & Kashmir and Ladakh,2837,0,53.26,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Jharkhand,1780,0,38.32,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Karnataka,10472,0,214.13,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Kerala,4590,0,87.13,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Madhya Pradesh,11534,0,258.7,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Maharashtra,26055,0,567.6,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Manipur,133,0,2.03,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Meghalaya,282,13,4.93,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Mizoram,74,0,1.25,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Nagaland,121,0,2.22,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Odisha,6670,0,130.13,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Puducherry,450,0,10.09,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Punjab,8361,0,169.34,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Railways_ER ISTS,14.5,0,0.05,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Railways_NR ISTS,172,0,3.73,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Rajasthan,14320,0,278.59,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Sikkim,64,0,1.05,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Tamil Nadu,15530,0,337.15,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Telangana,8441,0,179.6,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Tripura,269,0,4.18,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Uttar Pradesh,22602,0,470.06,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,Uttarakhand,2005,0,43.93,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-14,West Bengal,9601,0,196.68,copy,2023-05-15T12:00+05:30,grid-sentinel copy
+2023-05-15,AMNSIL,791,0,17.6,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Andhra Pradesh,11506,0,237.47,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Arunachal Pradesh,155,0,2.47,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Assam,1779,0,31.27,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,BALCO,520,0,12.4,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Bihar,6252,0,108.38,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Chandigarh,282,0,5.59,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Chhattisgarh,4842,0,107.5,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,DNHDDPDCL,1234,0,28.3,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,DVC,3750,0,75.1,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Delhi,5661,0,115.41,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Goa,738,0,15.8,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Gujarat,21015,0,445.7,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Haryana,8671,0,181.47,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Himachal Pradesh,1532,0,29.52,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Jammu & Kashmir and Ladakh,2893,0,55.73,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Jharkhand,1723,0,34.4,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Karnataka,12681,0,245.89,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Kerala,4768,0,96.54,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Madhya Pradesh,11761,0,255.7,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Maharashtra,27301,0,591.3,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Manipur,174,0,2.14,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Meghalaya,327,13,4.9,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Mizoram,106,0,1.56,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Nagaland,148,0,2.29,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Odisha,6895,0,135.96,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Puducherry,487,0,10.83,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Punjab,9474,0,193.16,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Railways_ER ISTS,19,0,0.01,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Railways_NR ISTS,173,0,3.82,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Rajasthan,13940,0,272.73,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Sikkim,91,0,1.41,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Tamil Nadu,17382,0,372.9,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Telangana,9196,0,190.37,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Tripura,302,0,4.81,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Uttar Pradesh,24020,0,476.4,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,Uttarakhand,2172,0,46.92,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-15,West Bengal,9736,0,182.21,copy,2023-05-16T12:00+05:30,grid-sentinel copy
+2023-05-16,AMNSIL,843,0,17.8,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Andhra Pradesh,11939,0,245.11,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Arunachal Pradesh,151,0,2.56,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Assam,1457,0,27.01,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,BALCO,519,0,12.4,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Bihar,6341,0,130.29,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Chandigarh,297,0,5.77,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Chhattisgarh,4808,0,108.6,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,DNHDDPDCL,1231,0,28.5,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,DVC,3657,0,77.51,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Delhi,5691,0,117.67,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Goa,743,0,15.5,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Gujarat,20697,0,444.4,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Haryana,9043,875,182.17,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Himachal Pradesh,1531,0,31.12,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Jammu & Kashmir and Ladakh,2798,0,55.36,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Jharkhand,1839,0,33.82,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Karnataka,13477,0,263.6,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Kerala,4862,0,98.04,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Madhya Pradesh,11922,0,262.4,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Maharashtra,26818,0,591.1,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Manipur,167,0,2.2,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Meghalaya,329,17,4.36,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Mizoram,111,0,1.64,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Nagaland,146,0,2.41,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Odisha,6591,0,118.52,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Puducherry,488,0,11.11,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Punjab,9824,0,198.01,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Railways_ER ISTS,12,0,0.07,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Railways_NR ISTS,177,0,3.82,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Rajasthan,14278,0,276.9,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Sikkim,77,0,1.02,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Tamil Nadu,17618,0,384.88,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Telangana,9521,0,195.9,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Tripura,288,0,5.2,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Uttar Pradesh,23954,120,478.96,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,Uttarakhand,2242,0,48.39,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-16,West Bengal,9528,0,185.11,copy,2023-05-17T12:00+05:30,grid-sentinel copy
+2023-05-17,AMNSIL,858,0,19.3,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Andhra Pradesh,12482,151,249,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Arunachal Pradesh,161,0,2.66,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Assam,1701,0,26.6,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,BALCO,519,0,12.4,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Bihar,6214,0,121.89,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Chandigarh,318,0,6.02,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Chhattisgarh,4860,0,109,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,DNHDDPDCL,1207,0,26.4,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,DVC,3626,0,77.67,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Delhi,5867,0,118.62,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Goa,700,0,14.5,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Gujarat,20479,0,439.4,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Haryana,8905,0,198.31,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Himachal Pradesh,1530,0,31.36,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Jammu & Kashmir and Ladakh,2719,0,54.41,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Jharkhand,1699,101,34.46,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Karnataka,14353,0,274.37,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Kerala,4726,0,99.43,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Madhya Pradesh,12004,0,261.4,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Maharashtra,27404,0,594.6,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Manipur,167,0,2.19,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Meghalaya,302,55,4.57,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Mizoram,100,0,1.51,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Nagaland,146,0,2.32,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Odisha,6474,0,120.56,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Puducherry,512,0,11.25,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Punjab,10133,0,202.77,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Railways_ER ISTS,11,0,0.06,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Railways_NR ISTS,175,0,3.85,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Rajasthan,15537,0,310.35,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Sikkim,92,0,1.45,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Tamil Nadu,18083,0,396.65,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Telangana,9627,0,197.97,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Tripura,235,0,4.17,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Uttar Pradesh,23175,120,492.51,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,Uttarakhand,2322,0,48.17,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-17,West Bengal,10359,0,205.14,copy,2023-05-18T12:00+05:30,grid-sentinel copy
+2023-05-18,AMNSIL,830,0,19,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Andhra Pradesh,12653,0,250.99,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Arunachal Pradesh,162,0,2.72,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Assam,1746,0,29.95,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,BALCO,519,0,12.4,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Bihar,5883,386,107.67,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Chandigarh,268,0,5.03,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Chhattisgarh,4815,0,108.8,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,DNHDDPDCL,1209,0,28.1,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,DVC,3628,0,76.31,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Delhi,5593,0,110.83,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Goa,755,0,16.2,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Gujarat,20737,0,446.2,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Haryana,8744,400,153.01,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Himachal Pradesh,1477,0,30.54,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Jammu & Kashmir and Ladakh,2700,285,55.81,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Jharkhand,1760,0,34.45,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Karnataka,14690,0,283.54,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Kerala,4692,0,98.24,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Madhya Pradesh,12155,0,265.4,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Maharashtra,27626,0,596.7,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Manipur,175,0,2.28,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Meghalaya,301,21,4.75,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Mizoram,114,0,1.71,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Nagaland,142,0,2.4,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Odisha,6588,0,132.78,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Puducherry,508,0,11.56,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Punjab,8183,0,144.38,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Railways_ER ISTS,11,0,0.06,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Railways_NR ISTS,179,0,3.9,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Rajasthan,14860,0,287.31,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Sikkim,96,0,1.43,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Tamil Nadu,18658,0,397.14,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Telangana,9790,0,200.83,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Tripura,244,0,3.64,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Uttar Pradesh,23671,340,442.21,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,Uttarakhand,2192,0,37.93,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-18,West Bengal,9321,0,178.88,copy,2023-05-19T12:00+05:30,grid-sentinel copy
+2023-05-19,AMNSIL,818,0,18.4,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Andhra Pradesh,12616,0,247.91,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Arunachal Pradesh,161,0,2.71,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Assam,1824,0,31.94,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,BALCO,518,0,12.4,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Bihar,5922,0,126.03,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Chandigarh,271,0,5.6,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Chhattisgarh,4747,0,106,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,DNHDDPDCL,1239,0,28.9,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,DVC,3500,0,78.45,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Delhi,5458,0,111.87,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Goa,741,0,16,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Gujarat,20825,0,443.6,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Haryana,8900,438,188.1,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Himachal Pradesh,1633,0,32.31,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Jammu & Kashmir and Ladakh,2784,0,57.59,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Jharkhand,1728,25,35.29,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Karnataka,15111,0,286.22,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Kerala,4793,0,98.21,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Madhya Pradesh,12286,0,271.7,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Maharashtra,27399,0,593.5,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Manipur,172,0,2.35,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Meghalaya,305,17,4.72,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Mizoram,116,0,1.73,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Nagaland,146,0,2.4,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Odisha,6529,0,125.56,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Puducherry,493,0,10.95,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Punjab,8622,0,187.39,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Railways_ER ISTS,8,0,0.18,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Railways_NR ISTS,179,0,3.83,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Rajasthan,15171,0,307.82,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Sikkim,96,0,1.41,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Tamil Nadu,18222,0,391.25,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Telangana,9821,0,204.08,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Tripura,287,0,4.77,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Uttar Pradesh,24302,220,486.7,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,Uttarakhand,2226,0,47.9,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-19,West Bengal,9454,0,176.98,copy,2023-05-20T12:00+05:30,grid-sentinel copy
+2023-05-20,AMNSIL,829,0,17.7,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Andhra Pradesh,12113,0,235.84,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Arunachal Pradesh,138,0,2.28,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Assam,1740,0,31.81,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,BALCO,520,0,12.4,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Bihar,6514,0,131.97,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Chandigarh,284,0,5.79,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Chhattisgarh,4724,0,104.2,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,DNHDDPDCL,1230,0,28.8,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,DVC,3529,0,78.38,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Delhi,5391,0,110.89,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Goa,747,0,16.5,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Gujarat,21022,0,447.8,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Haryana,9556,0,193.38,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Himachal Pradesh,1579,0,31.7,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Jammu & Kashmir and Ladakh,2760,0,55.96,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Jharkhand,1825,115,36.57,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Karnataka,15092,0,287.47,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Kerala,4713,0,96.92,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Madhya Pradesh,12075,0,271.2,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Maharashtra,27254,0,596,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Manipur,177,0,2.24,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Meghalaya,314,43,4.8,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Mizoram,113,0,1.73,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Nagaland,158,0,2.43,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Odisha,6196,0,121.5,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Puducherry,498,0,11.1,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Punjab,9186,0,197.25,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Railways_ER ISTS,8,0,0.05,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Railways_NR ISTS,171,0,3.76,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Rajasthan,15459,0,317.98,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Sikkim,86,0,1.32,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Tamil Nadu,17949,0,387.65,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Telangana,9441,0,195.51,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Tripura,300,0,5.16,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Uttar Pradesh,24774,0,501.27,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,Uttarakhand,2298,0,48.65,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-20,West Bengal,9712,0,191.41,copy,2023-05-21T12:00+05:30,grid-sentinel copy
+2023-05-21,AMNSIL,768,0,17.3,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Andhra Pradesh,11303,0,225.74,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Arunachal Pradesh,148,0,2.44,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Assam,1506,0,27.2,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,BALCO,519,0,12.4,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Bihar,6372,0,131.7,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Chandigarh,283,0,5.51,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Chhattisgarh,4703,0,105.3,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,DNHDDPDCL,1220,0,28,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,DVC,3402,0,73.23,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Delhi,5948,0,110.21,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Goa,719,0,12.5,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Gujarat,19303,0,422.7,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Haryana,9328,19,184.04,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Himachal Pradesh,1387,0,28.66,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Jammu & Kashmir and Ladakh,2744,88,55.81,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Jharkhand,1821,0,36.59,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Karnataka,12877,0,243.27,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Kerala,4123,0,86.91,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Madhya Pradesh,11753,0,255.9,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Maharashtra,26942,508,579.3,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Manipur,173,0,2.31,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Meghalaya,264,16,4.5,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Mizoram,104,0,1.79,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Nagaland,140,0,2.51,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Odisha,6940,0,119.37,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Puducherry,464,0,10.54,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Punjab,10336,0,211.99,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Railways_ER ISTS,8,0,0.07,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Railways_NR ISTS,174,0,3.81,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Rajasthan,14779,0,314.95,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Sikkim,70,0,1.05,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Tamil Nadu,16147,0,350.1,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Telangana,8670,0,181.2,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Tripura,257,0,4.91,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Uttar Pradesh,24821,0,501.66,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,Uttarakhand,2126,0,46.05,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-21,West Bengal,9768,0,200.4,copy,2023-05-22T12:00+05:30,grid-sentinel copy
+2023-05-22,AMNSIL,769,0,17,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Andhra Pradesh,11591,0,233.04,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Arunachal Pradesh,155,0,2.59,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Assam,1830,0,30.9,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,BALCO,518,0,12.4,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Bihar,6657,0,130.27,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Chandigarh,330,0,6.5,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Chhattisgarh,4666,0,106.6,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,DNHDDPDCL,1251,0,28.6,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,DVC,3569,0,76.01,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Delhi,6427,0,129.88,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Goa,749,0,15,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Gujarat,21293,0,446.3,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Haryana,9459,928,203.44,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Himachal Pradesh,1516,0,30.83,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Jammu & Kashmir and Ladakh,2828,0,56.73,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Jharkhand,1771,0,32.66,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Karnataka,12774,0,236.46,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Kerala,4150,0,88.62,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Madhya Pradesh,11856,0,256.4,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Maharashtra,27426,0,590,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Manipur,169,0,2.26,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Meghalaya,289,61,4.5,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Mizoram,117,0,1.79,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Nagaland,141,0,2.48,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Odisha,6762,0,118.16,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Puducherry,492,0,10.82,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Punjab,10359,0,214.39,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Railways_ER ISTS,9,0,0.17,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Railways_NR ISTS,181,0,3.89,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Rajasthan,15627,0,327.31,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Sikkim,104,0,1.53,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Tamil Nadu,17228,0,360.68,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Telangana,8995,0,179.12,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Tripura,327,0,4.94,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Uttar Pradesh,25910,0,521.65,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,Uttarakhand,2385,0,49.8,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-22,West Bengal,10533,0,201.28,copy,2023-05-23T12:00+05:30,grid-sentinel copy
+2023-05-23,AMNSIL,791,0,17.3,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Andhra Pradesh,11436,0,233.26,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Arunachal Pradesh,159,0,2.56,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Assam,1631,0,34,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,BALCO,518,0,12.4,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Bihar,6486,0,106.81,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Chandigarh,359,0,6.89,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Chhattisgarh,4833,0,109,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,DNHDDPDCL,1247,0,29.1,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,DVC,3428,0,74.85,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Delhi,6785,0,134.95,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Goa,728,0,14.8,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Gujarat,21207,0,453.7,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Haryana,9975,0,205.38,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Himachal Pradesh,1556,0,31.43,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Jammu & Kashmir and Ladakh,2857,70,56.96,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Jharkhand,1818,0,33.97,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Karnataka,12556,0,246.07,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Kerala,4617,0,91.54,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Madhya Pradesh,12187,0,266.8,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Maharashtra,27607,0,594.7,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Manipur,166,0,2.48,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Meghalaya,274,13,4.6,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Mizoram,110,0,1.9,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Nagaland,150,0,2.52,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Odisha,6313,0,120.12,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Puducherry,474,0,10.71,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Punjab,11987,0,233.36,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Railways_ER ISTS,8,0,0.08,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Railways_NR ISTS,180,0,3.89,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Rajasthan,16355,0,330.85,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Sikkim,97,0,1.49,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Tamil Nadu,17656,0,382.89,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Telangana,9479,0,193.3,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Tripura,269,0,4.32,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Uttar Pradesh,24505,0,507.1,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,Uttarakhand,2415,0,48.01,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-23,West Bengal,10416,0,195.21,copy,2023-05-24T12:00+05:30,grid-sentinel copy
+2023-05-24,AMNSIL,897,0,18.9,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Andhra Pradesh,12026,0,242.98,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Arunachal Pradesh,146,0,2.5,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Assam,1807,0,32.27,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,BALCO,518,0,12.4,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Bihar,6277,4,110.69,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Chandigarh,301,0,6.04,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Chhattisgarh,4837,0,107.7,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,DNHDDPDCL,1234,0,28.8,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,DVC,3621,0,76.68,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Delhi,6142,0,119.05,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Goa,750,0,15.8,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Gujarat,21310,0,451.1,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Haryana,8020,0,175.53,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Himachal Pradesh,1488,0,29.69,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Jammu & Kashmir and Ladakh,2757,80,52.11,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Jharkhand,1789,0,36.02,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Karnataka,12297,0,242.79,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Kerala,4685,0,94.57,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Madhya Pradesh,11945,0,268.3,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Maharashtra,28121,0,600.8,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Manipur,159,0,2.35,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Meghalaya,331,6,4.93,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Mizoram,109,0,1.85,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Nagaland,145,0,2.55,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Odisha,6496,0,126.34,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Puducherry,489,0,10.78,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Punjab,9316,0,180,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Railways_ER ISTS,8,0,0.09,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Railways_NR ISTS,182,0,3.86,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Rajasthan,14910,0,276.99,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Sikkim,94,0,1.38,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Tamil Nadu,17578,0,384.27,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Telangana,9552,0,194.69,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Tripura,251,0,4.01,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Uttar Pradesh,24292,0,453.08,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,Uttarakhand,2037,0,35.23,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-24,West Bengal,9240,0,181.37,copy,2023-05-25T12:00+05:30,grid-sentinel copy
+2023-05-25,AMNSIL,863,0,18.9,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Andhra Pradesh,11783,0,235.81,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Arunachal Pradesh,133,0,2.45,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Assam,2019,0,36.29,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,BALCO,522,0,12.4,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Bihar,5894,245,109.79,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Chandigarh,265,0,5.02,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Chhattisgarh,4894,0,108.9,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,DNHDDPDCL,1223,0,27.5,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,DVC,3560,0,71.12,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Delhi,5569,0,111.5,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Goa,742,0,16,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Gujarat,20666,0,445.9,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Haryana,8197,0,161.64,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Himachal Pradesh,1288,0,24.65,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Jammu & Kashmir and Ladakh,2604,0,51.98,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Jharkhand,1665,0,30.7,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Karnataka,12346,0,245.75,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Kerala,4657,0,93.97,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Madhya Pradesh,12179,0,262.1,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Maharashtra,27073,0,592.7,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Manipur,173,0,2.38,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Meghalaya,324,18,4.97,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Mizoram,113,0,1.77,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Nagaland,164,0,2.56,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Odisha,6092,0,120,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Puducherry,487,0,10.98,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Punjab,7658,0,153.8,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Railways_ER ISTS,9,0,0.11,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Railways_NR ISTS,171,0,3.66,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Rajasthan,11928,0,225.04,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Sikkim,96,0,1.46,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Tamil Nadu,18141,0,385.35,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Telangana,8971,0,193.74,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Tripura,305,0,4.98,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Uttar Pradesh,21602,0,441.55,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,Uttarakhand,1855,0,40.86,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-25,West Bengal,9480,0,189.52,copy,2023-05-26T12:00+05:30,grid-sentinel copy
+2023-05-26,AMNSIL,783,0,17.5,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Andhra Pradesh,11628,0,237.18,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Arunachal Pradesh,157,0,2.58,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Assam,2021,0,30.11,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,BALCO,521,0,12.4,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Bihar,5498,0,103.51,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Chandigarh,241,0,5.02,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Chhattisgarh,4901,0,106.9,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,DNHDDPDCL,1199,0,27.9,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,DVC,3141,0,65.34,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Delhi,4991,0,103.75,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Goa,747,0,17,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Gujarat,20570,0,439.6,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Haryana,8306,0,161.05,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Himachal Pradesh,1515,0,29.31,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Jammu & Kashmir and Ladakh,2715,135,54.66,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Jharkhand,1424,0,27.32,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Karnataka,12777,0,253.69,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Kerala,4447,0,92.72,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Madhya Pradesh,11680,0,239.2,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Maharashtra,26570,0,587.9,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Manipur,170,0,2.21,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Meghalaya,305,36,4.85,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Mizoram,135,0,1.73,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Nagaland,136,0,2.53,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Odisha,6144,0,124.21,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Puducherry,463,0,10.7,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Punjab,7245,0,160.59,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Railways_ER ISTS,9,0,0.1,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Railways_NR ISTS,168,0,3.71,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Rajasthan,10327,0,195.06,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Sikkim,90,0,1.48,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Tamil Nadu,17621,0,375.45,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Telangana,9422,0,195.03,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Tripura,290,0,5.01,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Uttar Pradesh,21210,0,391.73,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,Uttarakhand,2091,0,43.46,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-26,West Bengal,8867,0,161.62,copy,2023-05-27T12:00+05:30,grid-sentinel copy
+2023-05-27,AMNSIL,819,0,17.6,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Andhra Pradesh,12138,0,244.24,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Arunachal Pradesh,144,0,2.52,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Assam,1780,0,31.31,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,BALCO,522,0,12.4,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Bihar,5793,199,101.92,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Chandigarh,232,0,4.78,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Chhattisgarh,4690,0,97.8,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,DNHDDPDCL,1227,0,28.6,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,DVC,3434,0,71.9,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Delhi,5051,0,97.43,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Goa,734,0,15.3,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Gujarat,20212,0,432.4,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Haryana,7643,0,143.04,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Himachal Pradesh,1540,0,30.25,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Jammu & Kashmir and Ladakh,2748,150,55.22,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Jharkhand,1398,0,28.97,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Karnataka,13117,0,259.77,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Kerala,4592,0,92.12,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Madhya Pradesh,11429,0,251.4,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Maharashtra,26772,0,586.9,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Manipur,165,15,2.38,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Meghalaya,322,0,5.26,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Mizoram,105,0,1.82,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Nagaland,142,0,2.37,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Odisha,5905,0,113.58,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Puducherry,490,0,10.79,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Punjab,7322,0,158.7,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Railways_ER ISTS,8,0,0.2,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Railways_NR ISTS,173,0,3.79,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Rajasthan,11217,0,230.66,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Sikkim,87,0,1.75,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Tamil Nadu,17059,0,369.78,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Telangana,9555,0,198.15,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Tripura,247,0,4.51,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Uttar Pradesh,20097,0,371.21,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,Uttarakhand,2068,0,44.32,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-27,West Bengal,8941,0,171.58,copy,2023-05-28T12:00+05:30,grid-sentinel copy
+2023-05-28,AMNSIL,853,0,18.9,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Andhra Pradesh,11997,0,233.81,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Arunachal Pradesh,149,0,2.59,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Assam,1905,0,34.02,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,BALCO,521,0,12.4,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Bihar,5918,0,122.15,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Chandigarh,239,0,4.66,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Chhattisgarh,4515,0,97.9,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,DNHDDPDCL,1218,0,28.2,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,DVC,3369,0,74.31,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Delhi,4780,0,97.98,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Goa,717,0,13.6,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Gujarat,19540,0,409.5,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Haryana,7256,0,146.79,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Himachal Pradesh,1326,0,26.42,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Jammu & Kashmir and Ladakh,2779,0,55.91,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Jharkhand,1715,0,32.54,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Karnataka,12636,0,246.62,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Kerala,4458,0,87.49,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Madhya Pradesh,11150,0,230,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Maharashtra,25977,877,568.1,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Manipur,160,0,2.26,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Meghalaya,308,43,5.15,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Mizoram,102,0,1.76,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Nagaland,145,0,2.46,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Odisha,5721,0,115.99,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Puducherry,474,0,10.4,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Punjab,7159,0,161.17,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Railways_ER ISTS,8,0,0.2,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Railways_NR ISTS,170,0,3.7,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Rajasthan,10633,0,213.81,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Sikkim,82,0,1.67,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Tamil Nadu,15667,0,345.21,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Telangana,9049,0,191.71,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Tripura,296,0,4.77,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Uttar Pradesh,20884,0,399.28,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,Uttarakhand,2010,0,42.37,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-28,West Bengal,8790,0,172.6,copy,2023-05-29T12:00+05:30,grid-sentinel copy
+2023-05-29,AMNSIL,863,0,19.1,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Andhra Pradesh,11997,0,233.93,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Arunachal Pradesh,166,0,2.6,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Assam,2112,270,37.72,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,BALCO,520,0,12.4,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Bihar,5922,797,127.41,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Chandigarh,279,0,5.23,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Chhattisgarh,4750,0,106,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,DNHDDPDCL,1261,0,28.7,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,DVC,3434,0,74.32,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Delhi,4782,0,98.96,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Goa,755,0,16.1,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Gujarat,19253,0,388,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Haryana,7092,0,154.39,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Himachal Pradesh,1484,0,27.95,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Jammu & Kashmir and Ladakh,2624,0,53.63,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Jharkhand,1611,0,33.72,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Karnataka,14085,0,265.55,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Kerala,4472,0,94.37,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Madhya Pradesh,11032,0,213.3,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Maharashtra,27273,0,583.7,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Manipur,170,0,2.35,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Meghalaya,335,60,5.15,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Mizoram,119,0,1.8,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Nagaland,150,0,2.57,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Odisha,5761,0,121.63,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Puducherry,485,40,11.08,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Punjab,7600,0,158.4,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Railways_ER ISTS,7,0,0.09,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Railways_NR ISTS,180,0,3.81,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Rajasthan,9707,0,204.7,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Sikkim,94,0,1.9,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Tamil Nadu,17865,0,374.29,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Telangana,9867,0,201.6,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Tripura,336,0,5.71,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Uttar Pradesh,21252,580,434.2,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,Uttarakhand,2114,0,45.77,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-29,West Bengal,10377,0,204.94,copy,2023-05-30T12:00+05:30,grid-sentinel copy
+2023-05-30,AMNSIL,800,0,17.3,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Andhra Pradesh,10528,0,219.45,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Arunachal Pradesh,165,0,2.82,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Assam,2188,0,42.55,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,BALCO,522,0,12.5,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Bihar,6338,0,131.41,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Chandigarh,238,0,4.75,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Chhattisgarh,4848,0,108.5,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,DNHDDPDCL,1227,0,28.8,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,DVC,3463,0,76.69,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Delhi,4871,0,97.73,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Goa,750,0,15.6,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Gujarat,18941,0,397,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Haryana,7415,0,146.01,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Himachal Pradesh,1407,0,27.79,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Jammu & Kashmir and Ladakh,2792,0,56.22,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Jharkhand,1662,0,37.41,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Karnataka,13020,0,245.32,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Kerala,4515,0,93.38,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Madhya Pradesh,10801,0,237,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Maharashtra,27226,0,594.1,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Manipur,177,0,2.45,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Meghalaya,325,24,5.07,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Mizoram,109,0,1.84,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Nagaland,162,0,2.52,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Odisha,6058,0,123.05,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Puducherry,456,0,10.6,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Punjab,7177,0,152.13,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Railways_ER ISTS,9,0,0.08,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Railways_NR ISTS,174,0,3.89,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Rajasthan,9308,0,205.16,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Sikkim,96,0,1.97,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Tamil Nadu,18141,0,380.34,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Telangana,8624,0,185.64,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Tripura,337,0,6.38,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Uttar Pradesh,22203,0,438.7,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,Uttarakhand,2219,0,46.62,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-30,West Bengal,10741,0,222.95,copy,2023-05-31T12:00+05:30,grid-sentinel copy
+2023-05-31,AMNSIL,841,0,18.3,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Andhra Pradesh,10743,0,222.66,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Arunachal Pradesh,172,0,2.87,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Assam,2287,0,45.24,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,BALCO,520,0,12.4,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Bihar,6334,0,137.71,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Chandigarh,219,0,4.42,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Chhattisgarh,4845,0,109.7,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,DNHDDPDCL,1226,0,25,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,DVC,3242,0,75.67,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Delhi,4462,0,92.42,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Goa,748,0,16.1,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Gujarat,19981,0,422,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Haryana,6628,0,141.94,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Himachal Pradesh,1434,12,27.29,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Jammu & Kashmir and Ladakh,2659,0,53.02,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Jharkhand,1779,0,36.4,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Karnataka,12609,0,243.12,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Kerala,4449,0,92.99,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Madhya Pradesh,11279,0,239.3,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Maharashtra,27694,0,600.3,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Manipur,171,0,2.42,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Meghalaya,341,24,5.2,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Mizoram,109,0,1.85,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Nagaland,157,0,2.63,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Odisha,6199,0,131.46,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Puducherry,483,0,10.02,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Punjab,6567,0,139.45,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Railways_ER ISTS,13,0,0.09,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Railways_NR ISTS,180,0,3.92,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Rajasthan,10113,0,219.68,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Sikkim,98,0,1.99,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Tamil Nadu,18427,0,374.58,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Telangana,9315,0,191.38,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Tripura,342,0,6.55,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Uttar Pradesh,22869,0,457.39,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,Uttarakhand,2076,0,46.47,copy,2023-06-01T12:00+05:30,grid-sentinel copy
+2023-05-31,West Bengal,10902,0,227.12,copy,2023-06-01T12:00+05:30,grid-sentinel copy
