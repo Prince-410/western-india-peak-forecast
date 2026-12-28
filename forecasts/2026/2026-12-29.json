@@ -1,0 +1,187 @@
+{
+  "target_date": "2026-12-29",
+  "status": "rehearsal",
+  "issued_at": "2026-12-28T19:32+05:30",
+  "data_cutoff": "2026-12-28T19:30+05:30",
+  "deadline": "2026-12-29T00:00+05:30",
+  "code": "f1f06b9602c41190ecbde3a1c23a4bd0e4177d1e",
+  "range_holds": "80% of days",
+  "notes": [],
+  "states": {
+    "Gujarat": {
+      "headline": "lightgbm",
+      "mw": 27214,
+      "low": 26526,
+      "high": 27820,
+      "data_through": "2026-12-27",
+      "weather_run": "2026-12-28T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 27103,
+          "low": 23863,
+          "high": 30783
+        },
+        "latest": {
+          "mw": 25348,
+          "low": 23498,
+          "high": 27343
+        },
+        "lightgbm": {
+          "mw": 27214,
+          "low": 26526,
+          "high": 27820
+        },
+        "timesfm": {
+          "mw": 26815,
+          "low": 26010,
+          "high": 27441
+        },
+        "average": {
+          "mw": 27014,
+          "low": 26277,
+          "high": 27622
+        }
+      }
+    },
+    "Maharashtra": {
+      "headline": "lightgbm",
+      "mw": 30278,
+      "low": 29419,
+      "high": 31240,
+      "data_through": "2026-12-27",
+      "weather_run": "2026-12-28T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 30273,
+          "low": 28038,
+          "high": 32686
+        },
+        "latest": {
+          "mw": 28885,
+          "low": 27261,
+          "high": 30606
+        },
+        "lightgbm": {
+          "mw": 30278,
+          "low": 29419,
+          "high": 31240
+        },
+        "timesfm": {
+          "mw": 30389,
+          "low": 29243,
+          "high": 31505
+        },
+        "average": {
+          "mw": 30333,
+          "low": 29487,
+          "high": 31207
+        }
+      }
+    },
+    "Madhya Pradesh": {
+      "headline": "lightgbm",
+      "mw": 20918,
+      "low": 19457,
+      "high": 21486,
+      "data_through": "2026-12-27",
+      "weather_run": "2026-12-28T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 20718,
+          "low": 19008,
+          "high": 22582
+        },
+        "latest": {
+          "mw": 20848,
+          "low": 20156,
+          "high": 21564
+        },
+        "lightgbm": {
+          "mw": 20918,
+          "low": 19457,
+          "high": 21486
+        },
+        "timesfm": {
+          "mw": 20795,
+          "low": 20177,
+          "high": 21180
+        },
+        "average": {
+          "mw": 20857,
+          "low": 19857,
+          "high": 21289
+        }
+      }
+    },
+    "Chhattisgarh": {
+      "headline": "lightgbm",
+      "mw": 5258,
+      "low": 4838,
+      "high": 5497,
+      "data_through": "2026-12-27",
+      "weather_run": "2026-12-28T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 5057,
+          "low": 4463,
+          "high": 5730
+        },
+        "latest": {
+          "mw": 5232,
+          "low": 4915,
+          "high": 5569
+        },
+        "lightgbm": {
+          "mw": 5258,
+          "low": 4838,
+          "high": 5497
+        },
+        "timesfm": {
+          "mw": 5252,
+          "low": 5046,
+          "high": 5437
+        },
+        "average": {
+          "mw": 5255,
+          "low": 4961,
+          "high": 5445
+        }
+      }
+    },
+    "Goa": {
+      "headline": "lightgbm",
+      "mw": 785,
+      "low": 759,
+      "high": 809,
+      "data_through": "2026-12-27",
+      "weather_run": "2026-12-28T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 771,
+          "low": 722,
+          "high": 823
+        },
+        "latest": {
+          "mw": 704,
+          "low": 643,
+          "high": 771
+        },
+        "lightgbm": {
+          "mw": 785,
+          "low": 759,
+          "high": 809
+        },
+        "timesfm": {
+          "mw": 775,
+          "low": 734,
+          "high": 812
+        },
+        "average": {
+          "mw": 780,
+          "low": 746,
+          "high": 812
+        }
+      }
+    }
+  }
+}
