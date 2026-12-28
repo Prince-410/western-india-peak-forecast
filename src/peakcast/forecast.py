@@ -26,7 +26,6 @@ type Numbers = pd.DataFrame  # columns mw, low, high; one row per day and state
 class Recipe:
     """The choices frozen at launch (recipe.json)."""
 
-    version: str
     headline: str
     timesfm: str  # "calendar" or "plain"
 
@@ -158,7 +157,6 @@ def make(
         "issued_at": clock.stamp(clock.now()),
         "data_cutoff": clock.stamp(clock.cutoff(evening)),
         "deadline": clock.stamp(clock.deadline(target.date())),
-        "recipe": recipe.version,
         "code": code_fingerprint(),
         "range_holds": f"{ranges.COVERAGE:.0%} of days",
         "notes": list(dict.fromkeys(notes)),

@@ -1,0 +1,44 @@
+# On 10 January 2027, hours before the first official forecast, tag the code that will make the whole
+# record. Nothing under src/ changes after that until the first 95 days are graded.
+name: freeze
+
+on:
+  schedule:
+    - cron: "0 5,7,9 10 1 *" # 10:30, 12:30 and 14:30 in India; the first one that runs does it
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Name of the tag (v1.0 is reserved for the live run)
+        default: v0.9
+
+permissions:
+  contents: write
+
+concurrency:
+  group: freeze
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TAG: ${{ inputs.tag || 'v1.0' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Tag the code, once
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "$TAG already exists and cannot be changed."
+            exit 0
+          fi
+          title="$TAG: rehearsal"
+          notes="The code during the rehearsals."
+          if [ "$TAG" = v1.0 ]; then
+            title="v1.0: frozen for the live run"
+            notes="This code makes every official forecast, starting with the one for 11 January 2027."
+          fi
+          gh release create "$TAG" --target "$(git rev-parse HEAD)" --title "$title" \
+            --notes "$notes Each forecast file carries its fingerprint: $(git rev-parse HEAD:src)"
