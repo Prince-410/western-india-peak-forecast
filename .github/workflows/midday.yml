@@ -1,33 +1,48 @@
 # Bring in yesterday's official report and today's weather forecast, grade, update the page.
+# Tries every hour until both are here.
 name: midday
 
 on:
   schedule:
-    - cron: "37 8 * * *" # 14:07 in India
-    - cron: "37 11 * * *" # 17:07, for late reports
+    - cron: "7 4-16 * * *" # every hour from 09:37 to 21:37 in India
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: write # to raise an alarm
   pages: write
   id-token: write
 
 concurrency:
-  group: public-record
+  group: midday
   cancel-in-progress: false
 
-env:
-  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RELAY_URL: ${{ secrets.RELAY_URL }}
-  RELAY_KEY: ${{ secrets.RELAY_KEY }}
-
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.due.outputs.due }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Is anything missing?
+        id: due
+        run: bash .github/scripts/anything_due.sh
+
   update:
+    needs: check
+    if: needs.check.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.page.outputs.page_url }}
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      RELAY_URL: ${{ secrets.RELAY_URL }}
+      RELAY_KEY: ${{ secrets.RELAY_KEY }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -48,7 +63,8 @@ jobs:
         id: page
         uses: actions/deploy-pages@v5
       - name: Raise the alarm
-        if: steps.job.outputs.alarm == 'true'
-        run: |
-          echo "Everything that could be saved was saved. See the summary for what went wrong."
-          exit 1
+        if: ${{ failure() || steps.job.outputs.alarm != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ALARM: ${{ steps.job.outputs.alarm || 'The run stopped with an error.' }}
+        run: bash .github/scripts/raise_alarm.sh

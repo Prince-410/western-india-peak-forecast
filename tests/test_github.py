@@ -82,3 +82,23 @@ def test_it_says_so_when_nothing_works(script) -> None:
     script(*[requests.ConnectionError("network down")] * 5)
     with pytest.raises(github.GitHubError, match="after 5 attempts"):
         github.commit({"a.txt": b""}, "message")
+
+
+@pytest.mark.parametrize(
+    ("status", "title", "counts"),
+    [
+        ("waiting", "held overnight", True),
+        ("in_progress", "evening", True),
+        ("completed", "evening", False),
+        ("in_progress", "dry run", False),
+    ],
+)
+def test_which_runs_count_as_in_line(script, status: str, title: str, counts: bool) -> None:
+    script(answer(200, {"workflow_runs": [{"status": status, "display_title": title}]}))
+    assert github.in_line("evening.yml") is counts
+
+
+def test_a_run_that_cannot_be_started_is_an_error(script) -> None:
+    script(answer(403, {}))
+    with pytest.raises(github.GitHubError, match="403"):
+        github.start("evening.yml", dry_run="false")

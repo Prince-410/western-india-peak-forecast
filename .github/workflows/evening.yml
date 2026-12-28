@@ -1,43 +1,69 @@
 # Forecast tomorrow, save it to GitHub, and only then update the web page.
-# Four tries before midnight, because GitHub sometimes skips or delays a scheduled run. A run that
-# finds the forecast already public leaves it alone.
+#
+# GitHub's timer can be hours late or skip a run, and a forecast saved after midnight does not count.
+# So runs start early, wait for the 19:30 cut-off, and are started in three ways: by the run of the
+# evening before, by GitHub's timer every hour, and by a laptop if neither has worked. The first one
+# makes the forecast. The others find it already public and leave it alone.
 name: evening
+run-name: ${{ inputs.overnight && 'held overnight' || inputs.dry_run && 'dry run' || 'evening' }}
 
 on:
   schedule:
-    - cron: "7 14 * * *" # 19:37 in India
-    - cron: "7 15 * * *"
-    - cron: "7 16 * * *"
-    - cron: "7 17 * * *" # 22:37
+    - cron: "37 0-17 * * *" # every hour from 06:07 to 23:07 in India
   workflow_dispatch:
     inputs:
       dry_run:
         description: Do everything except saving
         type: boolean
         default: true
+      overnight:
+        description: Hold the run for 23 hours first (used by the evening run to start its successor)
+        type: boolean
+        default: false
 
 permissions:
+  actions: write # to put tomorrow evening's run in line
   contents: write
+  issues: write # to raise an alarm
   pages: write
   id-token: write
 
-concurrency:
-  group: public-record
-  cancel-in-progress: false
-
 env:
-  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RELAY_URL: ${{ secrets.RELAY_URL }}
-  RELAY_KEY: ${{ secrets.RELAY_KEY }}
-  HF_HUB_DISABLE_TELEMETRY: "1"
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 jobs:
+  turn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    environment: ${{ inputs.overnight && 'overnight' || '' }} # its wait timer is 23 hours
+    outputs:
+      go: ${{ steps.turn.outputs.go }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Is it this run's turn? If so, wait for the cut-off
+        id: turn
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: bash .github/scripts/take_turn.sh
+
   publish:
+    needs: turn
+    if: needs.turn.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    concurrency:
+      group: publish # one at a time, so that the second one finds the forecast of the first
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.page.outputs.page_url }}
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      RELAY_URL: ${{ secrets.RELAY_URL }}
+      RELAY_KEY: ${{ secrets.RELAY_KEY }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
     steps:
       - uses: actions/checkout@v7
         with:
@@ -74,9 +100,7 @@ jobs:
         # The freeze job does this in the morning. This is in case GitHub's timer skipped it.
         if: ${{ steps.check.outputs.official == 'true' && !inputs.dry_run }}
         continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: bash scripts/freeze.sh v1.0
+        run: bash .github/scripts/freeze.sh v1.0
       - name: Forecast, save, then build the page
         id: job
         run: peakcast evening ${{ inputs.dry_run && '--dry-run' || '' }}
@@ -89,7 +113,21 @@ jobs:
         id: page
         uses: actions/deploy-pages@v5
       - name: Raise the alarm
-        if: steps.job.outputs.alarm == 'true'
-        run: |
-          echo "Everything that could be saved was saved. See the summary for what went wrong."
-          exit 1
+        if: ${{ !inputs.dry_run && (failure() || steps.job.outputs.alarm != '') }}
+        env:
+          ALARM: ${{ steps.job.outputs.alarm || 'The run stopped with an error.' }}
+        run: bash .github/scripts/raise_alarm.sh
+
+  next:
+    needs: [turn, publish]
+    if: ${{ always() && needs.turn.outputs.go == 'true' && !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: next-evening
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Put a run in line for tomorrow evening
+        run: bash .github/scripts/next_evening.sh

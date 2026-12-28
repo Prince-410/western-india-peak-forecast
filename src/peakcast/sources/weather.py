@@ -98,9 +98,7 @@ def request_run(
     }
     for attempt in range(5):
         try:
-            response = requests.get(
-                URL, params=params, timeout=60, headers={"User-Agent": "peakcast"}
-            )
+            response = requests.get(URL, params=params, timeout=60)
         except requests.RequestException as err:
             problem = f"{type(err).__name__}"
         else:

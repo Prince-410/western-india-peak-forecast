@@ -1,7 +1,7 @@
-"""The daily jobs: midday, evening, and the laptop's backup.
+"""The daily jobs: midday, evening, and the laptop's two backups.
 
-Each returns what it did and any alarms. An alarm makes the GitHub job fail at the very end, after
-everything that could be saved has been saved, so that GitHub emails the owner.
+Midday and evening return what they did and any alarms. The workflow raises those at the very end,
+after everything that could be saved has been saved.
 """
 
 from __future__ import annotations
@@ -16,6 +16,8 @@ from peakcast import clock, config, db, fetch, forecast, github, grade, publish,
 from peakcast.sources import grid_india, mirror
 
 REPORT_IS_LATE = time(17, 0)  # nine reports in ten are out by noon
+EVENING_RUNS_FROM = time(14, 0)  # a run started earlier stops at once
+EVENING_RUNS_DONE = time(19, 45)  # by now a run that waited for the cut-off has published
 
 
 @dataclass
@@ -102,9 +104,8 @@ def midday() -> Outcome:
     return out
 
 
-def laptop() -> Outcome:
+def send_report() -> list[str]:
     """Backup from a computer in India: send yesterday's report if the relay could not."""
-    out = Outcome()
     today = clock.now().date()
     yesterday = today - clock.DAY
     months = sorted({f"{today - timedelta(days=n):%Y-%m}" for n in (0, 7, 28, 35)})
@@ -115,17 +116,28 @@ def laptop() -> Outcome:
                 (data / name).parent.mkdir(parents=True, exist_ok=True)
                 (data / name).write_bytes(content)
         if _has_report(yesterday, data):
-            out.said.append(f"GitHub already has the report for {yesterday}.")
-            return out
+            return [f"GitHub already has the report for {yesterday}."]
         changed, notes = fetch.reports(today, grid_india.DirectClient(), data)
-        out.said += notes
-        if changed:
-            files = publish.as_files(changed, Path(folder))
-            done = github.commit(files, f"Official figures sent from a laptop, {today}")
-            out.said.append(f"Saved {len(changed)} files: {done.url}")
-        else:
-            out.said.append(f"The report for {yesterday} is not out yet.")
-    return out
+        if not changed:
+            return [*notes, f"The report for {yesterday} is not out yet."]
+        files = publish.as_files(changed, Path(folder))
+        done = github.commit(files, f"Official figures sent from a laptop, {today}")
+    github.start("midday.yml")  # grades the new figures and updates the page
+    return [*notes, f"Saved {len(changed)} files: {done.url}"]
+
+
+def start_evening() -> list[str]:
+    """Backup for GitHub's timer: start tonight's run on GitHub if nothing else has."""
+    now = clock.now()
+    target = now.date() + clock.DAY
+    if now.time() < EVENING_RUNS_FROM:
+        return []
+    if github.exists(forecast.file_for(target)):
+        return [f"The forecast for {target} is public."]
+    if now.time() < EVENING_RUNS_DONE and github.in_line("evening.yml"):
+        return [f"A run for {target} is waiting on GitHub."]
+    github.start("evening.yml", dry_run="false")
+    return [f"Started the run for {target} on GitHub."]
 
 
 def describe(document: dict[str, object]) -> list[str]:

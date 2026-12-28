@@ -64,11 +64,7 @@ def _moment(text: str) -> datetime:
 def request(
     method: str, path: str, accept: str = "application/vnd.github+json", **kwargs: Any
 ) -> requests.Response:
-    headers = {
-        "Authorization": f"Bearer {_token()}",
-        "Accept": accept,
-        "User-Agent": "peakcast",
-    }
+    headers = {"Authorization": f"Bearer {_token()}", "Accept": accept}
     return requests.request(method, API + path, headers=headers, timeout=60, **kwargs)
 
 
@@ -116,6 +112,28 @@ def first_commit(path: str) -> Commit | None:
         _moment(first["commit"]["committer"]["date"]),
         bool(first["commit"]["verification"]["verified"]),
     )
+
+
+def start(workflow: str, **inputs: str) -> None:
+    """Start a run of a workflow on GitHub's machines."""
+    answer = request(
+        "POST",
+        f"/repos/{config.REPO}/actions/workflows/{workflow}/dispatches",
+        json={"ref": config.BRANCH, "inputs": inputs},
+    )
+    if not answer.ok:
+        raise GitHubError(f"cannot start {workflow}: HTTP {answer.status_code}")
+
+
+def in_line(workflow: str) -> bool:
+    """Is a run of this workflow waiting or at work? Dry runs do not count."""
+    answer = request(
+        "GET", f"/repos/{config.REPO}/actions/workflows/{workflow}/runs", params={"per_page": "50"}
+    )
+    if not answer.ok:
+        raise GitHubError(f"cannot list the runs of {workflow}: HTTP {answer.status_code}")
+    runs = answer.json()["workflow_runs"]
+    return any(r["status"] != "completed" and r["display_title"] != "dry run" for r in runs)
 
 
 def commit(files: Mapping[str, bytes], message: str, attempts: int = 5) -> Commit:

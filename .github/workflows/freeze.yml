@@ -29,4 +29,4 @@ jobs:
         with:
           ref: main
       - name: Tag the code, once
-        run: bash scripts/freeze.sh "$TAG"
+        run: bash .github/scripts/freeze.sh "$TAG"

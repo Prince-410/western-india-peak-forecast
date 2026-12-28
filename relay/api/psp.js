@@ -39,7 +39,7 @@ export default async function handler(req, res) {
   const problem = checkRequest(req.query);
   if (problem) return res.status(400).json({ error: problem });
 
-  const headers = { "User-Agent": "Mozilla/5.0 (compatible; peakcast-relay)" };
+  const headers = { "User-Agent": "Mozilla/5.0 (compatible)" };
   const signal = AbortSignal.timeout(25_000);
   try {
     const upstream =

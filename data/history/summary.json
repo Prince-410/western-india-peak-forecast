@@ -1,0 +1,56 @@
+{
+  "first": "2026-04-01",
+  "last": "2026-12-26",
+  "days": 270,
+  "headline": "lightgbm",
+  "lines": [
+    {
+      "state": "Gujarat",
+      "ours": 3.1,
+      "last_week": 8.459,
+      "latest": 5.142,
+      "inside": 225,
+      "days": 270
+    },
+    {
+      "state": "Maharashtra",
+      "ours": 2.353,
+      "last_week": 4.866,
+      "latest": 3.986,
+      "inside": 226,
+      "days": 270
+    },
+    {
+      "state": "Madhya Pradesh",
+      "ours": 2.457,
+      "last_week": 5.467,
+      "latest": 3.212,
+      "inside": 231,
+      "days": 270
+    },
+    {
+      "state": "Chhattisgarh",
+      "ours": 3.464,
+      "last_week": 7.648,
+      "latest": 4.883,
+      "inside": 218,
+      "days": 270
+    },
+    {
+      "state": "Goa",
+      "ours": 2.768,
+      "last_week": 4.359,
+      "latest": 4.425,
+      "inside": 212,
+      "days": 270
+    },
+    {
+      "state": "All five",
+      "ours": 2.828,
+      "last_week": 6.16,
+      "latest": 4.33,
+      "inside": 1112,
+      "days": 1350
+    }
+  ]
+}

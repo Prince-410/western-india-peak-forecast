@@ -148,6 +148,30 @@ def test_midday_raises_the_alarm_only_for_real_problems(live, at, monkeypatch) -
     assert jobs.midday().alarms == ["The official report for 2027-01-11 is still missing"]
 
 
+@pytest.mark.parametrize(
+    ("now", "waiting", "starts"),
+    [
+        ("2027-01-11 09:00", False, False),  # catching up on a check it missed last night
+        ("2027-01-11 15:00", True, False),
+        ("2027-01-11 15:00", False, True),
+        ("2027-01-11 20:15", True, True),  # past the cut-off and still nothing: do not trust it
+    ],
+)
+def test_the_laptop_starts_the_evening_run_if_nothing_else_has(
+    live, at, now, waiting, starts
+) -> None:
+    at(now)
+    live.waiting = waiting
+    jobs.start_evening()
+    assert live.started == ([("evening.yml", {"dry_run": "false"})] if starts else [])
+
+
+def test_the_laptop_leaves_a_public_forecast_alone(live, at) -> None:
+    jobs.evening()
+    at("2027-01-11 20:15")
+    assert "is public" in jobs.start_evening()[0] and not live.started
+
+
 def test_grading(project) -> None:
     path = config.ROOT / forecast.file_for(TARGET)
     path.parent.mkdir(parents=True)

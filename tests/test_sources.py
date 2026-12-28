@@ -175,13 +175,13 @@ def test_the_laptop_only_helps_when_github_has_no_report(
 ) -> None:
     at("2026-10-16 15:00")
     monkeypatch.setattr(grid_india, "DirectClient", Client)
-    first = jobs.laptop()
+    assert "Saved 2 files" in jobs.send_report()[0]
     assert [m for m, _ in fake_github.commits] == [
         "Official figures sent from a laptop, 2026-10-16"
     ]
     assert set(fake_github.files) == {"data/peaks/2026-10.csv", "data/reports/2026-10.csv"}
-    assert "Saved 2 files" in first.said[0]
-    assert "already has the report" in jobs.laptop().said[0]
+    assert fake_github.started == [("midday.yml", {})]  # so that the new figures get graded
+    assert "already has the report" in jobs.send_report()[0]
     assert len(fake_github.commits) == 1
 
 

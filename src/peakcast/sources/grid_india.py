@@ -23,7 +23,7 @@ from peakcast import clock, config
 
 LIST_URL = "https://webapi.grid-india.in/api/v1/file"
 FILE_URL = "https://webcdn.grid-india.in/"
-USER_AGENT = "Mozilla/5.0 (compatible; peakcast)"
+USER_AGENT = "Mozilla/5.0 (compatible)"
 
 # Grid-India's short labels for places that have a longer everyday name.
 FULL_NAMES = {

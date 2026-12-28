@@ -42,6 +42,14 @@ class FakeGitHub:
     def __init__(self) -> None:
         self.files: dict[str, bytes] = {}
         self.commits: list[tuple[str, dict[str, bytes]]] = []
+        self.started: list[tuple[str, dict[str, str]]] = []
+        self.waiting = False
+
+    def start(self, workflow: str, **inputs: str) -> None:
+        self.started.append((workflow, inputs))
+
+    def in_line(self, workflow: str) -> bool:
+        return self.waiting
 
     def commit(self, files: dict[str, bytes], message: str) -> github.Commit:
         self.commits.append((message, dict(files)))
@@ -64,7 +72,7 @@ class FakeGitHub:
 @pytest.fixture
 def fake_github(monkeypatch: pytest.MonkeyPatch) -> FakeGitHub:
     fake = FakeGitHub()
-    for name in ("commit", "read", "exists", "first_commit"):
+    for name in ("commit", "read", "exists", "first_commit", "start", "in_line"):
         monkeypatch.setattr(github, name, getattr(fake, name))
     return fake
 

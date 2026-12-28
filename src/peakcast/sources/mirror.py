@@ -23,7 +23,7 @@ SOURCE = "grid-sentinel copy"
 
 
 def fetch(ref: str = "main") -> list[dict[str, str]]:
-    response = requests.get(URL.format(ref=ref), timeout=60, headers={"User-Agent": "peakcast"})
+    response = requests.get(URL.format(ref=ref), timeout=60)
     response.raise_for_status()
     return list(csv.DictReader(io.StringIO(response.text)))
 

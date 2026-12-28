@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+import uuid
 from datetime import date
 from pathlib import Path
 
@@ -16,26 +17,30 @@ from peakcast.models import METHODS
 
 
 def _report(outcome: jobs.Outcome) -> int:
-    """Print what happened, also on GitHub's job page. Alarms make the job fail."""
-    lines = [*outcome.said, *(f"ALARM: {a}" for a in outcome.alarms)]
+    """Print what happened, also on GitHub's job page, and hand any alarms to the workflow."""
+    alarms = [" ".join(a.split()) for a in outcome.alarms]
+    lines = [*outcome.said, *(f"ALARM: {a}" for a in alarms)]
     print("\n".join(lines))
     if page := os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(page, "a", encoding="utf-8") as f:
             f.write("\n".join(f"- {line}" for line in lines) + "\n")
-    if outcome.alarms and (flag := os.environ.get("GITHUB_OUTPUT")):
-        with open(flag, "a", encoding="utf-8") as f:
-            f.write("alarm=true\n")
+    if alarms and (output := os.environ.get("GITHUB_OUTPUT")):
+        mark = uuid.uuid4().hex  # an unguessable end mark, because alarms can quote a website
+        with open(output, "a", encoding="utf-8") as f:
+            f.write("\n".join([f"alarm<<{mark}", *alarms, mark]) + "\n")
         return 0  # the workflow raises the alarm in its last step, after the page is updated
-    return 1 if outcome.alarms else 0
+    return 1 if alarms else 0
 
 
 def _laptop() -> int:
     """Runs unseen from the Windows task scheduler, so it keeps a log."""
-    try:
-        said = jobs.laptop().said
-        failed = 0
-    except Exception as err:
-        said, failed = [f"failed: {type(err).__name__}: {err}"], 1
+    said, failed = [], 0
+    for step in (jobs.send_report, jobs.start_evening):  # one failing must not stop the other
+        try:
+            said += step()
+        except Exception as err:
+            said.append(f"{step.__name__} failed: {type(err).__name__}: {err}")
+            failed = 1
     log = config.BUILD / "laptop.log"
     log.parent.mkdir(exist_ok=True)
     with log.open("a", encoding="utf-8") as f:
@@ -89,7 +94,7 @@ def main() -> int:
     commands.add_parser("midday", help="daily job: official figures, grading, page")
     evening = commands.add_parser("evening", help="daily job: publish tomorrow's forecast")
     evening.add_argument("--dry-run", action="store_true", help="do everything except saving")
-    commands.add_parser("laptop", help="backup: send the report if GitHub is missing it")
+    commands.add_parser("laptop", help="backup: send the report, start the evening run")
     args = parser.parse_args()
 
     if args.command == "fetch":
