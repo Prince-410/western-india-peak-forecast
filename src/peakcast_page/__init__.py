@@ -15,7 +15,7 @@ from typing import Any
 import pandas as pd
 from jinja2 import Environment, PackageLoader, StrictUndefined
 
-from peakcast import backtest, clock, config, db, grade, publish, store
+from peakcast import backtest, clock, config, db, forecast, grade, publish, store
 from peakcast.models import METHODS
 
 OUT = config.ROOT / "_site"
@@ -115,6 +115,7 @@ def context(connection: sqlite3.Connection) -> dict[str, Any]:
         "charts": _charts(connection, index, max(last, now.date())),
         "states": config.STATES,
         "methods": METHODS,
+        "headline": METHODS[forecast.Recipe.load().headline],
         "repo": f"https://github.com/{config.REPO}",
     }
 

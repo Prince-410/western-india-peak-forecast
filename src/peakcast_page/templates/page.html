@@ -78,7 +78,7 @@ The official record starts with the forecast for {{ first_official | day }}.</p>
       <td class="ours">{{ "%.1f" | format(line.ours) }}%</td>
       <td>{{ "%.1f" | format(line.last_week) }}%</td>
       <td>{{ "%.1f" | format(line.latest) }}%</td>
-      <td>{{ line.inside | int }} of {{ line.days | int }}</td>
+      <td>{{ "{:,} of {:,}".format(line.inside | int, line.days | int) }}</td>
     </tr>
   {% endfor %}
   </tbody>
@@ -181,8 +181,8 @@ The official record starts with the forecast for {{ first_official | day }}.</p>
     <li><strong>By 19:30</strong> the job has yesterday's official peaks, today's weather forecast and
     the holiday calendar. Nothing that arrives later is used.</li>
     <li><strong>In the evening</strong> it forecasts tomorrow in five ways, from “same day last week” to
-    Google's TimesFM 2.5, and saves all of them. The one shown here was chosen before launch
-    and does not change.</li>
+    Google's TimesFM 2.5, and saves all of them. The one shown here, {{ headline }}, had the
+    smallest misses in a replay of past evenings. It was chosen before launch and does not change.</li>
     <li><strong>After midnight</strong> nothing can be added. A day without a forecast stays a missed day.</li>
     <li><strong>The day after the forecast day</strong>, Grid-India publishes the official figure and the
     forecast is graded.</li>
