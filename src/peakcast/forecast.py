@@ -121,7 +121,10 @@ def make(
         mine = truth.xs(state, level="place")
         methods: dict[str, dict[str, int]] = {}
         for method in METHODS:
-            if method not in raw or method not in past:
+            if method not in raw:
+                continue
+            if method not in past:
+                notes.append(f"{METHODS[method]} has no past forecasts to set a range from")
                 continue
             before = past[method].xs(state, level="place").join(mine, how="inner").sort_index()
             mw, low, high = (float(raw[method].at[(target, state), part]) for part in PARTS)
