@@ -41,6 +41,14 @@ def _update_record(just_saved: dict[date, github.Commit] | None = None) -> list[
     return changed
 
 
+def _missed(today: date) -> list[str]:
+    """An alarm if last evening went by without a forecast. It is quiet until the first one."""
+    first = min((f.stem for f in config.FORECASTS.glob("*/*.json")), default="9999")
+    if first <= today.isoformat() and grade.missed_days(today, first=today):
+        return [f"No forecast for {today} was published in time"]
+    return []
+
+
 def evening(dry_run: bool = False) -> Outcome:
     """Forecast tomorrow, save it to GitHub, and only then update the web page."""
     out = Outcome()
@@ -73,6 +81,7 @@ def evening(dry_run: bool = False) -> Outcome:
             out.alarms.append(f"GitHub did not sign the forecast for {target}")
     if changed := _update_record(saved):
         github.commit(publish.as_files(changed), f"Index and scores, {today}")
+    out.alarms += _missed(today)
     peakcast_page.build(db.build())  # last, so that a fault in the page cannot hold up the record
     return out
 
@@ -96,9 +105,7 @@ def midday() -> Outcome:
         out.said.append(f"The official report for {yesterday} is in.")
     elif now.time() >= REPORT_IS_LATE:
         out.alarms.append(f"The official report for {yesterday} is still missing")
-    begun = any(config.FORECASTS.glob("*/*.json"))
-    if begun and grade.missed_days(today, first=today):
-        out.alarms.append(f"No forecast for {today} was published in time")
+    out.alarms += _missed(today)
     if altered := publish.altered_forecasts():
         out.alarms.append(f"Published forecasts were changed: {', '.join(altered)}")
     return out

@@ -1,11 +1,19 @@
 # Bring in yesterday's official report and today's weather forecast, grade, update the page.
-# Tries every hour until both are here.
+#
+# The evening run before it puts one run in line, which GitHub holds until about 13:30. GitHub's timer
+# also tries every hour, but it can be hours late. Runs stop at once when nothing is missing.
 name: midday
+run-name: ${{ inputs.overnight && 'held overnight' || 'midday' }}
 
 on:
   schedule:
     - cron: "7 4-16 * * *" # every hour from 09:37 to 21:37 in India
   workflow_dispatch:
+    inputs:
+      overnight:
+        description: Hold the run for 18 hours first (used by the evening run before it)
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -13,14 +21,11 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: midday
-  cancel-in-progress: false
-
 jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    environment: ${{ inputs.overnight && 'until-midday' || '' }} # its wait timer is 18 hours
     outputs:
       due: ${{ steps.due.outputs.due }}
     steps:
@@ -29,6 +34,8 @@ jobs:
           ref: main
       - name: Is anything missing?
         id: due
+        env:
+          HELD: ${{ inputs.overnight }}
         run: bash .github/scripts/anything_due.sh
 
   update:
@@ -36,6 +43,9 @@ jobs:
     if: needs.check.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    concurrency:
+      group: midday
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.page.outputs.page_url }}

@@ -17,12 +17,12 @@ on:
         type: boolean
         default: true
       overnight:
-        description: Hold the run for 23 hours first (used by the evening run to start its successor)
+        description: Hold the run for 23 hours first (used by the evening run before it)
         type: boolean
         default: false
 
 permissions:
-  actions: write # to put tomorrow evening's run in line
+  actions: write # to put tomorrow's runs in line
   contents: write
   issues: write # to raise an alarm
   pages: write
@@ -124,10 +124,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     concurrency:
-      group: next-evening
+      group: line-up
     steps:
       - uses: actions/checkout@v7
         with:
           ref: main
-      - name: Put a run in line for tomorrow evening
-        run: bash .github/scripts/next_evening.sh
+      - name: Put tomorrow's runs in line
+        run: bash .github/scripts/line_up.sh

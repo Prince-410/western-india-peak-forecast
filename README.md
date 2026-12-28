@@ -38,13 +38,13 @@ All times are Indian Standard Time.
 
 | Time | What happens |
 |---|---|
-| Late morning | Yesterday's official report comes in, and the forecast made for that day is graded |
+| About 13:30 | Yesterday's official report comes in, and the forecast made for that day is graded |
 | 19:30 | Cut-off: nothing that arrives later is used |
 | 19:31 | Tomorrow is forecast in five ways, from "same day last week" to LightGBM and Google's TimesFM 2.5. All five are saved to GitHub, then the web page is updated. |
 | Midnight | The window closes. A day without a forecast stays a missed day. |
 
-GitHub's timer can start jobs hours late. So each evening's run puts the next one in line, and the
-timer and a laptop only step in if that fails.
+GitHub's timer can start jobs hours late. So each evening's run puts the next day's two runs in line,
+and the timer and a laptop only step in if that fails.
 
 ## Check it yourself
 

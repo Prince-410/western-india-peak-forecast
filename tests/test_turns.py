@@ -116,11 +116,12 @@ def test_a_dry_run_never_waits(run) -> None:
     assert answer == "go=true" and "slept" not in said
 
 
-def test_exactly_one_run_is_put_in_line_for_tomorrow(run) -> None:
-    own = a_run(500, title="held overnight")  # a held run starts its own successor
-    _, _, asked = run("next_evening.sh", "19:35", runs=[own, a_run(400), a_run(300, "completed")])
+def test_one_midday_and_one_evening_run_are_put_in_line_for_tomorrow(run) -> None:
+    own = a_run(500, title="held overnight")  # a held run lines up its own successor
+    _, _, asked = run("line_up.sh", "19:35", runs=[own, a_run(400), a_run(300, "completed")])
+    assert "workflow run midday.yml -f overnight=true" in asked
     assert "workflow run evening.yml -f dry_run=false -f overnight=true" in asked
-    _, _, asked = run("next_evening.sh", "20:10", runs=[a_run(501, "waiting", "held overnight")])
+    _, _, asked = run("line_up.sh", "20:10", runs=[a_run(501, "waiting", "held overnight")])
     assert "workflow run" not in asked
 
 
@@ -137,7 +138,9 @@ def test_midday_works_only_while_something_is_missing(run, tmp_path: Path) -> No
     reports = tmp_path / "data" / "reports" / "2027-01.csv"
     reports.write_text(reports.read_text().replace("grid-sentinel copy", "grid-india"))
     assert run("anything_due.sh", "12:07")[1] == "due=false"
-    assert run("anything_due.sh", "12:07", GITHUB_EVENT_NAME="workflow_dispatch")[1] == "due=true"
+    by_hand = {"GITHUB_EVENT_NAME": "workflow_dispatch"}
+    assert run("anything_due.sh", "12:07", **by_hand)[1] == "due=true"
+    assert run("anything_due.sh", "13:33", **by_hand, HELD="true")[1] == "due=false"
     reports.unlink()
     assert run("anything_due.sh", "08:40")[1] == "due=false"  # reports never come this early
     assert run("anything_due.sh", "19:33")[1] == "due=false"  # the evening run is at work

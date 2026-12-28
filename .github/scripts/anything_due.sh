@@ -7,7 +7,7 @@ yesterday=$(date -d yesterday +%F)
 today=$(date +%F)
 now=$(date +%H%M)
 
-if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] && [ "${HELD:-false}" != true ]; then
   due=true why="Started by hand."
 elif [ "$now" -lt 0900 ]; then
   due=false why="Too early for the report on $yesterday."

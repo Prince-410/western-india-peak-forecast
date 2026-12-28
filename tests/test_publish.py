@@ -172,6 +172,14 @@ def test_the_laptop_leaves_a_public_forecast_alone(live, at) -> None:
     assert "is public" in jobs.start_evening()[0] and not live.started
 
 
+def test_the_evening_run_reports_a_missed_day_too(live, at, monkeypatch) -> None:
+    assert not jobs.evening().alarms  # the very first forecast: earlier days were not missed
+    assert not jobs.evening().alarms
+    at("2027-01-13 19:41")
+    monkeypatch.setattr(forecast, "make", lambda *a, **k: (document(date(2027, 1, 14)), []))
+    assert jobs.evening().alarms == ["No forecast for 2027-01-13 was published in time"]
+
+
 def test_grading(project) -> None:
     path = config.ROOT / forecast.file_for(TARGET)
     path.parent.mkdir(parents=True)

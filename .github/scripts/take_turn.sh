@@ -3,7 +3,7 @@
 # and if it is early, waits for the 19:30 cut-off. The answer goes to GITHUB_OUTPUT as go=true/false.
 #
 # Several things start evening runs, so that a late or skipped timer cannot cost a day:
-#   - the run of the evening before (its successor is held for 23 hours, see next_evening.sh)
+#   - the run of the evening before (see line_up.sh)
 #   - GitHub's timer, every hour
 #   - a laptop, if nothing else has (see scripts/laptop-backup.ps1)
 set -euo pipefail
