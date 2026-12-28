@@ -44,7 +44,7 @@ All five are saved every evening.
    of that weekday, times the effect each festival had in earlier years. LightGBM then predicts how
    far the real peak will land from that estimate, from tomorrow's weather, how it differs from the
    past week's, and recent demand. One model covers all five states and is refitted every night, with
-   recent days counting more.
+   recent days counting more. Its settings were fixed before the replay and not tuned on it.
 4. **TimesFM 2.5.** Google's open forecasting model, used without any training on our data. It sees up
    to 1,024 days of past peaks with festival drops taken out, and the expected festival effect is put
    back on its answer. It does not see the weather.
@@ -59,7 +59,8 @@ into its own estimate.
 
 The range is meant to hold the official figure on 8 days out of 10. Each method starts with its own
 rough range. That range is then widened or narrowed, per state, by whatever amount would have made
-it right on 80% of the last 180 graded days.
+it right on 80% of the last 90 graded days. A longer memory of 180 days was worse in the replay: the
+ranges were too narrow in the monsoon and too wide in winter.
 
 ## Choosing the headline method
 

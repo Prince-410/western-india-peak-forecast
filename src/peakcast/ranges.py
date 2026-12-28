@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 COVERAGE = 0.80
-WINDOW_DAYS = 180  # graded days to learn from
+WINDOW_DAYS = 90  # graded days to learn from: short enough to follow the seasons
 MIN_DAYS = 30
 
 
