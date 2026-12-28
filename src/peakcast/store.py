@@ -7,6 +7,7 @@ rewriting history. The SQLite database (db.py) is rebuilt from these files.
 from __future__ import annotations
 
 import csv
+import io
 from collections.abc import Iterable, Mapping
 from pathlib import Path
 
@@ -44,14 +45,20 @@ def read(table: str, root: Path | None = None) -> list[dict[str, str]]:
     return [row for path in sorted(folder(table, root).glob("*.csv")) for row in read_file(path)]
 
 
-def write_file(path: Path, columns: Iterable[str], rows: Iterable[Row]) -> None:
+def write_file(path: Path, columns: Iterable[str], rows: Iterable[Row]) -> bool:
+    """Write a table. Returns True if the content changed."""
+    text = io.StringIO()
+    writer = csv.DictWriter(text, fieldnames=list(columns), lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    content = text.getvalue().encode()
+    if path.exists() and path.read_bytes() == content:
+        return False
     path.parent.mkdir(parents=True, exist_ok=True)
     partial = path.with_suffix(".partial")
-    with partial.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=list(columns), lineterminator="\n")
-        writer.writeheader()
-        writer.writerows(rows)
+    partial.write_bytes(content)
     partial.replace(path)  # a crash mid-write can never leave half a file behind
+    return True
 
 
 def add(table: str, rows: Iterable[Row], root: Path | None = None) -> list[Path]:
@@ -66,7 +73,6 @@ def add(table: str, rows: Iterable[Row], root: Path | None = None) -> list[Path]
         path = folder(table, root) / f"{month}.csv"
         old = {tuple(r[k] for k in keys): r for r in read_file(path)} if path.exists() else {}
         merged = {**old, **new}
-        if merged != old:
-            write_file(path, columns, [merged[k] for k in sorted(merged)])
+        if merged != old and write_file(path, columns, [merged[k] for k in sorted(merged)]):
             changed.append(path)
     return changed

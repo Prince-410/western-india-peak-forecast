@@ -52,6 +52,8 @@ class _WeatherBook:
         shape = (len(days), 3, len(STATES), len(WEATHER))
         self.values = np.full(shape, np.nan)  # [day described, lead, state, variable]
         rows = rows[rows["date"].isin(days)]
+        if rows.empty:  # no weather at all: every value stays "missing"
+            return
         at = days.get_indexer(rows["date"])
         state = rows["state"].map({s: i for i, s in enumerate(STATES)}).to_numpy()
         self.values[at, rows["lead"].to_numpy(), state] = rows[list(WEATHER)].to_numpy()
@@ -100,8 +102,9 @@ def table(connection: sqlite3.Connection, evenings: Sequence[date]) -> pd.DataFr
         now = int(days.get_loc(pd.Timestamp(evening)))
         rows += _evening_rows(days, now, known, effect, listed, book)
     out = pd.DataFrame(rows)
+    out.index = pd.MultiIndex.from_frame(out[["target", "state"]], names=["day", "place"])
     out["state"] = pd.Categorical(out["state"], categories=STATES)
-    return out.set_index(["target", "state"], drop=False).rename_axis(["day", "place"])
+    return out
 
 
 def _evening_rows(
@@ -115,9 +118,9 @@ def _evening_rows(
     target = now + 1
     calm = known - effect
     year = calm[now - 1 - YEAR - 6 : now]
-    weekday = _weekday_effect(year, days[now - 1 - YEAR - 6].dayofweek)
+    weekday = _weekday_effect(year, days[now - 1 - YEAR - 6].day_of_week)
     recent = np.arange(now - 28, now)  # up to yesterday, the newest day that can be official
-    clean = calm[recent] - weekday[days[recent].dayofweek]
+    clean = calm[recent] - weekday[days[recent].day_of_week]
     level = _level(clean[-LEVEL_DAYS:])
     gap = np.where(np.isnan(clean), 0.0, clean - level)  # a missing report counts as "no news"
     with np.errstate(all="ignore"):
@@ -127,13 +130,13 @@ def _evening_rows(
     today, _ = book.best(now, now)
     before = np.stack([book.best(d, d)[0] for d in range(now - 7, now)])  # the last 7 official days
     moment = days[target]
-    angle = 2 * np.pi * moment.dayofyear / 365.25
+    angle = 2 * np.pi * moment.day_of_year / 365.25
 
     rows = []
     for s, state in enumerate(STATES):
         official = np.flatnonzero(~np.isnan(known[:now, s]))
         last_week = next(d for d in (target - 7, target - 14, target - 21) if d in official)
-        calendar = level[s] + effect[target, s] + weekday[moment.dayofweek, s]
+        calendar = level[s] + effect[target, s] + weekday[moment.day_of_week, s]
         row: dict[str, object] = {
             "target": moment,
             "state": state,
@@ -143,8 +146,8 @@ def _evening_rows(
             "latest": float(np.exp(known[official[-1], s])),
             "expected": float(np.exp(calendar)),
             # calendar
-            "weekday": float(moment.dayofweek),
-            "weekday_effect": weekday[moment.dayofweek, s],
+            "weekday": float(moment.day_of_week),
+            "weekday_effect": weekday[moment.day_of_week, s],
             "season_sin": np.sin(angle),
             "season_cos": np.cos(angle),
             "festival": effect[target, s],

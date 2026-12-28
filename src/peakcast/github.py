@@ -48,16 +48,25 @@ def _token() -> str:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
         return token
-    done = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, check=False)
+    quiet = getattr(subprocess, "CREATE_NO_WINDOW", 0)  # no console window flashing up on Windows
+    done = subprocess.run(
+        ["gh", "auth", "token"], capture_output=True, text=True, creationflags=quiet
+    )
     if done.returncode:
         raise GitHubError("no GitHub sign-in found (set GITHUB_TOKEN or run `gh auth login`)")
     return done.stdout.strip()
 
 
-def request(method: str, path: str, **kwargs: Any) -> requests.Response:
+def _moment(text: str) -> datetime:
+    return datetime.fromisoformat(text.replace("Z", "+00:00"))
+
+
+def request(
+    method: str, path: str, accept: str = "application/vnd.github+json", **kwargs: Any
+) -> requests.Response:
     headers = {
         "Authorization": f"Bearer {_token()}",
-        "Accept": "application/vnd.github+json",
+        "Accept": accept,
         "User-Agent": "peakcast",
     }
     return requests.request(method, API + path, headers=headers, timeout=60, **kwargs)
@@ -70,13 +79,43 @@ def branch_head() -> str:
     return str(answer.json()["object"]["sha"])
 
 
-def exists(path: str) -> bool:
-    answer = request("GET", f"/repos/{config.REPO}/contents/{path}", params={"ref": config.BRANCH})
+def read(path: str) -> bytes | None:
+    """A file as it now stands on the main branch, or None if there is no such file."""
+    answer = request(
+        "GET",
+        f"/repos/{config.REPO}/contents/{path}",
+        params={"ref": config.BRANCH},
+        accept="application/vnd.github.raw+json",
+    )
     if answer.status_code == 404:
-        return False
+        return None
     if not answer.ok:
-        raise GitHubError(f"cannot check {path}: HTTP {answer.status_code}")
-    return True
+        raise GitHubError(f"cannot read {path}: HTTP {answer.status_code}")
+    return answer.content
+
+
+def exists(path: str) -> bool:
+    return read(path) is not None
+
+
+def first_commit(path: str) -> Commit | None:
+    """The commit that first saved a file, as GitHub recorded it."""
+    answer = request(
+        "GET",
+        f"/repos/{config.REPO}/commits",
+        params={"path": path, "sha": config.BRANCH, "per_page": "100"},
+    )
+    if not answer.ok:
+        raise GitHubError(f"cannot look up {path}: HTTP {answer.status_code}")
+    if not (found := answer.json()):
+        return None
+    first = found[-1]  # newest comes first
+    return Commit(
+        first["sha"],
+        first["html_url"],
+        _moment(first["commit"]["committer"]["date"]),
+        bool(first["commit"]["verification"]["verified"]),
+    )
 
 
 def commit(files: Mapping[str, bytes], message: str, attempts: int = 5) -> Commit:
@@ -85,38 +124,32 @@ def commit(files: Mapping[str, bytes], message: str, attempts: int = 5) -> Commi
         {"path": path, "contents": base64.b64encode(content).decode()}
         for path, content in sorted(files.items())
     ]
+    change = {
+        "branch": {"repositoryNameWithOwner": config.REPO, "branchName": config.BRANCH},
+        "message": {"headline": message},
+        "fileChanges": {"additions": additions},
+    }
     problem = ""
     for attempt in range(attempts):
-        body = {
-            "query": _COMMIT,
-            "variables": {
-                "input": {
-                    "branch": {
-                        "repositoryNameWithOwner": config.REPO,
-                        "branchName": config.BRANCH,
-                    },
-                    "message": {"headline": message},
-                    "expectedHeadOid": branch_head(),
-                    "fileChanges": {"additions": additions},
-                }
-            },
-        }
+        if attempt:
+            time.sleep(2 * 2**attempt)
         try:
-            answer = request("POST", "/graphql", json=body)
+            # GitHub refuses the commit if someone else has pushed since we read the head, in which
+            # case we read it again. Any other hiccup is worth another try too.
+            variables = {"input": {**change, "expectedHeadOid": branch_head()}}
+            answer = request("POST", "/graphql", json={"query": _COMMIT, "variables": variables})
             result = answer.json()
-        except (requests.RequestException, ValueError) as err:
-            problem = f"{type(err).__name__}: {err}"
-        else:
             if answer.ok and not result.get("errors"):
                 made = result["data"]["createCommitOnBranch"]["commit"]
                 return Commit(
                     made["oid"],
                     made["url"],
-                    datetime.fromisoformat(made["committedDate"].replace("Z", "+00:00")),
+                    _moment(made["committedDate"]),
                     bool((made.get("signature") or {}).get("isValid")),
                 )
             problem = str(result.get("errors") or result)[:300]
-        time.sleep(2 * 2**attempt)  # usually someone else pushed in between: read the head again
+        except (requests.RequestException, GitHubError, ValueError) as err:
+            problem = f"{type(err).__name__}: {err}"
     raise GitHubError(f"commit failed after {attempts} attempts: {problem}")
 
 

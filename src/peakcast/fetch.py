@@ -18,54 +18,58 @@ from peakcast.sources import grid_india, mirror, weather
 LOOK_BACK_DAYS = 7  # late or re-issued reports are picked up for a week
 
 
-def _typical_peaks(before: date) -> dict[str, float]:
+def _typical_peaks(before: date, data: Path | None = None) -> dict[str, float]:
     recent: dict[str, list[float]] = {s: [] for s in config.STATES}
     earliest = (before - timedelta(days=28)).isoformat()
-    for row in store.read("peaks"):
+    for row in store.read("peaks", data):
         if row["state"] in recent and earliest <= row["date"] < before.isoformat():
             recent[row["state"]].append(float(row["peak_mw"]))
     return {s: float(np.median(v)) for s, v in recent.items() if v}
 
 
-def implausible(report: grid_india.Report) -> str | None:
+def implausible(report: grid_india.Report, data: Path | None = None) -> str | None:
     """A report far outside the last month is more likely a typing error than a real day."""
-    for state, usual in _typical_peaks(report.day).items():
+    for state, usual in _typical_peaks(report.day, data).items():
         peak = report.states[state].peak_mw
         if not 0.4 * usual <= peak <= 1.8 * usual:
             return f"{state} shows {peak:,.0f} MW, but the recent norm is {usual:,.0f} MW"
     return None
 
 
-def reports(today: date, client: grid_india.Client | None = None) -> tuple[list[Path], list[str]]:
+def reports(
+    today: date, client: grid_india.Client | None = None, data: Path | None = None
+) -> tuple[list[Path], list[str]]:
     """Store every report we do not have yet. Returns changed files and notes."""
     changed: list[Path] = []
     notes: list[str] = []
     first, last = today - timedelta(days=LOOK_BACK_DAYS), today - clock.DAY
     try:
         client = client or grid_india.default_client()
-        have = {row["file_id"] for row in store.read("reports")}
+        have = {row["file_id"] for row in store.read("reports", data)}
         for file in grid_india.list_reports(client, first, last):
             if str(file.file_id) in have:
                 continue
             try:
                 content = client.fetch(file.path)
                 report = grid_india.parse(content)
-                if doubt := implausible(report):
+                if doubt := implausible(report, data):
                     raise grid_india.ReportError(doubt)
                 listing, peaks = grid_india.to_rows(file, content, report, client.source)
             except grid_india.ReportError as err:
                 notes.append(f"Report for {file.day} was set aside: {err}")
                 continue
-            changed += store.add("peaks", peaks) + store.add("reports", [listing])
+            changed += store.add("peaks", peaks, data) + store.add("reports", [listing], data)
     except Exception as err:  # the evening must go on without Grid-India
         notes.append(f"Grid-India could not be reached ({type(err).__name__})")
 
     wanted = {d.isoformat() for d in clock.days(first, last)}
-    if missing := wanted - {r["date"] for r in store.read("peaks") if r["state"] == "Gujarat"}:
+    if missing := wanted - {
+        r["date"] for r in store.read("peaks", data) if r["state"] == "Gujarat"
+    }:
         try:
             copy = mirror.rows_for(mirror.fetch(), first, last, fetched=clock.now())
             copy = [row for row in copy if row["date"] in missing]
-            changed += store.add("peaks", copy)
+            changed += store.add("peaks", copy, data)
             if days := sorted({row["date"] for row in copy}):
                 notes.append(f"Figures for {', '.join(days)} came from the public copy")
         except Exception as err:

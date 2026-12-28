@@ -1,6 +1,6 @@
 """What each festival did to demand in past years.
 
-On Gujarati New Year's Day, Gujarat's peak has fallen by 27-39% in every year since 2019. A model
+On Gujarati New Year's Day, Gujarat's peak has fallen by 28-40% in every year since 2019. A model
 that has seen a festival only two or three times cannot learn that well, so we measure it directly:
 compare each past festival day with the ordinary days around it, and carry the typical drop forward.
 
@@ -61,23 +61,22 @@ def occurrences(holidays: pd.DataFrame) -> pd.DataFrame:
 
 def measured(peaks: pd.DataFrame, events: pd.DataFrame) -> pd.DataFrame:
     """The effect of every past festival day, as a log ratio to the ordinary days around it."""
+    calendar = pd.date_range(peaks.index[0], peaks.index[-1])
+    sunday = np.asarray(calendar.day_of_week == 6)
+    lockdown = (calendar >= LOCKDOWN[0]) & (calendar <= LOCKDOWN[1])
     results = []
     for state in peaks.columns:
         mine = events[events["state"] == state].copy()
-        log = np.log(peaks[state])
-        ordinary = log[~log.index.isin(mine["date"])].dropna()
-        effect = []
-        for day in mine["date"]:
-            actual = log.get(day, np.nan)
-            near = ordinary[
-                (ordinary.index >= day - pd.Timedelta(days=NEIGHBOUR_DAYS))
-                & (ordinary.index <= day + pd.Timedelta(days=NEIGHBOUR_DAYS))
-            ]
-            alike = near[
-                (near.index.dayofweek == 6) == (day.dayofweek == 6)
-            ]  # Sundays with Sundays
-            usable = len(alike) >= 3 and not LOCKDOWN[0] <= day <= LOCKDOWN[1]
-            effect.append(actual - alike.median() if usable else np.nan)
+        log = np.log(peaks[state].reindex(calendar).to_numpy(dtype=float))
+        ordinary = ~np.isnan(log) & ~calendar.isin(mine["date"])
+        effect = np.full(len(mine), np.nan)
+        for i, day in enumerate(calendar.get_indexer(mine["date"])):
+            if day < 0 or lockdown[day] or np.isnan(log[day]):
+                continue
+            near = slice(max(0, day - NEIGHBOUR_DAYS), day + NEIGHBOUR_DAYS + 1)
+            alike = log[near][ordinary[near] & (sunday[near] == sunday[day])]
+            if len(alike) >= 3:  # Sundays are compared with Sundays, other days with other days
+                effect[i] = log[day] - np.median(alike)
         mine["effect"] = effect
         results.append(mine)
     return pd.concat(results, ignore_index=True)
@@ -100,18 +99,27 @@ def expected(peaks: pd.DataFrame, holidays: pd.DataFrame, days: pd.DatetimeIndex
     If two festivals fall together, the stronger one counts.
     """
     past = measured(peaks, occurrences(holidays))
-    table = pd.DataFrame(0.0, index=days, columns=list(config.STATES))
-    everywhere = {k: g for k, g in past.groupby(["festival", "offset"])}
+    out = np.zeros((len(days), len(config.STATES)))
+    column = {state: i for i, state in enumerate(config.STATES)}
+
+    def history(group: pd.DataFrame) -> tuple[np.ndarray, np.ndarray]:
+        known = group.dropna(subset=["effect"])
+        return known["date"].to_numpy(), known["effect"].to_numpy()
+
+    everywhere = {key: history(group) for key, group in past.groupby(["festival", "offset"])}
     for (state, festival, offset), group in past.groupby(["state", "festival", "offset"]):
-        for day in group["date"]:
-            if day not in table.index or state not in table.columns:
+        if state not in column:
+            continue
+        when, effects = history(group)
+        all_when, all_effects = everywhere[festival, offset]
+        for day, row in zip(group["date"], days.get_indexer(group["date"]), strict=True):
+            if row < 0:
                 continue
-            limit = day - pd.Timedelta(days=MIN_AGE_DAYS)
-            seen = group.loc[group["date"] <= limit, "effect"].dropna().to_numpy()
+            limit = np.datetime64(day - pd.Timedelta(days=MIN_AGE_DAYS))
+            seen = effects[when <= limit]
             if len(seen) < 2:  # too little local history: borrow from the other states
-                shared = everywhere[festival, offset]
-                seen = shared.loc[shared["date"] <= limit, "effect"].dropna().to_numpy()
+                seen = all_effects[all_when <= limit]
             effect = _typical(seen)
-            if abs(effect) > abs(table.at[day, state]):
-                table.at[day, state] = effect
-    return table
+            if abs(effect) > abs(out[row, column[state]]):
+                out[row, column[state]] = effect
+    return pd.DataFrame(out, index=days, columns=list(config.STATES))

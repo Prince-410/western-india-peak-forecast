@@ -1,0 +1,136 @@
+"""The daily jobs: midday, evening, and the laptop's backup.
+
+Each returns what it did and any alarms. An alarm makes the GitHub job fail at the very end, after
+everything that could be saved has been saved, so that GitHub emails the owner.
+"""
+
+from __future__ import annotations
+
+import tempfile
+from dataclasses import dataclass, field
+from datetime import date, time, timedelta
+from pathlib import Path
+
+from peakcast import clock, config, db, fetch, forecast, github, grade, publish, site, store
+from peakcast.sources import grid_india, mirror
+
+REPORT_IS_LATE = time(17, 0)  # nine reports in ten are out by noon
+
+
+@dataclass
+class Outcome:
+    said: list[str] = field(default_factory=list)
+    alarms: list[str] = field(default_factory=list)
+
+
+def _has_report(day: date, data: Path | None = None) -> bool:
+    """Is the official report for this day stored? The public copy does not count."""
+    file = store.folder("peaks", data) / f"{day:%Y-%m}.csv"
+    rows = store.read_file(file) if file.exists() else []
+    return any(r["date"] == day.isoformat() and r["source"] != mirror.SOURCE for r in rows)
+
+
+def _update_record(just_saved: dict[date, github.Commit] | None = None) -> list[Path]:
+    """Refresh the index, the scores and the web page. Returns the files that changed."""
+    changed = [publish.INDEX] if publish.refresh_index(just_saved) else []
+    connection = db.build()
+    if grade.write(grade.graded(connection)):
+        changed.append(grade.SCORES)
+    site.build(connection)
+    return changed
+
+
+def evening(dry_run: bool = False) -> Outcome:
+    """Forecast tomorrow, save it to GitHub, and only then update the web page."""
+    out = Outcome()
+    today = clock.now().date()
+    target = today + clock.DAY
+    saved: dict[date, github.Commit] = {}
+    if github.exists(forecast.file_for(target)) and not dry_run:
+        out.said.append(f"The forecast for {target} is already public.")
+    else:
+        if not dry_run:
+            try:
+                publish.check_window(target, clock.now())
+            except publish.Refused as no:
+                out.said.append(f"Nothing published: {no}.")
+                return out
+        reports, notes = fetch.reports(today)
+        weather, more = fetch.weather_run(today)
+        document, memory = forecast.make(db.build(), today, forecast.Recipe.load(), [*notes, *more])
+        out.said += describe(document)
+        out.alarms += document["notes"]
+        if dry_run:
+            out.said.append("Dry run: nothing was saved.")
+            return out
+        live = forecast.remember(memory)
+        saved[target] = publish.save_forecast(document, [*reports, *weather, live])
+        out.said.append(f"Saved at {clock.stamp(saved[target].saved_at)}: {saved[target].url}")
+        if saved[target].saved_at >= clock.deadline(target):
+            out.alarms.append(f"GitHub saved the forecast for {target} after midnight")
+        if not saved[target].verified:
+            out.alarms.append(f"GitHub did not sign the forecast for {target}")
+    if changed := _update_record(saved):
+        github.commit(publish.as_files(changed), f"Index and scores, {today}")
+    return out
+
+
+def midday() -> Outcome:
+    """Bring in yesterday's report and today's weather run, grade, and update the page."""
+    out = Outcome()
+    now = clock.now()
+    today, yesterday = now.date(), now.date() - clock.DAY
+    reports, notes = fetch.reports(today)
+    weather, more = fetch.weather_run(today)
+    out.said += [*notes, *more]
+    changed = [*reports, *weather, *_update_record()]
+    if changed:
+        done = github.commit(publish.as_files(changed), f"Official figures and weather, {today}")
+        out.said.append(f"Saved {len(changed)} files: {done.url}")
+    else:
+        out.said.append("Nothing new.")
+    if _has_report(yesterday):
+        out.said.append(f"The official report for {yesterday} is in.")
+    elif now.time() >= REPORT_IS_LATE:
+        out.alarms.append(f"The official report for {yesterday} is still missing")
+    if grade.missed_days(today, first=today):
+        out.alarms.append(f"No forecast for {today} was published in time")
+    if altered := publish.altered_forecasts():
+        out.alarms.append(f"Published forecasts were changed: {', '.join(altered)}")
+    return out
+
+
+def laptop() -> Outcome:
+    """Backup from a computer in India: send yesterday's report if the relay could not."""
+    out = Outcome()
+    today = clock.now().date()
+    yesterday = today - clock.DAY
+    months = sorted({f"{today - timedelta(days=n):%Y-%m}" for n in (0, 7, 28, 35)})
+    with tempfile.TemporaryDirectory() as folder:
+        data = Path(folder) / "data"
+        for name in (f"{table}/{month}.csv" for table in ("peaks", "reports") for month in months):
+            if (content := github.read(f"data/{name}")) is not None:
+                (data / name).parent.mkdir(parents=True, exist_ok=True)
+                (data / name).write_bytes(content)
+        if _has_report(yesterday, data):
+            out.said.append(f"GitHub already has the report for {yesterday}.")
+            return out
+        changed, notes = fetch.reports(today, grid_india.DirectClient(), data)
+        out.said += notes
+        if changed:
+            files = publish.as_files(changed, Path(folder))
+            done = github.commit(files, f"Official figures sent from a laptop, {today}")
+            out.said.append(f"Saved {len(changed)} files: {done.url}")
+        else:
+            out.said.append(f"The report for {yesterday} is not out yet.")
+    return out
+
+
+def describe(document: dict[str, object]) -> list[str]:
+    """A forecast as short lines of text."""
+    states: dict[str, dict[str, object]] = document["states"]  # type: ignore[assignment]
+    lines = [f"Forecast for {document['target_date']} ({document['status']})"]
+    for state in config.STATES:
+        e = states[state]
+        lines.append(f"{state}: {e['mw']:,} MW, likely {e['low']:,} to {e['high']:,}")
+    return lines + [f"Note: {note}" for note in document["notes"]]  # type: ignore[attr-defined]

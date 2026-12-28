@@ -8,6 +8,7 @@ they are only asked for the difference. One model covers all five states.
 from __future__ import annotations
 
 import os
+from typing import Any
 
 import lightgbm as lgb
 import numpy as np
@@ -18,7 +19,7 @@ from peakcast import features
 ROUNDS = 400
 SEEDS = (1, 2, 3)  # the average of three models is steadier than any one of them
 HALF_LIFE_DAYS = 365  # a day one year old counts half as much as yesterday
-PARAMS = {
+PARAMS: dict[str, Any] = {
     "learning_rate": 0.03,
     "num_leaves": 15,
     "min_data_in_leaf": 25,
@@ -31,7 +32,7 @@ PARAMS = {
     "deterministic": True,
     "force_row_wise": True,
 }
-OBJECTIVES = {
+OBJECTIVES: dict[str, dict[str, Any]] = {
     "mid": {"objective": "l1"},
     "low": {"objective": "quantile", "alpha": 0.1},
     "high": {"objective": "quantile", "alpha": 0.9},

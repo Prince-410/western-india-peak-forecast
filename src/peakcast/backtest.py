@@ -11,6 +11,8 @@ ranges.
 from __future__ import annotations
 
 import argparse
+import json
+import os
 from collections.abc import Sequence
 from concurrent.futures import ProcessPoolExecutor
 from datetime import date, timedelta
@@ -19,8 +21,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from peakcast import clock, config, db, features, store
-from peakcast.models import CONTENDERS, METHODS, lgbm, timesfm
+from peakcast import clock, config, db, features, ranges, store
+from peakcast.models import BENCHMARKS as BENCH
+from peakcast.models import lgbm, timesfm
 
 FIRST_TARGET = date(2025, 1, 1)  # January-March 2025 only warms up the ranges
 SCORED_FROM = date(2025, 4, 1)
@@ -64,20 +67,21 @@ def labels(connection: object, rows: pd.DataFrame) -> pd.DataFrame:
     return found.set_index(rows.index)
 
 
-def _one_block(job: tuple[pd.DataFrame, pd.DataFrame, list[pd.Timestamp], int]) -> pd.DataFrame:
-    rows, outcome, targets, threads = job
+def _one_block(job: tuple[pd.DataFrame, pd.DataFrame, list[pd.Timestamp]]) -> pd.DataFrame:
+    rows, outcome, targets = job
     parts = []
     for target in targets:
         evening = (target - pd.Timedelta(days=1)).date()
         known = (outcome["known_at"] <= clock.stamp(clock.cutoff(evening))).to_numpy()
         train = known & (rows["target"] < target).to_numpy() & rows["tmax"].notna().to_numpy()
-        model = lgbm.fit(rows[train], outcome.loc[train, "peak_mw"], threads=threads)
+        model = lgbm.fit(rows[train], outcome.loc[train, "peak_mw"], threads=1)
         parts.append(lgbm.predict(model, rows[(rows["target"] == target).to_numpy()]))
     return pd.concat(parts)
 
 
-def run_lightgbm(first: date, last: date, workers: int = 4, threads: int = 2) -> pd.DataFrame:
+def run_lightgbm(first: date, last: date) -> pd.DataFrame:
     """Refit for every single evening, exactly like the live job."""
+    workers = os.cpu_count() or 1
     connection = db.build()
     evenings = clock.days(config.FIRST_WEATHER_RUN, last - clock.DAY)
     rows = features.table(connection, evenings)
@@ -86,7 +90,7 @@ def run_lightgbm(first: date, last: date, workers: int = 4, threads: int = 2) ->
     targets = [t for t in pd.date_range(first, last) if t in set(usable)]
     blocks = [targets[i::workers] for i in range(workers)]
     with ProcessPoolExecutor(workers) as pool:
-        parts = list(pool.map(_one_block, [(rows, outcome, b, threads) for b in blocks if b]))
+        parts = list(pool.map(_one_block, [(rows, outcome, b) for b in blocks if b]))
     return pd.concat(parts).sort_index()
 
 
@@ -119,31 +123,93 @@ def compare(methods: dict[str, pd.Series], actual: pd.Series, days: Sequence[dat
     return out
 
 
-def report() -> None:
-    connection = db.build()
-    actual = db.official(connection).stack()
-    evenings = clock.days(FIRST_TARGET - clock.DAY, CHECK_UNTIL - clock.DAY)
-    rows = features.table(connection, evenings)
-    light = load("lightgbm")
-    methods = {
-        "last_week": rows["last_week"],
-        "latest": rows["latest"],
-        "calendar only": rows["expected"],
-        "lightgbm": light["mw"],
+def with_ranges(raw: pd.DataFrame, outcome: pd.DataFrame, first: date, last: date) -> pd.DataFrame:
+    """Final ranges for past days, set as the live job does: only from days graded by then."""
+    parts = []
+    for state in features.STATES:
+        mine = raw.xs(state, level="place").join(outcome.xs(state, level="place"), how="inner")
+        mine = mine.sort_index().rename(columns={"peak_mw": "actual"})
+        for target in mine[pd.Timestamp(first) : pd.Timestamp(last)].index:
+            evening = (target - pd.Timedelta(days=1)).date()
+            before = mine[mine.index < target]
+            before = before[before["known_at"] <= clock.stamp(clock.cutoff(evening))]
+            mw, low, high = mine.loc[target, ["mw", "low", "high"]].astype(float)
+            low, high = ranges.apply(mw, low, high, ranges.stretch(before))
+            parts.append((target, state, mw, low, high, mine.at[target, "actual"]))
+    out = pd.DataFrame(parts, columns=["day", "place", "mw", "low", "high", "actual"])
+    out["miss_pct"] = 100 * (out["mw"] / out["actual"] - 1).abs()
+    out["inside"] = out["actual"].between(out["low"], out["high"])
+    out["width_pct"] = 100 * (out["high"] - out["low"]) / out["actual"]
+    return out.dropna(subset=["actual"]).set_index(["day", "place"])
+
+
+def replayed(rows: pd.DataFrame) -> dict[str, pd.DataFrame]:
+    """The raw forecasts of every method for past days."""
+    said = {
+        name: pd.DataFrame({part: rows[name] for part in ("mw", "low", "high")})
+        for name in ("last_week", "latest", "expected")
     }
-    for name in ("timesfm_plain", "timesfm_calendar"):
+    for name in ("lightgbm", "timesfm_plain", "timesfm_calendar"):
         if history_file(name).exists():
-            frame = load(name)
-            methods[name] = frame["mw"]
-            methods[f"average with {name}"] = average(light, frame)["mw"]
-    print({m: METHODS[m] for m in CONTENDERS})
-    for title, span in (
-        ("CHOOSING PERIOD", (SCORED_FROM, CHOOSE_UNTIL)),
-        ("CHECKING PERIOD", (CHOOSE_UNTIL + timedelta(days=1), CHECK_UNTIL)),
-    ):
-        result = compare(methods, actual, span)
-        print(f"\n{title} {span[0]} to {span[1]}: {result.attrs['days']} days, average miss in %")
-        print(result.round(2).to_string())
+            said[name] = load(name)
+    for name in ("timesfm_plain", "timesfm_calendar"):
+        if name in said and "lightgbm" in said:
+            said[f"average_{name.split('_')[1]}"] = average(said["lightgbm"], said[name])
+    return said
+
+
+def report(check: bool = False) -> None:
+    """Compare the methods on the choosing period and, once that is settled, on the other one."""
+    from peakcast.forecast import Recipe
+
+    connection = db.build()
+    rows = features.table(connection, clock.days(FIRST_TARGET - clock.DAY, CHECK_UNTIL - clock.DAY))
+    said = replayed(rows)
+    outcome = labels(connection, rows)[["peak_mw", "known_at"]]
+    actual = outcome["peak_mw"]
+    spans = {"CHOOSING": (SCORED_FROM, CHOOSE_UNTIL)}
+    if check:
+        spans["CHECKING"] = (CHOOSE_UNTIL + timedelta(days=1), CHECK_UNTIL)
+    recipe = Recipe.load()
+    kind = recipe.timesfm
+    headline = {"average": f"average_{kind}", "timesfm": f"timesfm_{kind}"}.get(
+        recipe.headline, recipe.headline
+    )
+    for title, (first, last) in spans.items():
+        table = compare({name: frame["mw"] for name, frame in said.items()}, actual, (first, last))
+        print(f"\n{title} PERIOD, {first} to {last}: {table.attrs['days']} days, average miss in %")
+        print(table.round(2).to_string())
+        if headline not in said:
+            continue
+        final = with_ranges(said[headline], outcome, first, last)
+        by_state = final.groupby(level="place")[["inside", "width_pct"]].mean()
+        by_state["inside"] *= 100
+        print(f"\nRange of {headline}: days held and width, in %")
+        print(by_state.loc[features.STATES].T.round(1).to_string())
+        if title == "CHECKING":
+            lines = [
+                {
+                    "state": state,
+                    "ours": round(float(part["miss_pct"].mean()), 3),
+                    "last_week": round(float(table.at["last_week", state]), 3),
+                    "latest": round(float(table.at["latest", state]), 3),
+                    "inside": int(part["inside"].sum()),
+                    "days": len(part),
+                }
+                for state, part in final.groupby(level="place", sort=False)
+            ]
+            total = {k: round(float(np.mean([x[k] for x in lines])), 3) for k in ("ours", *BENCH)}
+            total |= {k: sum(x[k] for x in lines) for k in ("inside", "days")}
+            summary = {
+                "first": first.isoformat(),
+                "last": last.isoformat(),
+                "days": table.attrs["days"],
+                "headline": recipe.headline,
+                "lines": [*lines, {"state": "All five", **total}],
+            }
+            target = history_file("summary").with_suffix(".json")
+            target.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8", newline="\n")
+            print(f"\nsaved for the web page: {target.name}")
 
 
 def main() -> None:
@@ -151,6 +217,7 @@ def main() -> None:
     parser.add_argument("what", choices=["timesfm", "lightgbm", "report"])
     parser.add_argument("--first", type=date.fromisoformat, default=FIRST_TARGET)
     parser.add_argument("--last", type=date.fromisoformat, default=CHECK_UNTIL)
+    parser.add_argument("--check", action="store_true", help="report the checking period too")
     args = parser.parse_args()
     if args.what == "timesfm":
         for name, frame in run_timesfm(args.first, args.last).items():
@@ -158,8 +225,7 @@ def main() -> None:
     elif args.what == "lightgbm":
         save("lightgbm", run_lightgbm(args.first, args.last), "lightgbm")
     else:
-        np.set_printoptions(suppress=True)
-        report()
+        report(check=args.check)
 
 
 if __name__ == "__main__":

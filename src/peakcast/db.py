@@ -124,4 +124,5 @@ def official(db: sqlite3.Connection) -> pd.DataFrame:
     """Official peaks as a table of days by states, for grading only."""
     rows = pd.read_sql_query("SELECT date, state, peak_mw FROM official", db, parse_dates=["date"])
     rows = rows[rows["state"].isin(config.STATES)]
-    return rows.pivot(index="date", columns="state", values="peak_mw")[list(config.STATES)]
+    table = rows.pivot(index="date", columns="state", values="peak_mw")
+    return table.reindex(columns=list(config.STATES))

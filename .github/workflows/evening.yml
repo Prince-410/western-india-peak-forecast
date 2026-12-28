@@ -1,0 +1,86 @@
+# Forecast tomorrow, save it to GitHub, and only then update the web page.
+# Four tries before midnight, because GitHub sometimes skips or delays a scheduled run. A run that
+# finds the forecast already public leaves it alone.
+name: evening
+
+on:
+  schedule:
+    - cron: "7 14 * * *" # 19:37 in India
+    - cron: "7 15 * * *"
+    - cron: "7 16 * * *"
+    - cron: "7 17 * * *" # 22:37
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Do everything except saving
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: public-record
+  cancel-in-progress: false
+
+env:
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  RELAY_URL: ${{ secrets.RELAY_URL }}
+  RELAY_KEY: ${{ secrets.RELAY_KEY }}
+  HF_HUB_DISABLE_TELEMETRY: "1"
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.page.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # the newest state, even if this run waited behind another one
+      - name: Is tomorrow's forecast already public?
+        id: check
+        run: |
+          target=$(TZ=Asia/Kolkata date -d tomorrow +%F)
+          if [ -f "forecasts/${target:0:4}/$target.json" ]; then needed=false; else needed=true; fi
+          echo "needed=$needed" | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: constraints.txt
+      - name: Install
+        run: pip install --quiet -c constraints.txt -e .
+      - name: Install TimesFM
+        if: steps.check.outputs.needed == 'true'
+        continue-on-error: true # without it, tonight's forecast falls back to LightGBM
+        run: |
+          pip install --quiet -c constraints.txt torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+          pip install --quiet -c constraints.txt -e ".[timesfm]"
+      - name: Keep the TimesFM weights between runs
+        if: steps.check.outputs.needed == 'true'
+        continue-on-error: true
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/huggingface
+          key: timesfm-2.5-1d952420
+      - name: Forecast, save, then build the page
+        id: job
+        run: peakcast evening ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Pack the page
+        if: ${{ !inputs.dry_run && hashFiles('_site/index.html') != '' }}
+        id: pack
+        uses: actions/upload-pages-artifact@v5
+      - name: Update the page
+        if: steps.pack.outcome == 'success'
+        id: page
+        uses: actions/deploy-pages@v5
+      - name: Raise the alarm
+        if: steps.job.outputs.alarm == 'true'
+        run: |
+          echo "Everything that could be saved was saved. See the summary for what went wrong."
+          exit 1
