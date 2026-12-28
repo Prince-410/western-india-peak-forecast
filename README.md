@@ -15,10 +15,22 @@ Before launch, we replayed the 270 evenings before 1 April to 26 December 2026, 
 what was known then. This is the average miss, as a share of the official figure:
 
 <!-- results -->
+| State | Our forecast | Same day last week | Latest official figure | Range held |
+|---|---|---|---|---|
+| Gujarat | **3.1%** | 8.5% | 5.1% | 225 of 270 |
+| Maharashtra | **2.4%** | 4.9% | 4.0% | 226 of 270 |
+| Madhya Pradesh | **2.5%** | 5.5% | 3.2% | 231 of 270 |
+| Chhattisgarh | **3.5%** | 7.6% | 4.9% | 218 of 270 |
+| Goa | **2.8%** | 4.4% | 4.4% | 212 of 270 |
+| **All five** | **2.8%** | **6.2%** | **4.3%** | **1,112 of 1,350** |
+<!-- end of results -->
 
 "Range held" counts the days on which the official figure fell inside the likely range, which is built
 to hold it 8 times out of 10. A replay is not a public record. The live score is on the
 [web page](https://prince-410.github.io/western-india-peak-forecast/).
+
+When it goes wrong, it is mostly because of sudden rain or a festival. The worst day was off by 40%.
+[The worst misses, and what caused them](docs/MISSES.md)
 
 ## How a day works
 
@@ -26,12 +38,13 @@ All times are Indian Standard Time.
 
 | Time | What happens |
 |---|---|
-| 14:07 | Yesterday's official report comes in, and the forecast made for that day is graded |
+| Late morning | Yesterday's official report comes in, and the forecast made for that day is graded |
 | 19:30 | Cut-off: nothing that arrives later is used |
-| 19:37 | Tomorrow is forecast in five ways, from "same day last week" to LightGBM and Google's TimesFM 2.5. All five are saved to GitHub, then the web page is updated. |
+| 19:31 | Tomorrow is forecast in five ways, from "same day last week" to LightGBM and Google's TimesFM 2.5. All five are saved to GitHub, then the web page is updated. |
 | Midnight | The window closes. A day without a forecast stays a missed day. |
 
-GitHub's timer often starts jobs late, so the evening job has four tries before midnight.
+GitHub's timer can start jobs hours late. So each evening's run puts the next one in line, and the
+timer and a laptop only step in if that fails.
 
 ## Check it yourself
 

@@ -52,8 +52,8 @@ All five are saved every evening.
 
 Festival effects are measured, not guessed. Each past festival day is compared with ordinary days
 within three weeks of it. On Gujarati New Year's Day, for example, Gujarat's peak has fallen by 28 to
-40% every year since 2019. Only festivals at least 300 days old are used, so the year being tested never feeds
-into its own estimate.
+40% every year since 2019. Only festivals at least 300 days old are used, so the year being tested
+never feeds into its own estimate.
 
 ## The likely range
 
@@ -68,7 +68,39 @@ The web page shows one method per day, the same one for the whole live run. It w
 fixed in advance: the lowest average miss across the five states from April 2025 to March 2026. April
 to December 2026 was then used once, to check the choice.
 
+LightGBM won, and it also came first in the check. Its likely ranges held 1,112 of the 1,350 official
+figures in the check (82%), from 79% in Goa to 86% in Madhya Pradesh.
+
+Besides the five methods, the tables show the calendar estimate on its own, and what happens if TimesFM
+gets the raw history with the festival drops left in.
+
 <!-- results -->
+Average miss in %, choosing period, 365 days (April 2025 to March 2026):
+
+| Method | Gujarat | Maharashtra | Madhya Pradesh | Chhattisgarh | Goa | All five |
+|---|---|---|---|---|---|---|
+| Same day last week | 8.50 | 4.17 | 6.66 | 5.41 | 5.11 | 5.97 |
+| Latest official figure | 5.84 | 3.72 | 3.70 | 3.38 | 5.72 | 4.47 |
+| Calendar estimate alone | 5.02 | 2.68 | 4.36 | 3.53 | 3.20 | 3.76 |
+| **LightGBM** | **3.30** | **2.10** | **3.15** | **2.56** | **2.79** | **2.78** |
+| TimesFM 2.5, raw history | 4.95 | 2.67 | 3.49 | 3.31 | 3.42 | 3.57 |
+| TimesFM 2.5, festivals taken out | 4.30 | 2.50 | 3.60 | 3.26 | 3.06 | 3.35 |
+| Average, with raw TimesFM | 3.92 | 2.13 | 3.05 | 2.74 | 2.88 | 2.94 |
+| Average of LightGBM and TimesFM | 3.66 | 2.14 | 3.12 | 2.78 | 2.77 | 2.89 |
+
+Average miss in %, checking period, 270 days (1 April to 26 December 2026):
+
+| Method | Gujarat | Maharashtra | Madhya Pradesh | Chhattisgarh | Goa | All five |
+|---|---|---|---|---|---|---|
+| Same day last week | 8.46 | 4.87 | 5.47 | 7.65 | 4.36 | 6.16 |
+| Latest official figure | 5.14 | 3.99 | 3.21 | 4.88 | 4.43 | 4.33 |
+| Calendar estimate alone | 4.70 | 3.00 | 3.70 | 5.04 | 2.91 | 3.87 |
+| **LightGBM** | **3.10** | **2.35** | **2.46** | **3.46** | **2.77** | **2.83** |
+| TimesFM 2.5, raw history | 4.67 | 3.29 | 3.11 | 4.54 | 2.82 | 3.69 |
+| TimesFM 2.5, festivals taken out | 4.08 | 2.98 | 3.15 | 4.48 | 2.77 | 3.49 |
+| Average, with raw TimesFM | 3.63 | 2.62 | 2.60 | 3.75 | 2.55 | 3.03 |
+| Average of LightGBM and TimesFM | 3.38 | 2.51 | 2.65 | 3.73 | 2.62 | 2.98 |
+<!-- end of results -->
 
 One caution: a rough first test, run before this method was designed, covered both periods. So the
 checking period was not completely unseen. The live record is the only fully clean test.
@@ -91,6 +123,8 @@ checking period was not completely unseen. The live record is the only fully cle
 - If Grid-India publishes two files for the same day, the first one counts. So far a second file has
   never changed the peak of any of these five states.
 - If the official report cannot be fetched, the Grid-Sentinel copy is used until it can.
+- We grade against the official figures even when they look wrong. That has happened: from 30 May to
+  1 September 2025, Goa's peak was below that day's average load on 79 of 95 days, which is impossible.
 
 ## What is frozen
 
