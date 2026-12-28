@@ -99,10 +99,10 @@ be moved afterwards. The code, the settings and the headline method then stay th
 95 days have been graded, on 16 April 2027. LightGBM still learns from each new day.
 
 Every forecast file records a fingerprint of the code that made it, which is git's own hash of the
-`src` folder. It should match the one you get from the tag:
+`src/peakcast` folder. It should match the one you get from the tag:
 
 ```
-git rev-parse v1.0:src
+git rev-parse v1.0:src/peakcast
 ```
 
 If a fault has to be repaired before 16 April, it will be listed here with its date. Past forecasts

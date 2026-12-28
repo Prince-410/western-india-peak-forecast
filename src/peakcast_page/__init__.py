@@ -1,4 +1,8 @@
-"""Build the public web page: one self-contained HTML file in _site/."""
+"""Build the public web page: one self-contained HTML file in _site/.
+
+It lives apart from `peakcast` so that the page can be improved during the live run without touching
+the code that makes, saves and grades the forecasts.
+"""
 
 from __future__ import annotations
 
@@ -117,7 +121,7 @@ def context(connection: sqlite3.Connection) -> dict[str, Any]:
 
 def build(connection: sqlite3.Connection, out: Path | None = None) -> Path:
     env = Environment(
-        loader=PackageLoader("peakcast"),
+        loader=PackageLoader("peakcast_page"),
         autoescape=True,
         undefined=StrictUndefined,
         trim_blocks=True,

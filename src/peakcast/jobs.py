@@ -11,7 +11,8 @@ from dataclasses import dataclass, field
 from datetime import date, time, timedelta
 from pathlib import Path
 
-from peakcast import clock, config, db, fetch, forecast, github, grade, publish, site, store
+import peakcast_page
+from peakcast import clock, config, db, fetch, forecast, github, grade, publish, store
 from peakcast.sources import grid_india, mirror
 
 REPORT_IS_LATE = time(17, 0)  # nine reports in ten are out by noon
@@ -31,12 +32,10 @@ def _has_report(day: date, data: Path | None = None) -> bool:
 
 
 def _update_record(just_saved: dict[date, github.Commit] | None = None) -> list[Path]:
-    """Refresh the index, the scores and the web page. Returns the files that changed."""
+    """Refresh the index and the scores. Returns the files that changed."""
     changed = [publish.INDEX] if publish.refresh_index(just_saved) else []
-    connection = db.build()
-    if grade.write(grade.graded(connection)):
+    if grade.write(grade.graded(db.build())):
         changed.append(grade.SCORES)
-    site.build(connection)
     return changed
 
 
@@ -72,6 +71,7 @@ def evening(dry_run: bool = False) -> Outcome:
             out.alarms.append(f"GitHub did not sign the forecast for {target}")
     if changed := _update_record(saved):
         github.commit(publish.as_files(changed), f"Index and scores, {today}")
+    peakcast_page.build(db.build())  # last, so that a fault in the page cannot hold up the record
     return out
 
 
@@ -89,6 +89,7 @@ def midday() -> Outcome:
         out.said.append(f"Saved {len(changed)} files: {done.url}")
     else:
         out.said.append("Nothing new.")
+    peakcast_page.build(db.build())
     if _has_report(yesterday):
         out.said.append(f"The official report for {yesterday} is in.")
     elif now.time() >= REPORT_IS_LATE:

@@ -31,7 +31,8 @@ peakcast = "peakcast.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-peakcast = ["*.sql", "*.json", "templates/*"]
+peakcast = ["*.sql", "*.json"]
+peakcast_page = ["templates/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

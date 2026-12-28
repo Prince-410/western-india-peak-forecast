@@ -84,12 +84,13 @@ def at(monkeypatch: pytest.MonkeyPatch):
 @pytest.fixture
 def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     """An empty project folder that the code believes is the real one."""
-    from peakcast import grade, publish, site
+    import peakcast_page
+    from peakcast import grade, publish
 
     monkeypatch.setattr(config, "ROOT", tmp_path)
     monkeypatch.setattr(config, "DATA", tmp_path / "data")
     monkeypatch.setattr(config, "FORECASTS", tmp_path / "forecasts")
     monkeypatch.setattr(publish, "INDEX", tmp_path / "forecasts" / "index.csv")
     monkeypatch.setattr(grade, "SCORES", tmp_path / "scores" / "scores.csv")
-    monkeypatch.setattr(site, "OUT", tmp_path / "_site")
+    monkeypatch.setattr(peakcast_page, "OUT", tmp_path / "_site")
     return tmp_path

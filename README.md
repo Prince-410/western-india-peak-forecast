@@ -9,7 +9,16 @@ and graded against Grid-India's official figure the day after.
 The official record starts with the forecast for 11 January 2027. Earlier ones are rehearsals: public,
 but not counted. Results after the first 95 days are due on 16 April.
 
+## How good is it?
+
+Before launch, we replayed the 270 evenings before 1 April to 26 December 2026, each time using only
+what was known then. This is the average miss, as a share of the official figure:
+
 <!-- results -->
+
+"Range held" counts the days on which the official figure fell inside the likely range, which is built
+to hold it 8 times out of 10. A replay is not a public record. The live score is on the
+[web page](https://prince-410.github.io/western-india-peak-forecast/).
 
 ## How a day works
 
@@ -44,7 +53,8 @@ GitHub's timer often starts jobs late, so the evening job has four tries before 
 | [`data/`](data) | Official peaks for all states since 2019, weather forecasts as they stood each day, holidays |
 | [`docs/METHOD.md`](docs/METHOD.md) | How the forecast is made, and the rules of the record |
 | [`docs/MISSES.md`](docs/MISSES.md) | The worst misses and what caused them |
-| [`src/peakcast/`](src/peakcast) | The code |
+| [`src/peakcast/`](src/peakcast) | The code that makes, saves and grades the forecasts |
+| [`src/peakcast_page/`](src/peakcast_page) | The web page |
 | [`relay/`](relay) | A small function in Mumbai, because Grid-India's site refuses connections from abroad |
 
 ## Run it

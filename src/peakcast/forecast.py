@@ -39,9 +39,9 @@ class Recipe:
 
 
 def code_fingerprint() -> str:
-    """Git's own hash of the src folder. It stays the same for as long as the code does."""
+    """Git's own hash of the src/peakcast folder. It stays the same for as long as the code does."""
     done = subprocess.run(
-        ["git", "rev-parse", "HEAD:src"], cwd=config.ROOT, capture_output=True, text=True
+        ["git", "rev-parse", "HEAD:src/peakcast"], cwd=config.ROOT, capture_output=True, text=True
     )
     return done.stdout.strip() if done.returncode == 0 else "unknown"
 

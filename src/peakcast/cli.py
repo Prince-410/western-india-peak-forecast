@@ -10,7 +10,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from peakcast import backtest, clock, config, db, fetch, forecast, jobs, publish, site
+import peakcast_page
+from peakcast import backtest, clock, config, db, fetch, forecast, jobs, publish
 from peakcast.models import METHODS
 
 
@@ -101,7 +102,7 @@ def main() -> int:
     elif args.command == "forecast":
         _show(args.as_of or clock.now().date())
     elif args.command == "site":
-        print(f"written: {site.build(db.build())}")
+        print(f"written: {peakcast_page.build(db.build())}")
     elif args.command == "check":
         altered = publish.altered_forecasts()
         print("\n".join(altered) or "No published forecast has been changed.")

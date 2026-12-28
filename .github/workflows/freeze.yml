@@ -1,5 +1,5 @@
 # On 10 January 2027, hours before the first official forecast, tag the code that will make the whole
-# record. Nothing under src/ changes after that until the first 95 days are graded.
+# record. Nothing under src/peakcast/ changes after that until the first 95 days are graded.
 name: freeze
 
 on:
@@ -41,4 +41,4 @@ jobs:
             notes="This code makes every official forecast, starting with the one for 11 January 2027."
           fi
           gh release create "$TAG" --target "$(git rev-parse HEAD)" --title "$title" \
-            --notes "$notes Each forecast file carries its fingerprint: $(git rev-parse HEAD:src)"
+            --notes "$notes Each forecast file carries its fingerprint: $(git rev-parse HEAD:src/peakcast)"

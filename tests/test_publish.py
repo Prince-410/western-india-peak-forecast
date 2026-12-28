@@ -8,6 +8,7 @@ from datetime import date
 
 import pytest
 
+import peakcast_page
 from peakcast import clock, config, db, fetch, forecast, grade, jobs, publish, store
 from peakcast.models import METHODS
 
@@ -81,6 +82,16 @@ def test_the_forecast_is_saved_before_anything_else(live, project) -> None:
     line = store.read_file(publish.INDEX)[0]
     assert line["on_time"] == "yes" and line["commit"] == f"{1:040d}"
     assert "25,000" in (project / "_site" / "index.html").read_text(encoding="utf-8")
+
+
+def test_a_broken_web_page_cannot_hold_up_the_record(live, monkeypatch) -> None:
+    def broken(connection):
+        raise ZeroDivisionError
+
+    monkeypatch.setattr(peakcast_page, "build", broken)
+    with pytest.raises(ZeroDivisionError):  # the job fails, so that somebody looks at it
+        jobs.evening()
+    assert len(live.commits) == 2  # but the forecast and the index are safe
 
 
 def test_a_second_run_the_same_evening_changes_nothing(live) -> None:
