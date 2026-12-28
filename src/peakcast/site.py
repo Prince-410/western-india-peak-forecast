@@ -125,6 +125,7 @@ def build(connection: sqlite3.Connection, out: Path | None = None) -> Path:
     )
     env.filters["mw"] = lambda value: f"{value:,.0f}"
     env.filters["day"] = _day
+    env.filters["short_day"] = lambda value: _day(value)[:-5]  # without the year
     page = env.get_template("page.html").render(**context(connection))
     target = (out or OUT) / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)

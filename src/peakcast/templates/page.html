@@ -38,6 +38,9 @@ The official record starts with the forecast for {{ first_official | day }}.</p>
       <div class="label">{{ state }}</div>
       <div class="value">{{ s.mw | mw }} <span class="unit">MW</span></div>
       <div class="range">Likely {{ s.low | mw }} to {{ s.high | mw }}</div>
+      {% if "latest" in s.methods %}
+      <div class="latest">{{ s.data_through | short_day }} official: {{ s.methods.latest.mw | mw }}</div>
+      {% endif %}
     </div>
   {% endfor %}
   </div>

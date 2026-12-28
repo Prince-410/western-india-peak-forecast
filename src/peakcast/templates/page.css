@@ -41,6 +41,7 @@ a { color: var(--link); }
 .tile .value { font-size: 30px; font-weight: 600; line-height: 1.25; }
 .tile .unit { font-size: 15px; font-weight: 400; color: var(--muted); }
 .tile .range { font-size: 14px; }
+.tile .latest { font-size: 13px; color: var(--muted); margin-top: 6px; }
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; margin-bottom: 12px; }
 caption { text-align: left; font-size: 14px; color: var(--muted); padding-bottom: 6px; }
