@@ -48,6 +48,8 @@ jobs:
           target=$(TZ=Asia/Kolkata date -d tomorrow +%F)
           if [ -f "forecasts/${target:0:4}/$target.json" ]; then needed=false; else needed=true; fi
           echo "needed=$needed" | tee -a "$GITHUB_OUTPUT"
+          if [[ "$target" < 2027-01-11 ]]; then official=false; else official=true; fi
+          echo "official=$official" | tee -a "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
@@ -68,6 +70,13 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: timesfm-2.5-1d952420
+      - name: Tag the code before the first official forecast
+        # The freeze job does this in the morning. This is in case GitHub's timer skipped it.
+        if: ${{ steps.check.outputs.official == 'true' && !inputs.dry_run }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/freeze.sh v1.0
       - name: Forecast, save, then build the page
         id: job
         run: peakcast evening ${{ inputs.dry_run && '--dry-run' || '' }}
