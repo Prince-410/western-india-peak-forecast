@@ -93,7 +93,8 @@ def midday() -> Outcome:
         out.said.append(f"The official report for {yesterday} is in.")
     elif now.time() >= REPORT_IS_LATE:
         out.alarms.append(f"The official report for {yesterday} is still missing")
-    if grade.missed_days(today, first=today):
+    begun = any(config.FORECASTS.glob("*/*.json"))
+    if begun and grade.missed_days(today, first=today):
         out.alarms.append(f"No forecast for {today} was published in time")
     if altered := publish.altered_forecasts():
         out.alarms.append(f"Published forecasts were changed: {', '.join(altered)}")

@@ -119,6 +119,24 @@ def test_missed_days_stay_missed(live, at) -> None:
     assert grade.missed_days(date(2027, 1, 10)) == []
 
 
+def test_midday_raises_the_alarm_only_for_real_problems(live, at, monkeypatch) -> None:
+    monkeypatch.setattr(publish, "altered_forecasts", lambda: [])
+    monkeypatch.setattr(jobs, "_has_report", lambda day, data=None: True)
+    at("2027-01-11 14:07")
+    assert not jobs.midday().alarms  # nothing has ever been published: not a missed day
+    at("2027-01-11 19:41")
+    jobs.evening()
+    at("2027-01-12 14:07")
+    assert not jobs.midday().alarms
+    at("2027-01-13 14:07")
+    assert jobs.midday().alarms == ["No forecast for 2027-01-13 was published in time"]
+    monkeypatch.setattr(jobs, "_has_report", lambda day, data=None: False)
+    at("2027-01-12 14:07")
+    assert not jobs.midday().alarms  # a report that is not out by 14:07 is nothing unusual
+    at("2027-01-12 17:07")
+    assert jobs.midday().alarms == ["The official report for 2027-01-11 is still missing"]
+
+
 def test_grading(project) -> None:
     path = config.ROOT / forecast.file_for(TARGET)
     path.parent.mkdir(parents=True)
