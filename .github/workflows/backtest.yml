@@ -1,14 +1,15 @@
-# Heavy one-off jobs, started by hand: replaying past evenings and loading old weather forecasts.
+# Replay past evenings with one of the models. Started by hand. The evenings do not depend on each
+# other, so date ranges run side by side and are put together at the end.
 name: backtest
 
 on:
   workflow_dispatch:
     inputs:
       what:
-        description: What to run
+        description: Which model
         type: choice
         options: [timesfm, lightgbm]
-        default: timesfm
+        default: lightgbm
 
 permissions:
   contents: write
@@ -17,11 +18,19 @@ concurrency:
   group: backtest-${{ inputs.what }}
 
 jobs:
-  run:
+  replay:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        range:
+          - 2025-01-01 2025-05-31
+          - 2025-06-01 2025-09-30
+          - 2025-10-01 2026-01-31
+          - 2026-02-01 2026-05-15
+          - 2026-05-16 2026-08-31
+          - 2026-09-01 2026-12-26
     env:
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       HF_HUB_DISABLE_TELEMETRY: "1"
     steps:
       - uses: actions/checkout@v7
@@ -30,21 +39,59 @@ jobs:
           python-version: "3.13"
           cache: pip
           cache-dependency-path: constraints.txt
+      - name: Install
+        run: pip install --quiet -c constraints.txt -e .
+      - name: Install TimesFM
+        if: inputs.what == 'timesfm'
+        run: |
+          pip install --quiet -c constraints.txt torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+          pip install --quiet -c constraints.txt -e ".[timesfm]"
       - name: Keep the TimesFM weights between runs
         if: inputs.what == 'timesfm'
         uses: actions/cache@v6
         with:
           path: ~/.cache/huggingface
           key: timesfm-2.5-1d952420
-      - name: Install
+      - name: Replay these evenings
         run: |
-          if [ "${{ inputs.what }}" = timesfm ]; then
-            pip install --quiet -c constraints.txt torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
-            pip install --quiet -c constraints.txt -e ".[timesfm]"
-          else
-            pip install --quiet -c constraints.txt -e .
-          fi
-      - name: Replay past evenings
-        run: python -m peakcast.backtest ${{ inputs.what }}
-      - name: Save the results to the repository
-        run: python -m peakcast.github "Backtest of past evenings ${{ inputs.what }}" $(git ls-files --modified --others --exclude-standard data/history)
+          rm -f data/history/*.csv
+          set -- ${{ matrix.range }}
+          python -m peakcast.backtest ${{ inputs.what }} --first "$1" --last "$2"
+          mkdir part
+          for file in data/history/*.csv; do cp "$file" "part/$(basename "$file" .csv).$1.csv"; done
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.what }}-${{ strategy.job-index }}
+          path: part
+          retention-days: 7
+
+  save:
+    needs: replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      LC_ALL: C
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: constraints.txt
+      - run: pip install --quiet -c constraints.txt -e .
+      - uses: actions/download-artifact@v8
+        with:
+          path: parts
+          merge-multiple: true
+      - name: Put the parts together and save them
+        run: |
+          files=""
+          for name in $(ls parts | cut -d. -f1 | sort -u); do
+            { head -qn 1 parts/$name.*.csv | head -n 1; tail -qn +2 parts/$name.*.csv | sort; } > "data/history/$name.csv"
+            wc -l "data/history/$name.csv"
+            files="$files data/history/$name.csv"
+          done
+          python -m peakcast.github "Replay of past evenings with ${{ inputs.what }}" $files
