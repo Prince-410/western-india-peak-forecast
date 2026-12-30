@@ -19,3 +19,13 @@ date,state,method,mw,low,high
 2026-12-30,Madhya Pradesh,timesfm,20279.2,19502.4,20839.5
 2026-12-30,Maharashtra,lightgbm,30180.4,29360.4,30995.4
 2026-12-30,Maharashtra,timesfm,29885.3,28709.3,31072.2
+2026-12-31,Chhattisgarh,lightgbm,5290.0,5139.1,5407.7
+2026-12-31,Chhattisgarh,timesfm,5257.6,5050.7,5460.7
+2026-12-31,Goa,lightgbm,806.1,788.6,827.5
+2026-12-31,Goa,timesfm,791.7,762.3,816.2
+2026-12-31,Gujarat,lightgbm,26978.7,26221.8,27466.3
+2026-12-31,Gujarat,timesfm,26685.7,25587.4,27625.5
+2026-12-31,Madhya Pradesh,lightgbm,20387.4,19289.3,20796.4
+2026-12-31,Madhya Pradesh,timesfm,20415.2,19710.0,20900.5
+2026-12-31,Maharashtra,lightgbm,29904.1,29046.5,30550.1
+2026-12-31,Maharashtra,timesfm,29566.7,28332.4,30782.6
