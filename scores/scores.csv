@@ -1,1 +1,26 @@
 target_date,status,state,method,headline,mw,low,high,actual,miss_mw,miss_pct,inside
+2026-12-29,rehearsal,Chhattisgarh,average,no,5255,4961,5445,5252,3,0.06,yes
+2026-12-29,rehearsal,Chhattisgarh,last_week,no,5057,4463,5730,5252,-195,3.71,yes
+2026-12-29,rehearsal,Chhattisgarh,latest,no,5232,4915,5569,5252,-20,0.38,yes
+2026-12-29,rehearsal,Chhattisgarh,lightgbm,yes,5258,4838,5497,5252,6,0.11,yes
+2026-12-29,rehearsal,Chhattisgarh,timesfm,no,5252,5046,5437,5252,0,0.00,yes
+2026-12-29,rehearsal,Goa,average,no,780,746,812,808,-28,3.47,yes
+2026-12-29,rehearsal,Goa,last_week,no,771,722,823,808,-37,4.58,yes
+2026-12-29,rehearsal,Goa,latest,no,704,643,771,808,-104,12.87,no
+2026-12-29,rehearsal,Goa,lightgbm,yes,785,759,809,808,-23,2.85,yes
+2026-12-29,rehearsal,Goa,timesfm,no,775,734,812,808,-33,4.08,yes
+2026-12-29,rehearsal,Gujarat,average,no,27014,26277,27622,26601,413,1.55,yes
+2026-12-29,rehearsal,Gujarat,last_week,no,27103,23863,30783,26601,502,1.89,yes
+2026-12-29,rehearsal,Gujarat,latest,no,25348,23498,27343,26601,-1253,4.71,yes
+2026-12-29,rehearsal,Gujarat,lightgbm,yes,27214,26526,27820,26601,613,2.30,yes
+2026-12-29,rehearsal,Gujarat,timesfm,no,26815,26010,27441,26601,214,0.80,yes
+2026-12-29,rehearsal,Madhya Pradesh,average,no,20857,19857,21289,20422,435,2.13,yes
+2026-12-29,rehearsal,Madhya Pradesh,last_week,no,20718,19008,22582,20422,296,1.45,yes
+2026-12-29,rehearsal,Madhya Pradesh,latest,no,20848,20156,21564,20422,426,2.09,yes
+2026-12-29,rehearsal,Madhya Pradesh,lightgbm,yes,20918,19457,21486,20422,496,2.43,yes
+2026-12-29,rehearsal,Madhya Pradesh,timesfm,no,20795,20177,21180,20422,373,1.83,yes
+2026-12-29,rehearsal,Maharashtra,average,no,30333,29487,31207,28871,1462,5.06,no
+2026-12-29,rehearsal,Maharashtra,last_week,no,30273,28038,32686,28871,1402,4.86,yes
+2026-12-29,rehearsal,Maharashtra,latest,no,28885,27261,30606,28871,14,0.05,yes
+2026-12-29,rehearsal,Maharashtra,lightgbm,yes,30278,29419,31240,28871,1407,4.87,no
+2026-12-29,rehearsal,Maharashtra,timesfm,no,30389,29243,31505,28871,1518,5.26,no
