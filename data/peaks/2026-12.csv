@@ -1171,3 +1171,44 @@ date,state,peak_mw,shortage_mw,energy_mu,file_id,known_at,source
 2026-12-30,Uttarakhand,2596,0,47.49,copy,2026-12-31T19:32+05:30,grid-sentinel copy
 2026-12-30,Welspun,79,0,1.4,copy,2026-12-31T19:32+05:30,grid-sentinel copy
 2026-12-30,West Bengal,8260,0,162.57,copy,2026-12-31T19:32+05:30,grid-sentinel copy
+2026-12-31,AMNSIL,546,0,9.56,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Andhra Pradesh,13052,0,248.28,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Arunachal Pradesh,215,0,3.92,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Assam,1692,0,30.4,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,BALCO,906,0,20.84,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Bihar,6413,0,118.73,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Chandigarh,278,0,4.7,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Chhattisgarh,5506,0,109.09,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,DNHDDPDCL,1312,0,29.81,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,DVC,3078,0,64.13,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Delhi,5174,0,90.48,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Goa,849,0,15.75,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Gujarat,26924,0,459.79,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Haryana,9605,0,179.6,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Himachal Pradesh,2282,0,41.88,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Hindustan Zinc,116,0,2.27,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Jammu & Kashmir and Ladakh,3174,0,61.38,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Jharkhand,2359,0,44.64,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Karnataka,17979,0,336.11,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Kerala,5366,0,100.76,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Madhya Pradesh,20363,0,360.1,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Maharashtra,29040,0,571.6,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Manipur,287,0,4.69,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Meghalaya,353,0,6.56,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Mizoram,161,0,2.66,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Nagaland,170,0,2.99,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Odisha,5760,0,116.69,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Puducherry,470,0,9.8,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Punjab,9573,0,174.42,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,RIL JAMNAGAR,300,0,7.1,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Railways_ER ISTS,24,0,0.29,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Railways_NR ISTS,245,0,4.45,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Rajasthan,19463,0,349.58,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Sikkim,121,0,2.03,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Tamil Nadu,19731,0,419.3,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Telangana,15893,0,271.28,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Tripura,238,0,4.63,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Uttar Pradesh,22761,0,408.03,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Uttarakhand,2551,0,47.71,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,Welspun,80,0,1.4,copy,2027-01-01T13:34+05:30,grid-sentinel copy
+2026-12-31,West Bengal,8158,0,161.99,copy,2027-01-01T13:34+05:30,grid-sentinel copy

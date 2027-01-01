@@ -49,3 +49,28 @@ target_date,status,state,method,headline,mw,low,high,actual,miss_mw,miss_pct,ins
 2026-12-30,rehearsal,Maharashtra,latest,no,28751,27182,30411,30014,-1263,4.21,yes
 2026-12-30,rehearsal,Maharashtra,lightgbm,yes,30180,29227,31137,30014,166,0.55,yes
 2026-12-30,rehearsal,Maharashtra,timesfm,no,29885,28669,31116,30014,-129,0.43,yes
+2026-12-31,rehearsal,Chhattisgarh,average,no,5274,5091,5439,5506,-232,4.21,no
+2026-12-31,rehearsal,Chhattisgarh,last_week,no,5486,4841,6217,5506,-20,0.36,yes
+2026-12-31,rehearsal,Chhattisgarh,latest,no,5252,4946,5577,5506,-254,4.61,yes
+2026-12-31,rehearsal,Chhattisgarh,lightgbm,yes,5290,5081,5470,5506,-216,3.92,no
+2026-12-31,rehearsal,Chhattisgarh,timesfm,no,5258,5060,5451,5506,-248,4.50,no
+2026-12-31,rehearsal,Goa,average,no,799,765,833,849,-50,5.89,no
+2026-12-31,rehearsal,Goa,last_week,no,800,750,854,849,-49,5.77,yes
+2026-12-31,rehearsal,Goa,latest,no,808,737,886,849,-41,4.83,yes
+2026-12-31,rehearsal,Goa,lightgbm,yes,806,782,835,849,-43,5.06,no
+2026-12-31,rehearsal,Goa,timesfm,no,792,751,829,849,-57,6.71,no
+2026-12-31,rehearsal,Gujarat,average,no,26832,26033,27410,26924,-92,0.34,yes
+2026-12-31,rehearsal,Gujarat,last_week,no,27096,24191,30349,26924,172,0.64,yes
+2026-12-31,rehearsal,Gujarat,latest,no,26601,24686,28664,26924,-323,1.20,yes
+2026-12-31,rehearsal,Gujarat,lightgbm,yes,26979,26157,27535,26924,55,0.20,yes
+2026-12-31,rehearsal,Gujarat,timesfm,no,26686,25881,27312,26924,-238,0.88,yes
+2026-12-31,rehearsal,Madhya Pradesh,average,no,20401,19486,20863,20363,38,0.19,yes
+2026-12-31,rehearsal,Madhya Pradesh,last_week,no,20790,19074,22661,20363,427,2.10,yes
+2026-12-31,rehearsal,Madhya Pradesh,latest,no,20422,19803,21060,20363,59,0.29,yes
+2026-12-31,rehearsal,Madhya Pradesh,lightgbm,yes,20387,19199,20894,20363,24,0.12,yes
+2026-12-31,rehearsal,Madhya Pradesh,timesfm,no,20415,19695,20917,20363,52,0.26,yes
+2026-12-31,rehearsal,Maharashtra,average,no,29735,28756,30595,29040,695,2.39,yes
+2026-12-31,rehearsal,Maharashtra,last_week,no,29320,27200,31605,29040,280,0.96,yes
+2026-12-31,rehearsal,Maharashtra,latest,no,28871,27295,30538,29040,-169,0.58,yes
+2026-12-31,rehearsal,Maharashtra,lightgbm,yes,29904,28915,30689,29040,864,2.98,yes
+2026-12-31,rehearsal,Maharashtra,timesfm,no,29567,28293,30826,29040,527,1.81,yes
