@@ -39,3 +39,13 @@ date,state,method,mw,low,high
 2027-01-01,Madhya Pradesh,timesfm,20381.5,19579.3,20911.5
 2027-01-01,Maharashtra,lightgbm,28636.4,27679.1,29458.5
 2027-01-01,Maharashtra,timesfm,28528.8,27174.0,29817.6
+2027-01-02,Chhattisgarh,lightgbm,5336.4,5137.6,5523.8
+2027-01-02,Chhattisgarh,timesfm,5465.0,5232.2,5674.7
+2027-01-02,Goa,lightgbm,811.1,794.7,848.3
+2027-01-02,Goa,timesfm,799.6,762.6,835.1
+2027-01-02,Gujarat,lightgbm,27299.2,26213.0,28259.5
+2027-01-02,Gujarat,timesfm,26760.6,25626.8,27748.2
+2027-01-02,Madhya Pradesh,lightgbm,20565.4,19733.3,20997.4
+2027-01-02,Madhya Pradesh,timesfm,20347.6,19621.4,20832.3
+2027-01-02,Maharashtra,lightgbm,29453.8,28914.1,30322.1
+2027-01-02,Maharashtra,timesfm,29524.3,28302.2,30765.8

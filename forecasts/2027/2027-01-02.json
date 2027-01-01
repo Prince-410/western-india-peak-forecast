@@ -1,0 +1,189 @@
+{
+  "target_date": "2027-01-02",
+  "status": "rehearsal",
+  "issued_at": "2027-01-01T19:32+05:30",
+  "data_cutoff": "2027-01-01T19:30+05:30",
+  "deadline": "2027-01-02T00:00+05:30",
+  "code": "f1f06b9602c41190ecbde3a1c23a4bd0e4177d1e",
+  "range_holds": "80% of days",
+  "notes": [
+    "Grid-India could not be reached (HTTPError)"
+  ],
+  "states": {
+    "Gujarat": {
+      "headline": "lightgbm",
+      "mw": 27299,
+      "low": 26153,
+      "high": 28324,
+      "data_through": "2026-12-31",
+      "weather_run": "2027-01-01T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 27175,
+          "low": 24841,
+          "high": 29729
+        },
+        "latest": {
+          "mw": 26924,
+          "low": 24986,
+          "high": 29012
+        },
+        "lightgbm": {
+          "mw": 27299,
+          "low": 26153,
+          "high": 28324
+        },
+        "timesfm": {
+          "mw": 26761,
+          "low": 25957,
+          "high": 27395
+        },
+        "average": {
+          "mw": 27030,
+          "low": 26126,
+          "high": 27783
+        }
+      }
+    },
+    "Maharashtra": {
+      "headline": "lightgbm",
+      "mw": 29454,
+      "low": 28813,
+      "high": 30429,
+      "data_through": "2026-12-31",
+      "weather_run": "2027-01-01T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 30411,
+          "low": 28283,
+          "high": 32699
+        },
+        "latest": {
+          "mw": 29040,
+          "low": 27455,
+          "high": 30717
+        },
+        "lightgbm": {
+          "mw": 29454,
+          "low": 28813,
+          "high": 30429
+        },
+        "timesfm": {
+          "mw": 29524,
+          "low": 28329,
+          "high": 30737
+        },
+        "average": {
+          "mw": 29489,
+          "low": 28701,
+          "high": 30445
+        }
+      }
+    },
+    "Madhya Pradesh": {
+      "headline": "lightgbm",
+      "mw": 20565,
+      "low": 19666,
+      "high": 21069,
+      "data_through": "2026-12-31",
+      "weather_run": "2027-01-01T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 21004,
+          "low": 19294,
+          "high": 22865
+        },
+        "latest": {
+          "mw": 20363,
+          "low": 19747,
+          "high": 20998
+        },
+        "lightgbm": {
+          "mw": 20565,
+          "low": 19666,
+          "high": 21069
+        },
+        "timesfm": {
+          "mw": 20348,
+          "low": 19637,
+          "high": 20816
+        },
+        "average": {
+          "mw": 20456,
+          "low": 19706,
+          "high": 20884
+        }
+      }
+    },
+    "Chhattisgarh": {
+      "headline": "lightgbm",
+      "mw": 5336,
+      "low": 5079,
+      "high": 5587,
+      "data_through": "2026-12-31",
+      "weather_run": "2027-01-01T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 5190,
+          "low": 4632,
+          "high": 5815
+        },
+        "latest": {
+          "mw": 5506,
+          "low": 5191,
+          "high": 5840
+        },
+        "lightgbm": {
+          "mw": 5336,
+          "low": 5079,
+          "high": 5587
+        },
+        "timesfm": {
+          "mw": 5465,
+          "low": 5215,
+          "high": 5693
+        },
+        "average": {
+          "mw": 5401,
+          "low": 5181,
+          "high": 5604
+        }
+      }
+    },
+    "Goa": {
+      "headline": "lightgbm",
+      "mw": 811,
+      "low": 788,
+      "high": 856,
+      "data_through": "2026-12-31",
+      "weather_run": "2027-01-01T00:00Z",
+      "methods": {
+        "last_week": {
+          "mw": 782,
+          "low": 733,
+          "high": 835
+        },
+        "latest": {
+          "mw": 849,
+          "low": 775,
+          "high": 930
+        },
+        "lightgbm": {
+          "mw": 811,
+          "low": 788,
+          "high": 856
+        },
+        "timesfm": {
+          "mw": 800,
+          "low": 750,
+          "high": 849
+        },
+        "average": {
+          "mw": 805,
+          "low": 768,
+          "high": 853
+        }
+      }
+    }
+  }
+}
