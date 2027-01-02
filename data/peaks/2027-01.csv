@@ -1,0 +1,42 @@
+date,state,peak_mw,shortage_mw,energy_mu,file_id,known_at,source
+2027-01-01,AMNSIL,523,0,9.22,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Andhra Pradesh,13112,0,238.99,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Arunachal Pradesh,237,0,4.04,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Assam,1509,0,28.08,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,BALCO,896,0,21.37,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Bihar,6796,0,122.97,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Chandigarh,293,0,4.67,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Chhattisgarh,5415,0,104.71,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,DNHDDPDCL,1179,0,29.81,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,DVC,3075,0,64.38,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Delhi,5615,0,91.12,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Goa,781,0,13.31,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Gujarat,25995,0,443.65,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Haryana,9489,0,170.64,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Himachal Pradesh,2297,0,41.06,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Hindustan Zinc,116,0,2.55,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Jammu & Kashmir and Ladakh,3149,0,59.79,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Jharkhand,2414,0,43.49,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Karnataka,17133,0,325.78,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Kerala,5089,0,95.41,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Madhya Pradesh,20712,0,358.55,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Maharashtra,27713,0,540.67,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Manipur,265,0,4.42,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Meghalaya,302,0,5.69,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Mizoram,135,0,2.44,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Nagaland,163,0,2.74,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Odisha,5420,0,108.61,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Puducherry,416,0,9.3,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Punjab,9635,0,171.71,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,RIL JAMNAGAR,294,0,6.98,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Railways_ER ISTS,27,0,0.27,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Railways_NR ISTS,216,0,4.34,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Rajasthan,19150,0,339.54,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Sikkim,105,0,1.65,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Tamil Nadu,18082,0,387.39,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Telangana,15897,0,260.63,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Tripura,256,0,4.24,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Uttar Pradesh,22572,0,413.09,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Uttarakhand,2604,0,45.44,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,Welspun,80,0,1.39,copy,2027-01-02T13:34+05:30,grid-sentinel copy
+2027-01-01,West Bengal,7559,0,154.2,copy,2027-01-02T13:34+05:30,grid-sentinel copy
